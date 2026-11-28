@@ -16,6 +16,7 @@ STATS_DIR = os.path.join(PROJECTS_ROOT, "pt_stats_video_factory")
 LINE_DIR = os.path.join(PROJECTS_ROOT, "line_bot_proposal")
 BLUR_DIR = os.path.join(PROJECTS_ROOT, "auto_face_blur")
 REHALOG_DIR = os.path.join(PROJECTS_ROOT, "rehalog-ai")
+PREP_DIR = os.path.join(os.path.dirname(PROJECTS_ROOT), "scratch", "late-term-exam-prep")
 ARCHIVE_DIR = os.path.join(PROJECTS_ROOT, "_archive")
 
 JST = timezone(timedelta(hours=9))
@@ -498,6 +499,69 @@ def scan_pt_portal_metrics():
     return metrics
 
 
+def scan_classmate_exam_metrics():
+    """クラスメイト専用ハブ（/classmate）と /exams/* 5科目の実装・動画・Clarity状況を集計"""
+    slugs = [
+        ("anatomy", "解剖学（後期）"),
+        ("anatomy-prac", "解剖学実習（後期）"),
+        ("kinesiology", "運動学（後期）"),
+        ("seirigaku", "生理学（後期）"),
+        ("seirigaku-prac", "生理学実習（後期）"),
+    ]
+    total_questions = 0
+    video_count = 0
+    clarity_count = 0
+    subject_items = []
+
+    for slug, label in slugs:
+        exam_dir = os.path.join(PT_DIR, "exams", slug)
+        data_path = os.path.join(exam_dir, "data.js")
+        idx_path = os.path.join(exam_dir, "index.html")
+        q_cnt = 0
+        if os.path.exists(data_path):
+            try:
+                txt = open(data_path, "r", encoding="utf-8").read().strip()
+                m = re.search(r"=\s*(\[[\s\S]*\])\s*;?\s*$", txt)
+                if m:
+                    q_cnt = len(json.loads(m.group(1)))
+            except Exception:
+                pass
+        total_questions += q_cnt
+        has_mp4 = len(glob.glob(os.path.join(exam_dir, "tutorial_*.mp4"))) > 0
+        if has_mp4:
+            video_count += 1
+        has_clarity = False
+        if os.path.exists(idx_path):
+            try:
+                has_clarity = "z2x7y3u61v" in open(idx_path, "r", encoding="utf-8").read()
+            except Exception:
+                pass
+        if has_clarity:
+            clarity_count += 1
+        subject_items.append({
+            "title": label,
+            "views": f"{q_cnt:,}問 / 動画{'○' if has_mp4 else '×'} / Clarity{'○' if has_clarity else '×'}"
+        })
+
+    gallery_items = 0
+    gallery_path = os.path.join(PT_DIR, "data", "classmate", "gallery.json")
+    if os.path.exists(gallery_path):
+        try:
+            g = json.load(open(gallery_path, "r", encoding="utf-8"))
+            gallery_items = len(g.get("items", []))
+        except Exception:
+            pass
+
+    return {
+        "subjects_count": len(slugs),
+        "total_questions": total_questions,
+        "video_count": video_count,
+        "clarity_count": clarity_count,
+        "gallery_items": gallery_items,
+        "subject_items": subject_items,
+    }
+
+
 def scan_stats_factory_metrics():
     """PT統計動画ファクトリーのレポート・カリキュラム進捗を集計"""
     reports = glob.glob(os.path.join(STATS_DIR, "harness", "reports", "report_*.json"))
@@ -601,6 +665,7 @@ def build_portfolio():
     yt_reskill = fetch_youtube_channel_stats(env_keys, "UCLB6j-_B6m2g7VdvokfVScA", "医療系リスキリング・入学ナビ")
     pt_m = scan_pt_portal_metrics()
     stats_m = scan_stats_factory_metrics()
+    classmate_m = scan_classmate_exam_metrics()
 
     blur_passed, blur_total, blur_status = 0, 0, "未計測"
     blur_report_path = os.path.join(BLUR_DIR, "harness", "reports", "deterministic_report.json")
@@ -655,6 +720,11 @@ def build_portfolio():
         REHALOG_DIR,
         ["HTML / Tailwind CSS", "Web Speech API", "Google Colab MCP", "Gemini API (BFF予定)", "Cloudflare Workers (予定)"],
         ["ローカルPIIリアルタイム検知＆自動匿名化ガード", "Playwright実ブラウザUI検証"]
+    )
+    prep_stack, prep_harness = parse_agents_md_tags(
+        PREP_DIR,
+        ["Vanilla JS / HTML (5科目分離型)", "Cloudflare Pages (/classmate・/exams/*)", "Microsoft Clarity (z2x7y3u61v)", "Playwright + FFmpeg (1分操作動画)", "Google Drive / PDF #page 直開き"],
+        ["全科目決定論的監査 D-01〜D-08 (harness/run_deterministic_audit.py)", "ポータル同期＆Clarity自動注入"]
     )
 
     projects = [
@@ -823,6 +893,51 @@ def build_portfolio():
                 "recent_items": yt_reskill["top_videos"] if yt_reskill["top_videos"] else [
                     {"title": "公開動画データ集計中", "views": f"{yt_reskill['videos_count']}本"}
                 ]
+            }
+        },
+        {
+            "id": "classmate-hub",
+            "name": "クラスメイト用 試験対策ハブ",
+            "role": "同級生限定ツール・1年後期期末5科目演習（着地点C: /classmate）",
+            "status": "本番公開中",
+            "path": "scratch/late-term-exam-prep → /classmate",
+            "url": "https://pt-student-portal.pages.dev/classmate",
+            "git": get_git_info(PT_DIR),
+            "last_updated_at": get_project_last_updated_at(PREP_DIR),
+            "quick_links": parse_quick_links(PREP_DIR),
+            "stack": prep_stack,
+            "harness": prep_harness,
+            "progress": parse_progress_md(PREP_DIR),
+            "north_star_kpis": [
+                {"label": "収録問題数 (5科目)", "value": f"{classmate_m['total_questions']:,}問", "delta": f"{classmate_m['subjects_count']}科目独立 / ハブ{classmate_m['gallery_items']}件"},
+                {"label": "動画ガイド & Clarity", "value": f"動画{classmate_m['video_count']}/5本", "delta": f"Clarity {classmate_m['clarity_count']}/5稼働"}
+            ],
+            "mermaid_template": (
+                "flowchart TD\n"
+                "  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(5科目・{{kpi_0}})\"]\n"
+                "  BUILD --> REC[\"Playwright 1分操作動画 (B案モーダル)\\n+ スマホ非対応注記\"]\n"
+                "  BUILD --> G[\"決定論的監査 D-01〜D-08 & E2E\"]\n"
+                "  G -.->|\"FAIL 差し戻し\"| BUILD\n"
+                "  G -->|\"ALL PASS\"| SYNC[\"sync_exams_to_portal.py\\n(+ Clarity z2x7y3u61v 自動注入)\"]\n"
+                "  SYNC -->|\"{{kpi_1}}\"| HUB[\"/classmate ハブ & /exams/*\\n(Cloudflare Pages noindex公開)\"]"
+            ),
+            "governance": build_dynamic_governance(
+                PREP_DIR,
+                prep_harness,
+                "5科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
+                "ポータル同期 (Clarity自動注入) ＋ Cloudflare Pages (/classmate noindex配信)",
+                [
+                    {"trigger": "科目アプリ更新時 (手動同期)", "action": "sync_exams_to_portal.py で動画・問題・Clarityタグを注入し本番デプロイ"},
+                    {"trigger": "常時観測 (Microsoft Clarity z2x7y3u61v)", "action": "ヒートマップ・quiz_start・slide_open・print_pdf・tutorial_hide を分析"}
+                ]
+            ),
+            "analytics_detail": {
+                "source": "Local Audit + Microsoft Clarity (z2x7y3u61v)",
+                "metrics": [
+                    {"name": "公開ハブ収録数", "value": f"{classmate_m['gallery_items']}コンテンツ"},
+                    {"name": "Clarity計測科目", "value": f"{classmate_m['clarity_count']} / {classmate_m['subjects_count']}科目 (204確認済)"}
+                ],
+                "recent_items": classmate_m["subject_items"]
             }
         },
         {

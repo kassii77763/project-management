@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_sync": "2026-11-28 19:54 JST",
-    "active_count": 8,
+    "last_sync": "2026-11-29 00:30 JST",
+    "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
   },
@@ -57,7 +57,7 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "25,384回",
+          "value": "25,385回",
           "delta": "39本公開"
         },
         {
@@ -138,7 +138,7 @@
         "sha": "16e439a",
         "last_commit_date": "2026-11-28"
       },
-      "last_updated_at": "2026-11-28T17:30:02+09:00",
+      "last_updated_at": "2026-11-29T00:08:41+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -200,12 +200,12 @@
       "north_star_kpis": [
         {
           "label": "ユニーク訪問 (CF)",
-          "value": "210人",
-          "delta": "深度 3.76 PV/人"
+          "value": "220人",
+          "delta": "深度 3.77 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "790 PV",
+          "value": "830 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -269,11 +269,11 @@
         "recent_items": [
           {
             "title": "サイト内回遊",
-            "views": "580 PV"
+            "views": "610 PV"
           },
           {
             "title": "Direct / ブックマーク",
-            "views": "150 PV"
+            "views": "160 PV"
           },
           {
             "title": "YouTube (Shorts導線)",
@@ -297,7 +297,7 @@
         "sha": "16e439a",
         "last_commit_date": "2026-11-28"
       },
-      "last_updated_at": "2026-11-28T17:30:02+09:00",
+      "last_updated_at": "2026-11-29T00:08:41+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-28 19:54",
+        "updated_at": "2026-11-29 00:30",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -343,8 +343,8 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "3,002回",
-          "delta": "21本公開 / 登録1人"
+          "value": "3,206回",
+          "delta": "22本公開 / 登録1人"
         },
         {
           "label": "ネタ台帳 / 動画形式",
@@ -397,15 +397,15 @@
           },
           {
             "name": "総再生数",
-            "value": "3,002回"
+            "value": "3,206回"
           },
           {
             "name": "総高評価 / コメント",
-            "value": "2 / 0"
+            "value": "3 / 0"
           },
           {
             "name": "公開動画数",
-            "value": "21本"
+            "value": "22本"
           }
         ],
         "recent_items": [
@@ -424,6 +424,160 @@
           {
             "title": "3年制と4年制、給付金の上限はそれぞれいくら違う？ #Shorts",
             "views": "274回"
+          }
+        ]
+      }
+    },
+    {
+      "id": "classmate-hub",
+      "name": "クラスメイト用 試験対策ハブ",
+      "role": "同級生限定ツール・1年後期期末5科目演習（着地点C: /classmate）",
+      "status": "本番公開中",
+      "path": "scratch/late-term-exam-prep → /classmate",
+      "url": "https://pt-student-portal.pages.dev/classmate",
+      "git": {
+        "sha": "16e439a",
+        "last_commit_date": "2026-11-28"
+      },
+      "last_updated_at": "2026-11-29T00:29:34+09:00",
+      "quick_links": [
+        {
+          "label": "クラスメイト用ハブ",
+          "url": "https://pt-student-portal.pages.dev/classmate"
+        },
+        {
+          "label": "解剖学（後期）",
+          "url": "https://pt-student-portal.pages.dev/exams/anatomy/"
+        },
+        {
+          "label": "解剖学実習（後期）",
+          "url": "https://pt-student-portal.pages.dev/exams/anatomy-prac/"
+        },
+        {
+          "label": "運動学（後期）",
+          "url": "https://pt-student-portal.pages.dev/exams/kinesiology/"
+        },
+        {
+          "label": "生理学（後期）",
+          "url": "https://pt-student-portal.pages.dev/exams/seirigaku/"
+        },
+        {
+          "label": "生理学実習（後期）",
+          "url": "https://pt-student-portal.pages.dev/exams/seirigaku-prac/"
+        },
+        {
+          "label": "Microsoft Clarity",
+          "url": "https://clarity.microsoft.com/projects/view/z2x7y3u61v/dashboard"
+        }
+      ],
+      "stack": [
+        "Vanilla JS / HTML (5科目分離型)",
+        "Cloudflare Pages (/classmate・/exams/*)",
+        "Microsoft Clarity (z2x7y3u61v)",
+        "Playwright + FFmpeg (1分操作動画自動収録)",
+        "Google Drive 連動・PDF #page 直開き"
+      ],
+      "harness": [
+        "全科目決定論的監査 D-01〜D-08 (harness/run_deterministic_audit.py)",
+        "コールドスタート独立監査 (N-01〜N-05)",
+        "ポータル同期・サイズ制限・Clarity自動注入 (sync_exams_to_portal.py)",
+        "クラスメイト導線＆動画モーダルE2E (Playwright)"
+      ],
+      "progress": {
+        "exists": true,
+        "updated_at": "2026-11-29 00:29",
+        "phase": "全5科目の約1分チュートリアル動画（B案モーダル）・スマホ注記・Microsoft Clarity 計測を統合し Cloudflare Pages (/classmate) へ本番公開完了",
+        "highlights": [
+          "全5科目（解剖・解剖実習・運動学・生理・生理実習／計2,525問）で決定論的監査（D-01〜D-08）＆ポータルE2Eを完全通過",
+          "クラスメイト専用ハブ（/classmate）へ一本化し、各アプリの「ポータルへ戻る」を本番 /classmate へ統一紐付け完了",
+          "全5科目に約1分リアルブラウザ操作動画（B案：初回自動再生＋localStorage次回スキップ＋🎬 使い方再表示）およびスマホ非対応注記を実装",
+          "Microsoft Clarity（z2x7y3u61v）を全科目・全公開導線に標準搭載し、quiz_start / mark_weak / slide_open / print_pd..."
+        ],
+        "next_actions": [
+          "Microsoft Clarity 実利用データの観測・UI改善（z2x7y3u61v のヒートマップ・離脱ポイント・tutorial_hide 率・slide_open 利用率を分析してUX改善）",
+          "解剖学・解剖学実習のさらなる問題拡充（先生用スライドから 脳神経12対・伝導路・視覚/聴覚・後期下肢筋一覧表・腰仙骨神経叢 の網羅問題を追加＋p.△ 紐づけ＋ハーネス検証）",
+          "一般公開用 Google Drive URL マッピング（ローカル ./slides/...#page=N と Google Drive 共有URL を両対応・自動切替できるようにする）",
+          "Type 2 / Type 3 科目の本番アプリ化：",
+          "理学療法評価学Ⅰ（4単位）・日常生活活動学（ADL）（2単位）"
+        ]
+      },
+      "north_star_kpis": [
+        {
+          "label": "収録問題数 (5科目)",
+          "value": "2,525問",
+          "delta": "5科目独立 / ハブ10件"
+        },
+        {
+          "label": "動画ガイド & Clarity",
+          "value": "動画5/5本",
+          "delta": "Clarity 5/5稼働"
+        }
+      ],
+      "mermaid_template": "flowchart TD\n  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(5科目・{{kpi_0}})\"]\n  BUILD --> REC[\"Playwright 1分操作動画 (B案モーダル)\\n+ スマホ非対応注記\"]\n  BUILD --> G[\"決定論的監査 D-01〜D-08 & E2E\"]\n  G -.->|\"FAIL 差し戻し\"| BUILD\n  G -->|\"ALL PASS\"| SYNC[\"sync_exams_to_portal.py\\n(+ Clarity z2x7y3u61v 自動注入)\"]\n  SYNC -->|\"{{kpi_1}}\"| HUB[\"/classmate ハブ & /exams/*\\n(Cloudflare Pages noindex公開)\"]",
+      "governance": {
+        "dev_pattern": "5科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
+        "dev_gates": [
+          {
+            "name": "全科目決定論的監査 D-01〜D-08 (harness/run_deterministic_audit.py)",
+            "rule": "実在スクリプト: harness/run_deterministic_audit.py"
+          },
+          {
+            "name": "コールドスタート独立監査 (N-01〜N-05)",
+            "rule": "実在スクリプト: harness/run_deterministic_audit.py"
+          },
+          {
+            "name": "ポータル同期・サイズ制限・Clarity自動注入 (sync_exams_to_portal.py)",
+            "rule": "実在スクリプト: harness/run_deterministic_audit.py"
+          },
+          {
+            "name": "クラスメイト導線＆動画モーダルE2E (Playwright)",
+            "rule": "実在スクリプト: harness/run_deterministic_audit.py"
+          }
+        ],
+        "ops_pattern": "ポータル同期 (Clarity自動注入) ＋ Cloudflare Pages (/classmate noindex配信)",
+        "ops_routines": [
+          {
+            "trigger": "科目アプリ更新時 (手動同期)",
+            "action": "sync_exams_to_portal.py で動画・問題・Clarityタグを注入し本番デプロイ"
+          },
+          {
+            "trigger": "常時観測 (Microsoft Clarity z2x7y3u61v)",
+            "action": "ヒートマップ・quiz_start・slide_open・print_pdf・tutorial_hide を分析"
+          }
+        ]
+      },
+      "analytics_detail": {
+        "source": "Local Audit + Microsoft Clarity (z2x7y3u61v)",
+        "metrics": [
+          {
+            "name": "公開ハブ収録数",
+            "value": "10コンテンツ"
+          },
+          {
+            "name": "Clarity計測科目",
+            "value": "5 / 5科目 (204確認済)"
+          }
+        ],
+        "recent_items": [
+          {
+            "title": "解剖学（後期）",
+            "views": "569問 / 動画○ / Clarity○"
+          },
+          {
+            "title": "解剖学実習（後期）",
+            "views": "300問 / 動画○ / Clarity○"
+          },
+          {
+            "title": "運動学（後期）",
+            "views": "303問 / 動画○ / Clarity○"
+          },
+          {
+            "title": "生理学（後期）",
+            "views": "910問 / 動画○ / Clarity○"
+          },
+          {
+            "title": "生理学実習（後期）",
+            "views": "443問 / 動画○ / Clarity○"
           }
         ]
       }
