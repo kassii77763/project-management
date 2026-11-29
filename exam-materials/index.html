@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>1年後期 期末試験対策コックピット | OCR PT</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --border: #dfe5ec;
+      --text: #182230;
+      --text-muted: #5b6778;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --red: #dc2626;
+      --red-soft: #fef2f2;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --slate: #64748b;
+      --slate-soft: #f1f5f9;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --radius: 12px;
+      --sidebar-w: 280px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Yu Gothic UI", "Hiragino Kaku Gothic ProN", "Meiryo", system-ui, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: var(--sidebar-w);
+      flex-shrink: 0;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      padding: 16px 12px 32px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sidebar-brand {
+      padding: 6px 10px 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 6px;
+    }
+
+    .sidebar-brand h2 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .sidebar-brand p {
+      margin: 2px 0 0;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .nav-group-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px 10px 4px;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+      text-align: left;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text);
+      padding: 7px 9px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+
+    .nav-item:hover {
+      background: var(--surface-subtle);
+    }
+
+    .nav-item.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: #99f6e4;
+    }
+
+    .nav-badges {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .mini-badge {
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mb-red {
+      background: var(--red-soft);
+      color: var(--red);
+      border: 1px solid #fecaca;
+    }
+
+    .mb-green {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .mb-blue {
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    .mb-slate {
+      background: var(--slate-soft);
+      color: var(--slate);
+    }
+
+    /* Main */
+    .main-wrap {
+      flex: 1;
+      min-width: 0;
+      padding: 20px 24px 64px;
+      max-width: 1200px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .topbar h1 {
+      margin: 0;
+      font-size: 1.28rem;
+      font-weight: 700;
+    }
+
+    .topbar .subtitle {
+      margin: 3px 0 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-subtle);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #0d635c;
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .pill-green {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .pill-amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .pill-red {
+      background: var(--red-soft);
+      color: var(--red);
+    }
+
+    .pill-blue {
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    .pill-purple {
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    .pill-slate {
+      background: var(--slate-soft);
+      color: var(--slate);
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.04rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .kpi-val {
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin: 3px 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* Alert box for missing recording days */
+    .alert-box {
+      background: var(--red-soft);
+      border: 1.5px solid #fecaca;
+      border-left: 5px solid var(--red);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+
+    .alert-box h3 {
+      margin: 0 0 6px;
+      font-size: 0.98rem;
+      color: #991b1b;
+    }
+
+    .alert-box p {
+      margin: 0 0 10px;
+      font-size: 0.82rem;
+      color: #7f1d1d;
+    }
+
+    .missing-days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 8px;
+    }
+
+    .missing-day-chip {
+      background: #fff;
+      border: 1px solid #fecaca;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.78rem;
+    }
+
+    .missing-day-chip strong {
+      color: var(--red);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Summary Table */
+    .summary-table-wrap {
+      overflow-x: auto;
+    }
+
+    table.summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.81rem;
+    }
+
+    table.summary-table th,
+    table.summary-table td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    table.summary-table th {
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
+
+    table.summary-table tr.clickable-row {
+      cursor: pointer;
+      transition: background 0.1s ease;
+    }
+
+    table.summary-table tr.clickable-row:hover {
+      background: var(--surface-subtle);
+    }
+
+    /* Diagrams & Strategy */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .diagram-box {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    svg {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .strategy-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .strategy-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 13px;
+      background: var(--surface-subtle);
+    }
+
+    .strategy-item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      margin-bottom: 3px;
+    }
+
+    .strategy-item p {
+      margin: 0;
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    /* Subject Detail: Schedule Rows */
+    .detail-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .subj-note {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      background: var(--surface-subtle);
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin: 0 0 14px;
+    }
+
+    .session-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .session-row {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 12px;
+      align-items: stretch;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-subtle);
+    }
+
+    .session-meta-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .session-no {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .session-topic {
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .session-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .slot-box {
+      border-radius: 8px;
+      padding: 8px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+      font-size: 0.79rem;
+    }
+
+    .slot-ok {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: var(--text);
+    }
+
+    .slot-missing {
+      background: var(--red-soft);
+      border: 2px solid var(--red);
+      color: #991b1b;
+    }
+
+    .slot-future {
+      background: var(--purple-soft);
+      border: 2px solid var(--purple);
+      color: #5b21b6;
+    }
+
+    .slot-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 0.76rem;
+    }
+
+    .slot-files {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+
+    /* Drive 4-category grid */
+    .drive-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .drive-cat-card {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      background: var(--surface-subtle);
+    }
+
+    .drive-cat-card.warn-red {
+      background: var(--red-soft);
+      border: 2px solid var(--red);
+    }
+
+    .drive-cat-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 8px;
+    }
+
+    .drive-file-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      max-height: 240px;
+      overflow-y: auto;
+      line-height: 1.65;
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .phase-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px;
+      background: var(--surface-subtle);
+    }
+
+    .phase-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .phase-card h3 {
+      margin: 4px 0 8px;
+      font-size: 0.92rem;
+    }
+
+    .phase-card ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 980px) {
+      .app-shell {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .session-row,
+      .drive-grid,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .kpi-grid,
+      .roadmap-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="../" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;color:var(--accent);text-decoration:none;margin-bottom:6px;">← Project Portfolio Map へ戻る</a>
+        <h2>期末対策コックピット</h2>
+        <p>公式日程 × PLAUD × Drive 厳格監査</p>
+      </div>
+      <button class="nav-item active" id="nav-overview" onclick="selectView('overview')">
+        <span>📊 全体サマリー・過不足表</span>
+      </button>
+      <div class="nav-group-label">🔥 最優先（持込不可・筆記）</div>
+      <div id="sidebar-exam-high"></div>
+      <div class="nav-group-label">📘 持込OK・Web反復（優先度低）</div>
+      <div id="sidebar-exam-low"></div>
+      <div class="nav-group-label">📋 レポート・実技・平常点</div>
+      <div id="sidebar-nonexam"></div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-wrap">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">1年後期 期末試験対策コックピット（厳格監査版）</h1>
+          <p class="subtitle" id="page-subtitle">公式スケジュール（9〜12月）× PLAUD実日(JST) × Drive純粋レジュメ（誤爆ゼロ集計）</p>
+        </div>
+        <div class="topbar-actions">
+          <span id="scan-badge" class="pill pill-slate">監査基準日: 読込中...</span>
+          <a class="btn" href="https://pt-student-portal.pages.dev/classmate" target="_blank" rel="noopener" style="text-decoration:none;">🚀 クラスメイト用ハブ</a>
+          <a class="btn" href="https://pt-student-portal.pages.dev/exams/seirigaku/" target="_blank" rel="noopener" style="text-decoration:none;">生理学(910)</a>
+          <a class="btn" href="https://pt-student-portal.pages.dev/exams/anatomy/" target="_blank" rel="noopener" style="text-decoration:none;">解剖学(569)</a>
+          <a class="btn" href="../" style="text-decoration:none;">🧭 マネジメントへ戻る</a>
+          <button id="rescan-btn" class="btn btn-primary" onclick="rescanDrive()">最新スナップショット再読込</button>
+        </div>
+      </header>
+
+      <!-- VIEW 1: OVERVIEW -->
+      <div id="view-overview">
+        <section class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">対象科目（後期・通年）</div>
+            <div class="kpi-val" id="kpi-total">16科目</div>
+            <div class="kpi-sub">最優先(持込不可) 8 / 低優先 4 / 非筆記 4</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">PLAUD 実日カバー率（11/25迄）</div>
+            <div class="kpi-val" id="kpi-plaud-rate" style="color: var(--accent);">-</div>
+            <div class="kpi-sub" id="kpi-plaud-sub">公式実施コマ数とのJST日時一致率</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Drive 純粋講義レジュメ（後期）</div>
+            <div class="kpi-val" id="kpi-lectures" style="color: var(--blue);">-</div>
+            <div class="kpi-sub" id="kpi-past-sub">過去問・先輩資料: -本（自作アプリ・前期除外）</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">PLAUD録音ゼロの授業日</div>
+            <div class="kpi-val" id="kpi-miss-days" style="color: var(--red);">-</div>
+            <div class="kpi-sub">未同期・欠席・録り忘れの確認対象日</div>
+          </div>
+        </section>
+
+        <!-- Missing Recording Days Alert -->
+        <section class="alert-box" id="missing-days-box" style="display:none;">
+          <h3>⚠️ PLAUDクラウドに録音が1本も見つからない授業日（9月〜11/25）</h3>
+          <p>公式スケジュールでは授業があったのに、PLAUD（JST変換）上に該当日の録音が0件です。デバイス未同期・休講反映漏れ・欠席を切り分ける必要があります（特に
+            <strong>11/10〜11/17の7授業日連続</strong> と <strong>11/24〜11/26</strong> を要確認）。</p>
+          <div class="missing-days-grid" id="missing-days-grid"></div>
+        </section>
+
+        <!-- Strict Fact-Based Summary Table -->
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title"><span class="step-num">★</span>全16科目 厳格過不足テーブル（誤爆ゼロ版）</h2>
+            <p class="section-desc">行クリックで各科目の「実施日カレンダー × PLAUD録音」と「Drive実在ファイル一覧」へ移動します</p>
+          </div>
+          <div class="summary-table-wrap">
+            <table class="summary-table">
+              <thead>
+                <tr>
+                  <th>優先区分</th>
+                  <th>科目名</th>
+                  <th>単位</th>
+                  <th>公式日程<br><span style="font-weight:400;">(実施済/12月予定)</span></th>
+                  <th>🎙️ PLAUD実日照合<br><span style="font-weight:400;">(有/済・欠損日)</span></th>
+                  <th>📦 概算充足率</th>
+                  <th>📄 Drive純粋レジュメ<br><span style="font-weight:400;">(アプリ・シラバス除外)</span></th>
+                  <th>📚 過去問<br><span style="font-weight:400;">/ 先輩</span></th>
+                  <th>実態・次の一手</th>
+                </tr>
+              </thead>
+              <tbody id="summary-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Architecture Diagram & Strategy -->
+        <section class="grid-2">
+          <div class="section" style="margin-bottom:0;">
+            <div class="section-header">
+              <h2 class="section-title"><span class="step-num">1</span>全体図解：一次情報保護 × トークン節約設計</h2>
+              <p class="section-desc">raw/（削らない原本）を正とし、用途ごとに分業します</p>
+            </div>
+            <div class="diagram-box">
+              <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="情報源とツールの分業アーキテクチャ図">
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6"
+                    orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+                  </marker>
+                </defs>
+                <rect x="12" y="16" width="175" height="48" rx="8" fill="#fff" stroke="#059669" stroke-width="2" />
+                <text x="22" y="36" font-size="11.5" font-weight="700" fill="#182230">Google Drive (G:\OCR)</text>
+                <text x="22" y="53" font-size="10" fill="#059669">✅ レジュメ・saishi_final.xlsx</text>
+
+                <rect x="12" y="74" width="175" height="48" rx="8" fill="#fff" stroke="#059669" stroke-width="2" />
+                <text x="22" y="94" font-size="11.5" font-weight="700" fill="#182230">公式日程表 (.xlsx)</text>
+                <text x="22" y="111" font-size="10" fill="#059669">✅ 9〜12月全コマ確定</text>
+
+                <rect x="12" y="132" width="175" height="48" rx="8" fill="#fff" stroke="#059669" stroke-width="2" />
+                <text x="22" y="152" font-size="11.5" font-weight="700" fill="#182230">PLAUD（134件・JST）</text>
+                <text x="22" y="169" font-size="10" fill="#059669">✅ raw/ 33本分割同期済</text>
+
+                <rect x="12" y="190" width="175" height="44" rx="8" fill="#fff" stroke="#dc2626" stroke-width="1.5"
+                  stroke-dasharray="4 3" />
+                <text x="22" y="210" font-size="11.5" font-weight="700" fill="#182230">手元紙・未同期PLAUD</text>
+                <text x="22" y="225" font-size="10" fill="#dc2626">📝 赤枠・未録音日を回収</text>
+
+                <line x1="190" y1="40" x2="235" y2="95" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" />
+                <line x1="190" y1="98" x2="235" y2="105" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" />
+                <line x1="190" y1="156" x2="235" y2="120" stroke="#64748b" stroke-width="1.5"
+                  marker-end="url(#arrow)" />
+
+                <rect x="242" y="42" width="160" height="90" rx="9" fill="#e6f4f1" stroke="#0f766e" stroke-width="2" />
+                <text x="252" y="64" font-size="12" font-weight="700" fill="#0f766e">raw/（無損失マスター）</text>
+                <text x="252" y="83" font-size="10" fill="#182230">• 一次情報を1文字も削らない</text>
+                <text x="252" y="99" font-size="10" fill="#182230">• 日時・授業ごとに分割済</text>
+                <text x="252" y="115" font-size="10" fill="#182230">• そのままNotebookLMへ</text>
+
+                <rect x="242" y="148" width="160" height="78" rx="9" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+                <text x="252" y="170" font-size="12" font-weight="700" fill="#1d4ed8">Colab 一括処理</text>
+                <text x="252" y="188" font-size="10" fill="#182230">• 人間用の無損失マップ生成</text>
+                <text x="252" y="204" font-size="10" fill="#182230">• 解剖/評価PDFから図版抽出</text>
+
+                <line x1="405" y1="78" x2="438" y2="62" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" />
+                <line x1="405" y1="185" x2="438" y2="165" stroke="#64748b" stroke-width="1.5"
+                  marker-end="url(#arrow)" />
+
+                <rect x="444" y="26" width="145" height="68" rx="8" fill="#fff" stroke="#d97706" stroke-width="2" />
+                <text x="453" y="46" font-size="11.5" font-weight="700" fill="#182230">NotebookLM</text>
+                <text x="453" y="63" font-size="10" fill="#d97706">⚠ 再認証後に</text>
+                <text x="453" y="79" font-size="10" fill="#5b6778">画像クイズ実機検証</text>
+
+                <rect x="444" y="112" width="145" height="92" rx="8" fill="#fff" stroke="#dc2626" stroke-width="2" />
+                <text x="453" y="132" font-size="11.5" font-weight="700" fill="#182230">ゼロから問題構築</text>
+                <text x="453" y="150" font-size="10" fill="#dc2626">🔥 解剖・評価・ADL</text>
+                <text x="453" y="167" font-size="10" fill="#5b6778">資料回収後に過去問</text>
+                <text x="453" y="183" font-size="10" fill="#5b6778">×図版アプリを制作</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="section" style="margin-bottom:0;">
+            <div class="section-header">
+              <h2 class="section-title"><span class="step-num">2</span>科目タイプ別の攻略パターン</h2>
+              <p class="section-desc">5パターン（リハ丸不使用）</p>
+            </div>
+            <div class="strategy-list">
+              <div class="strategy-item">
+                <div class="strategy-item-head"><span>🔥 Type 1: 深掘り＋図版＋スライド直結</span><span
+                    class="pill pill-green">MVP完了(2科目)</span></div>
+                <p><strong>解剖学(166問)・解剖学実習(99問)</strong>：小テスト1・2＋後半単元＋先生用スライド<code>#page=N</code>直開き対応。</p>
+              </div>
+              <div class="strategy-item">
+                <div class="strategy-item-head"><span>📘 Type 2: 小シラバス準拠（ゼロから構築）</span><span
+                    class="pill pill-blue">2科目</span></div>
+                <p><strong>理学療法評価学Ⅰ(4単)・ADL(2単)</strong>：リハ丸は使わず小テスト＋α難易度で新規構築。</p>
+              </div>
+              <div class="strategy-item">
+                <div class="strategy-item-head"><span>⚡ Type 4: NotebookLM高速量産型</span><span
+                    class="pill pill-amber">4科目(最優先)</span></div>
+                <p><strong>病理学概論・臨床心理学・運動学・統計学</strong>：資料・録音回収後にQuiz量産。</p>
+              </div>
+              <div class="strategy-item">
+                <div class="strategy-item-head"><span>🌐 Type 3/4L: 生理学Web・持込OK</span><span
+                    class="pill pill-green">生理2科目MVP完了</span></div>
+                <p><strong>生理学(910問)・生理実習(443問)</strong>：全問収集＆分離済。<strong>地域福祉学・人間発達学</strong>は最小限。</p>
+              </div>
+              <div class="strategy-item">
+                <div class="strategy-item-head"><span>📋 Type 5: レポート・実技・平常点</span><span
+                    class="pill pill-slate">4科目</span></div>
+                <p><strong>人間関係学(レポ変更)・理学療法演習Ⅱ・評価臨床実習Ⅰ・臨床ゼミナールⅠ</strong>。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Roadmap -->
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title"><span class="step-num">3</span>12月完成までのロードマップ</h2>
+            <p class="section-desc">まず「録音ゼロ日・紙プリント未スキャン」の回収を完了してから問題構築へ進みます</p>
+          </div>
+          <div class="roadmap-grid">
+            <div class="phase-card">
+              <div class="phase-tag">Phase 1｜いまここ</div>
+              <h3>資料＆未同期録音の回収</h3>
+              <ul>
+                <li>11/10〜17・11/24〜25のPLAUD同期確認</li>
+                <li>ADL第3-4/8-9回・地域福祉・臨床心理プリントスキャン</li>
+                <li>NotebookLM再認証＆画像クイズ検証</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">Phase 2｜回収後すぐ</div>
+              <h3>連続録音の分割完了</h3>
+              <ul>
+                <li>PLAUD不足の少ない主要科目からraw/へ切り分け</li>
+                <li>Colabで人間用マップ（structured/）生成</li>
+                <li>生理実習(20%)・臨床心理(30%)レポ要件確定</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">Phase 3｜12月 前〜中旬</div>
+              <h3>ゼロから問題・アプリ作成</h3>
+              <ul>
+                <li>解剖系：図版抽出＋五肢択一/断面図アプリ</li>
+                <li>評価学Ⅰ・ADL：小テスト準拠＋図版で新規作成</li>
+                <li>病理・心理・運動・統計：NotebookLM量産</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">Phase 4｜12月下旬〜</div>
+              <h3>弱点潰し ＆ 反復演習</h3>
+              <ul>
+                <li>生理学Web周回＋地域福祉「国試・羅針盤」仕上げ</li>
+                <li>評価学Ⅰ実技 × 評価実習OSCE連動</li>
+                <li>赤点リスク科目の最終総点検</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 2: SUBJECT DETAIL -->
+      <div id="view-subject" style="display:none;"></div>
+    </main>
+  </div>
+
+  <script>
+    let currentData = null;
+    let activeView = "overview";
+    let onlyMissingRecordings = false;
+
+    const LOW_PRIORITY_EXAM = new Set(["地域福祉学", "人間発達学", "生理学", "生理学実習"]);
+
+    function getVer(s) {
+      return s.verified || {
+        conducted_count: 0, future_count: 0,
+        plaud_matched_count: 0, plaud_missing_count: 0,
+        plaud_missing_dates: [], schedule_rows: [],
+        drive_audit: { lectures_late: [], lectures_early: [], past_exams: [], quizzes: [], other: [] }
+      };
+    }
+
+    function renderSidebar(subjects) {
+      const highEl = document.getElementById("sidebar-exam-high");
+      const lowEl = document.getElementById("sidebar-exam-low");
+      const nonExamEl = document.getElementById("sidebar-nonexam");
+
+      const makeBtn = (s) => {
+        const v = getVer(s);
+        const lecCount = (v.drive_audit?.lectures_late || []).length;
+        const pMiss = v.plaud_missing_count || 0;
+        const isAct = activeView === s.name ? "active" : "";
+
+        const lecBadge = lecCount > 0
+          ? `<span class="mini-badge mb-blue" title="Drive純粋後期レジュメ">資${lecCount}</span>`
+          : `<span class="mini-badge mb-red" title="後期レジュメ0本">資0</span>`;
+
+        let recBadge = "";
+        if (v.conducted_count > 0) {
+          recBadge = pMiss === 0
+            ? `<span class="mini-badge mb-green" title="公式実施日の録音完備">録OK</span>`
+            : `<span class="mini-badge mb-red" title="録音未検出回数">録-${pMiss}</span>`;
+        } else {
+          recBadge = `<span class="mini-badge mb-slate">0回</span>`;
+        }
+
+        return `
+      <button class="nav-item ${isAct}" onclick="selectView('${s.name}')">
+        <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${s.name}</span>
+        <span class="nav-badges">${lecBadge}${recBadge}</span>
+      </button>
+    `;
+      };
+
+      const highSubs = subjects
+        .filter(s => s.evaluation.exam > 0 && !LOW_PRIORITY_EXAM.has(s.name))
+        .sort((a, b) => {
+          const va = getVer(a), vb = getVer(b);
+          const aL = (va.drive_audit?.lectures_late || []).length;
+          const bL = (vb.drive_audit?.lectures_late || []).length;
+          if ((aL === 0) !== (bL === 0)) return aL === 0 ? -1 : 1;
+          return b.credits - a.credits || aL - bL;
+        });
+      const lowSubs = subjects.filter(s => s.evaluation.exam > 0 && LOW_PRIORITY_EXAM.has(s.name));
+      const nonExamSubs = subjects.filter(s => s.evaluation.exam === 0);
+
+      highEl.innerHTML = highSubs.map(makeBtn).join("");
+      lowEl.innerHTML = lowSubs.map(makeBtn).join("");
+      nonExamEl.innerHTML = nonExamSubs.map(makeBtn).join("");
+      document.getElementById("nav-overview").classList.toggle("active", activeView === "overview");
+    }
+
+    function selectView(viewName) {
+      activeView = viewName;
+      if (!currentData) return;
+      renderSidebar(currentData.subjects);
+
+      const ov = document.getElementById("view-overview");
+      const sv = document.getElementById("view-subject");
+
+      if (viewName === "overview") {
+        ov.style.display = "block";
+        sv.style.display = "none";
+        document.getElementById("page-title").textContent = "1年後期 期末試験対策コックピット（厳格監査版）";
+        document.getElementById("page-subtitle").textContent = "公式スケジュール（9〜12月）× PLAUD実日(JST) × Drive純粋レジュメ（誤爆ゼロ集計）";
+      } else {
+        ov.style.display = "none";
+        sv.style.display = "block";
+        const subj = currentData.subjects.find(s => s.name === viewName);
+        if (subj) renderSubjectDetail(subj);
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderSummaryTable(subjects) {
+      const tbody = document.getElementById("summary-table-body");
+      const order = (s) => {
+        if (s.evaluation.exam === 0) return 3;
+        if (LOW_PRIORITY_EXAM.has(s.name)) return 2;
+        return 1;
+      };
+
+      const sorted = [...subjects].sort((a, b) => {
+        const oa = order(a), ob = order(b);
+        if (oa !== ob) return oa - ob;
+        const la = (getVer(a).drive_audit?.lectures_late || []).length;
+        const lb = (getVer(b).drive_audit?.lectures_late || []).length;
+        if ((la === 0) !== (lb === 0)) return la === 0 ? -1 : 1;
+        return b.credits - a.credits;
+      });
+
+      tbody.innerHTML = sorted.map(s => {
+        const v = getVer(s);
+        const da = v.drive_audit || { lectures_late: [], lectures_early: [], past_exams: [], quizzes: [], other: [] };
+        const lecN = da.lectures_late.length;
+        const pastN = da.past_exams.length;
+
+        let tierBadge = `<span class="pill pill-red">🔥 最優先</span>`;
+        if (s.evaluation.exam === 0) tierBadge = `<span class="pill pill-slate">📋 非筆記</span>`;
+        else if (LOW_PRIORITY_EXAM.has(s.name)) tierBadge = `<span class="pill pill-blue">📘 低優先</span>`;
+
+        const schedCell = v.conducted_count > 0
+          ? `<strong>${v.conducted_count}回</strong> <span style="color:var(--text-muted);font-size:0.75rem;">(+12月 ${v.future_count}回)</span>`
+          : `<span style="color:var(--text-muted);">実習/別途</span>`;
+
+        let plaudCell = `<span class="pill pill-slate">-</span>`;
+        if (v.conducted_count > 0) {
+          if (v.plaud_missing_count === 0) {
+            plaudCell = `<span class="pill pill-green">✅ ${v.plaud_matched_count}/${v.conducted_count}回</span>`;
+          } else {
+            const missPreview = (v.plaud_missing_dates || []).slice(0, 2).map(d => d.slice(5, 10)).join(", ");
+            const more = v.plaud_missing_count > 2 ? ` 他${v.plaud_missing_count - 2}` : "";
+            plaudCell = `<span class="pill pill-red">⚠️ ${v.plaud_matched_count}/${v.conducted_count}回</span><div style="font-size:0.71rem;color:var(--red);margin-top:2px;">欠: ${missPreview}${more}</div>`;
+          }
+        }
+
+        let lecCell = lecN === 0
+          ? `<span class="pill pill-red">❌ 0本</span>`
+          : (v.conducted_count > 0 && lecN < v.conducted_count * 0.6 && s.name !== "生理学")
+            ? `<span class="pill pill-amber">⚠️ ${lecN}本 (少)</span>`
+            : `<span class="pill pill-green">✅ ${lecN}本</span>`;
+        if (s.name === "生理学" && lecN === 0) {
+          lecCell = `<span class="pill pill-amber">0本 (前期フォルダに混在)</span>`;
+        }
+
+        const pastCell = pastN > 0 ? `<span class="pill pill-blue">${pastN}本</span>` : `<span style="color:var(--text-muted);">-</span>`;
+
+        const quizN = da.quizzes.length;
+        let action = s.notes;
+        if (s.name === "日常生活活動学") action = `純粋レジュメ${lecN}本(第1,2,5-6,7回)。第3-4(9/4)・第8-9(9/12)の紙/PDF＋確認テスト回収（録音${v.plaud_matched_count}/${v.conducted_count}回）`;
+        else if (s.name === "病理学概論") action = `11/6(1回分)録音要約済。11/13録音なし・レジュメ${lecN}本(教科書「総論」＋プリント回収)`;
+        else if (s.name === "臨床心理学") action = `レジュメ${lecN}本・録音${v.plaud_matched_count}/${v.conducted_count}回。第4回以降の紙プリントスキャン＋レポ30%要件確認`;
+        else if (s.name === "地域福祉学") action = `🎒持込OK｜レジュメ${lecN}本・録音${v.plaud_matched_count}/${v.conducted_count}回。国試問題＆羅針盤まとめ済＋プリントスキャン`;
+        else if (s.name === "人間発達学") action = `🎒持込OK｜レジュメ${lecN}本・録音${v.plaud_matched_count}/${v.conducted_count}回。12月第10〜15回待ち`;
+        else if (s.name === "解剖学") action = `Moodle回収済(後期${lecN}本・過去問${pastN}本・録音${v.plaud_matched_count}/${v.conducted_count}回)。脳血管図版と欠損録音を確認`;
+        else if (s.name === "解剖学実習") action = `Moodle回収済(後期${lecN}本・過去問${pastN}本・録音${v.plaud_matched_count}/${v.conducted_count}回)。11/10,17,24録音・下肢筋学確認`;
+        else if (s.name === "理学療法評価学Ⅰ") action = `4単位最重要｜純粋レジュメ${lecN}本・過去問${pastN}本・録音${v.plaud_matched_count}/${v.conducted_count}回。確認テスト全回収後に構築`;
+        else if (s.name === "運動学") action = `レジュメ${lecN}本・小テ${quizN}本・録音${v.plaud_matched_count}/${v.conducted_count}回(10/9,10/30欠)。順調`;
+        else if (s.name === "統計学") action = `資料${lecN}本・過去問${pastN}本完備。10/9,30,11/13録音と持込電卓仕様確認`;
+        else if (s.name === "生理学") action = `生理学Web中心（問題集不要）。後期生理学Ⅱ資料${lecN}本・録音${v.plaud_matched_count}/${v.conducted_count}回`;
+        else if (s.name === "生理学実習") action = `生理学Web中心＋レポ20%。Moodle回収済(${lecN}本)・録音${v.plaud_matched_count}/${v.conducted_count}回`;
+        else if (s.name === "人間関係学") action = `レポート課題に変更（録音${v.plaud_matched_count}/${v.conducted_count}回あり、レジュメ${lecN}本）`;
+        else if (s.name === "評価臨床実習Ⅰ") action = `後期フォルダ${lecN}本（前期見学44本は除外済）。OSCE 25%は評価学Ⅰと連動`;
+
+        return `
+      <tr class="clickable-row" onclick="selectView('${s.name}')">
+        <td>${tierBadge}</td>
+        <td><strong>${s.name}</strong></td>
+        <td>${s.credits}</td>
+        <td>${schedCell}</td>
+        <td>${plaudCell}</td>
+        <td>${typeof s.estimated_coverage_pct === "number" ? `<span class="pill ${s.estimated_coverage_pct >= 75 ? "pill-green" : (s.estimated_coverage_pct >= 45 ? "pill-amber" : "pill-red")}">${s.estimated_coverage_pct}%</span>` : `<span class="pill pill-slate">非筆記</span>`}</td>
+        <td>${lecCell}</td>
+        <td>${pastCell}</td>
+        <td style="color:var(--text-muted);font-size:0.76rem;max-width:300px;">${action}</td>
+      </tr>
+    `;
+      }).join("");
+    }
+
+    function renderSubjectDetail(s) {
+      const v = getVer(s);
+      const da = v.drive_audit || { lectures_late: [], lectures_early: [], past_exams: [], quizzes: [], other: [] };
+      const ev = s.evaluation;
+
+      document.getElementById("page-title").textContent = `${s.name}｜厳格監査（日程・録音・Drive実態）`;
+      document.getElementById("page-subtitle").textContent = `${s.term} ・ ${s.credits}単位 ・ 担当: ${s.teacher} ・ 筆記${ev.exam}% / 小テ${ev.quiz}% / レポ${ev.report}% / 他${ev.other}%`;
+
+      const rows = v.schedule_rows || [];
+      const visibleRows = onlyMissingRecordings ? rows.filter(r => !r.is_future && !r.has_plaud) : rows;
+      const ta = s.transcript_audit || { slots: {}, exam_hints: [] };
+      const taSlots = ta.slots || {};
+      const examHints = ta.exam_hints || [];
+
+      const sv = document.getElementById("view-subject");
+      sv.innerHTML = `
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">📅 公式授業回数（9〜12月）</div>
+        <div class="kpi-val">${v.conducted_count}回実施</div>
+        <div class="kpi-sub">12月予定（紫枠）: ${v.future_count}回</div>
+      </div>
+      <div class="kpi-card" style="border-left:4px solid ${v.plaud_missing_count > 0 ? "var(--red)" : "var(--green)"};">
+        <div class="kpi-label">🎙️ PLAUD実日照合（JST）</div>
+        <div class="kpi-val" style="color:${v.plaud_missing_count > 0 ? "var(--red)" : "var(--green)"};">${v.plaud_matched_count} / ${v.conducted_count}回</div>
+        <div class="kpi-sub">録音未検出（赤枠）: ${v.plaud_missing_count}回</div>
+      </div>
+      <div class="kpi-card" style="border-left:4px solid ${da.lectures_late.length === 0 ? "var(--red)" : "var(--blue)"};">
+        <div class="kpi-label">📄 Drive純粋レジュメ（後期）</div>
+        <div class="kpi-val" style="color:${da.lectures_late.length === 0 ? "var(--red)" : "var(--blue)"};">${da.lectures_late.length}本</div>
+        <div class="kpi-sub">自作アプリ・シラバス・前期分を除外した実数</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">📚 過去問・先輩 ／ 📝 小テスト</div>
+        <div class="kpi-val">${da.past_exams.length}本 / ${da.quizzes.length}本</div>
+        <div class="kpi-sub">${ev.other_detail || "シラバス評価確定"}</div>
+      </div>
+    </section>
+
+    <p class="subj-note"><strong>監査メモ・方針:</strong> ${s.notes}</p>
+
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">🎯 文字起こし本文から抽出した「テスト・試験範囲・重要発言」</h2>
+        <span class="pill ${examHints.length ? "pill-amber" : "pill-slate"}">${examHints.length}件ヒット</span>
+      </div>
+      ${examHints.length ? `
+        <ul class="drive-file-list" style="max-height:220px;">
+          ${examHints.map(h => `<li><strong>[${h.date} ${h.time} ${h.slot}]</strong> ${h.text}</li>`).join("")}
+        </ul>
+      ` : `<p class="section-desc">該当データなし、または公開スナップショット保護のためローカル版コックピット（http://127.0.0.1:8765/）で参照します。</p>`}
+    </section>
+
+    <section class="section">
+      <div class="detail-controls">
+        <div>
+          <h2 class="section-title">📅 公式授業カレンダー × PLAUD録音（日付・時限 1対1照合）</h2>
+          <p class="section-desc"><strong>通常枠</strong>＝同日同時限の録音あり ／ <strong style="color:var(--red);">赤枠</strong>＝録音未検出 ／ <strong style="color:var(--purple);">紫枠</strong>＝12月の予定</p>
+        </div>
+        <button class="btn ${onlyMissingRecordings ? "btn-primary" : ""}" onclick="toggleMissingRecs()">
+          ${onlyMissingRecordings ? "🔴 録音欠損日のみ表示中" : "すべて表示（録音欠損日のみに絞る）"}
+        </button>
+      </div>
+
+      ${visibleRows.length === 0 ? `<p class="section-desc" style="padding:12px 0;">該当する授業コマはありません。</p>` : `
+        <div class="session-list">
+          ${visibleRows.map(r => {
+        const cls = r.is_future ? "slot-future" : (r.has_plaud ? "slot-ok" : "slot-missing");
+        const badge = r.is_future ? "🟣 12月予定（未実施）" : (r.has_plaud ? "✅ 録音あり" : "❌ 録音未検出");
+        const ts = taSlots[`${r.date}|${r.slot}`];
+        let tsHtml = "";
+        if (ts) {
+          const kwTxt = (ts.top_keywords || []).join(", ") || "一般";
+          const stBadge = ts.status === "ok"
+            ? `<span class="pill pill-green" style="margin-right:6px;">📝 本文一致 (${ts.chars}字 / 語: ${kwTxt})</span>`
+            : (ts.status === "review_needed"
+              ? `<span class="pill pill-amber" style="margin-right:6px;">⚠️ 要確認・別単元/雑談可能性 (${ts.chars}字 / 語: ${kwTxt})</span>`
+              : `<span class="pill pill-amber" style="margin-right:6px;">⚠️ 短時間・連絡中心 (${ts.chars}字)</span>`);
+          tsHtml = `<div style="margin-top:6px;padding-top:6px;border-top:1px dashed #e2e8f0;font-size:0.74rem;color:var(--text-muted);">${stBadge}<span>💬 ${ts.excerpt || ""}</span></div>`;
+        }
+        return `
+              <div class="session-row">
+                <div class="session-meta-box">
+                  <div class="session-no">実施#${r.held_seq} ｜ ${r.date} (${r.weekday}) ${r.slot}</div>
+                  <div class="session-topic">${s.name}</div>
+                  <div class="session-sub">${r.note || "-"}</div>
+                </div>
+                <div class="slot-box ${cls}">
+                  <div class="slot-head">
+                    <span>🎙️ PLAUD録音（JST照合 × 本文解析）</span>
+                    <span>${badge}</span>
+                  </div>
+                  ${r.has_plaud ? `
+                    <ul class="slot-files">${r.plaud_matches.map(m => `<li><strong>${m.time}</strong> ${m.name}${m.partial ? `<span class="pill pill-amber" style="margin-left:6px;">⚠️ 途中切れ(実重なり${m.actual_overlap_min}分)</span>` : ""}</li>`).join("")}</ul>
+                    ${tsHtml}
+                  ` : (r.is_future ? `<span>今後の授業で録音予定</span>` : `<span>この日のこの時限に該当する録音がPLAUDクラウド上にありません（未同期・休講・欠席を確認）</span>`)}
+                </div>
+              </div>
+            `;
+      }).join("")}
+        </div>
+      `}
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">📄 Google Drive 実在ファイル一覧（カテゴリ別・誤爆ゼロ）</h2>
+        <p class="section-desc">ファイル名の数字や自作HTMLアプリによる水増しを排し、フォルダ内の実体をそのまま表示しています</p>
+      </div>
+      <div class="drive-grid">
+        <div class="drive-cat-card ${da.lectures_late.length === 0 ? "warn-red" : ""}">
+          <div class="drive-cat-head">
+            <span>📄 後期講義レジュメ・プリント</span>
+            <span class="pill ${da.lectures_late.length === 0 ? "pill-red" : "pill-blue"}">${da.lectures_late.length}本</span>
+          </div>
+          ${da.lectures_late.length ? `<ul class="drive-file-list">${da.lectures_late.map(f => `<li>${f}</li>`).join("")}</ul>` : `<p class="section-desc">後期レジュメが0本です（手元スキャン・Moodle確認・または前期フォルダ内を確認）</p>`}
+        </div>
+
+        <div class="drive-cat-card">
+          <div class="drive-cat-head">
+            <span>📚 過去問・先輩対策資料</span>
+            <span class="pill ${da.past_exams.length ? "pill-green" : "pill-slate"}">${da.past_exams.length}本</span>
+          </div>
+          ${da.past_exams.length ? `<ul class="drive-file-list">${da.past_exams.map(f => `<li>${f}</li>`).join("")}</ul>` : `<p class="section-desc">過去問・先輩資料はありません</p>`}
+        </div>
+
+        <div class="drive-cat-card">
+          <div class="drive-cat-head">
+            <span>📝 小テスト・プレテスト</span>
+            <span class="pill pill-slate">${da.quizzes.length}本</span>
+          </div>
+          ${da.quizzes.length ? `<ul class="drive-file-list">${da.quizzes.map(f => `<li>${f}</li>`).join("")}</ul>` : `<p class="section-desc">該当ファイルなし</p>`}
+        </div>
+
+        <div class="drive-cat-card">
+          <div class="drive-cat-head">
+            <span>⚙️ シラバス・自作アプリ・前期分等</span>
+            <span class="pill pill-slate">${da.other.length + da.lectures_early.length}本</span>
+          </div>
+          ${(da.other.length + da.lectures_early.length) ? `<ul class="drive-file-list">${[...da.other, ...da.lectures_early.map(x => "[前期] " + x)].map(f => `<li>${f}</li>`).join("")}</ul>` : `<p class="section-desc">該当ファイルなし</p>`}
+        </div>
+      </div>
+    </section>
+  `;
+    }
+
+    function toggleMissingRecs() {
+      onlyMissingRecordings = !onlyMissingRecordings;
+      const subj = currentData.subjects.find(s => s.name === activeView);
+      if (subj) renderSubjectDetail(subj);
+    }
+
+    function renderAll(data) {
+      currentData = data;
+      document.getElementById("scan-badge").textContent = `監査基準日: ${data.today || "2026-11-25"} ｜ Drive更新: ${data.scanned_at}`;
+
+      const subjects = data.subjects || [];
+      let sumCond = 0, sumPlaudOk = 0, sumLec = 0, sumPast = 0;
+      subjects.forEach(s => {
+        const v = getVer(s);
+        sumCond += v.conducted_count || 0;
+        sumPlaudOk += v.plaud_matched_count || 0;
+        sumLec += (v.drive_audit?.lectures_late || []).length;
+        sumPast += (v.drive_audit?.past_exams || []).length;
+      });
+
+      const rate = sumCond ? Math.round((sumPlaudOk / sumCond) * 100) : 0;
+      const missDays = data.missing_recording_days || [];
+
+      document.getElementById("kpi-plaud-rate").textContent = `${rate}% (${sumPlaudOk}/${sumCond})`;
+      document.getElementById("kpi-lectures").textContent = `${sumLec}本`;
+      document.getElementById("kpi-past-sub").textContent = `過去問・先輩資料: ${sumPast}本（自作HTML/前期除外）`;
+      document.getElementById("kpi-miss-days").textContent = `${missDays.length}日`;
+
+      const mBox = document.getElementById("missing-days-box");
+      const mGrid = document.getElementById("missing-days-grid");
+      if (missDays.length > 0) {
+        mBox.style.display = "block";
+        mGrid.innerHTML = missDays.map(d => `
+      <div class="missing-day-chip">
+        <strong>${d.date}</strong>：${(d.subjects || []).join("・")}
+      </div>
+    `).join("");
+      } else {
+        mBox.style.display = "none";
+      }
+
+      renderSidebar(subjects);
+      renderSummaryTable(subjects);
+      if (activeView !== "overview") {
+        const subj = subjects.find(s => s.name === activeView);
+        if (subj) renderSubjectDetail(subj);
+      }
+    }
+
+    async function loadData() {
+      const res = await fetch("./data.json", { cache: "no-store" });
+      if (res.ok) renderAll(await res.json());
+    }
+
+    async function rescanDrive() {
+      const btn = document.getElementById("rescan-btn");
+      btn.disabled = true;
+      btn.textContent = "再読込中...";
+      try {
+        const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
+        if (res.ok) renderAll(await res.json());
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "最新スナップショット再読込";
+      }
+    }
+
+    loadData();
+  </script>
+</body>
+
+</html>

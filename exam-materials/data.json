@@ -1,0 +1,5054 @@
+{
+  "project": "1年後期 期末試験対策プロジェクト（OCR PT学科）",
+  "scanned_at": "2026-11-28T14:05:37",
+  "today": "2026-11-26",
+  "missing_recording_days": [
+    {
+      "date": "2026-09-11",
+      "subjects": [
+        "日常生活活動学",
+        "理学療法評価学Ⅰ"
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "subjects": [
+        "人間発達学",
+        "地域福祉学",
+        "臨床ゼミナールⅠ"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "subjects": [
+        "理学療法演習Ⅱ",
+        "臨床心理学",
+        "解剖学"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "subjects": [
+        "理学療法演習Ⅱ",
+        "統計学",
+        "運動学"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "subjects": [
+        "生理学",
+        "解剖学実習"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "subjects": [
+        "人間発達学",
+        "地域福祉学",
+        "理学療法演習Ⅱ"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "subjects": [
+        "理学療法演習Ⅱ",
+        "臨床心理学",
+        "解剖学"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "subjects": [
+        "理学療法演習Ⅱ",
+        "病理学概論",
+        "統計学"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "subjects": [
+        "理学療法評価学Ⅰ"
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "name": "理学療法評価学Ⅰ",
+      "term": "後期",
+      "credits": 4,
+      "teacher": "中平 剛志 他",
+      "evaluation": {
+        "exam": 90,
+        "report": 0,
+        "quiz": 0,
+        "other": 10,
+        "other_detail": "実技試験10%"
+      },
+      "strategy_type": "Type2_QA_DB_and_Practical",
+      "estimated_coverage_pct": 80,
+      "estimated_missing_pct": 20,
+      "notes": "4単位の最重要科目。2023後期先輩過去問・自作Q&Aシートあり。実技10%はOSCEと連動。図版問題＋毎週の小テストより少し高めの難易度でゼロから問題構築。",
+      "sessions_total": 30,
+      "file_count": 33,
+      "plaud_count": 20,
+      "verified": {
+        "conducted_count": 29,
+        "future_count": 4,
+        "plaud_matched_count": 26,
+        "plaud_missing_count": 3,
+        "plaud_missing_dates": [
+          "2026-09-11(金) Ⅰ限(18:00)",
+          "2026-11-14(土) Ⅰ限(18:00)",
+          "2026-11-14(土) Ⅱ限(19:40)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-08-31",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平（OR）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:43(103m)",
+                "name": "08-31 講義: 後期オリエンテーションと理学療法評価学導入—受講形態・スケジュール・実技準備・成績評価",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-08-31",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平（プロセス）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:46-20:22(36m)",
+                "name": "実技導入：股関節外旋測定の基礎と理学療法評価プロセスの体系的学習",
+                "partial": false,
+                "actual_overlap_min": 36
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-01",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "松井（触診形態）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:56-22:09(253m)",
+                "name": "09-01 講義：理学療法評価学 - 形態測定と触診技術",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-09-01",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松井（触診形態）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:56-22:09(253m)",
+                "name": "09-01 講義：理学療法評価学 - 形態測定と触診技術",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-09-03",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "太田（ROM）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:58-21:47(229m)",
+                "name": "09-03 講義: 関節可動域（ROM）測定の基礎と臨床応用",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-09-03",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "太田（ROM）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:58-21:47(229m)",
+                "name": "09-03 講義: 関節可動域（ROM）測定の基礎と臨床応用",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-09-05",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川（筋力）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:15(76m)",
+                "name": "09-05 講義: 筋力検査概論とMMT判定基準の導入（肩関節実技準備",
+                "partial": false,
+                "actual_overlap_min": 75
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-09-05",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "大川（筋力）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:07(89m)",
+                "name": "09-05 講義：徒手筋力検査法（MMT）- 肩関節の評価",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-09-11",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "併記(PT評価学／ADL) 中平先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-09-19",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "松井（触診形態）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-21:40(221m)",
+                "name": "09-19 講義: 下肢触診と身体計測（肢長・周径・断端測定）の臨床評価実践",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-09-19",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松井（触診形態）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-21:40(221m)",
+                "name": "09-19 講義: 下肢触診と身体計測（肢長・周径・断端測定）の臨床評価実践",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-09-26",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "太田（ROM）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:55-21:08(193m)",
+                "name": "09-26 講義: 上肢ROM測定法と肩内外旋の実技解説（試験対策・運営注意",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-09-26",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "太田（ROM）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:55-21:08(193m)",
+                "name": "09-26 講義: 上肢ROM測定法と肩内外旋の実技解説（試験対策・運営注意",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-10-03",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川（筋力）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:55-21:08(193m)",
+                "name": "10-03 講義: 徒手筋力検査（MMT）の実技指導 - 肩・肘・股関節",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-10-03",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "大川（筋力）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:55-21:08(193m)",
+                "name": "10-03 講義: 徒手筋力検査（MMT）の実技指導 - 肩・肘・股関節",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 16,
+            "date": "2026-10-10",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "太田（ROM）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:56-21:12(196m)",
+                "name": "10-10 講義：下肢関節可動域（ROM）測定法と二関節筋の影響",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 17,
+            "date": "2026-10-10",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "太田（ROM）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:56-21:12(196m)",
+                "name": "10-10 講義：下肢関節可動域（ROM）測定法と二関節筋の影響",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 18,
+            "date": "2026-10-17",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川（筋力）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-21:09(190m)",
+                "name": "10-17 授業レビュー：下肢・体幹の運動学と徒手筋力検査",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 19,
+            "date": "2026-10-17",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "大川（筋力）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-21:09(190m)",
+                "name": "10-17 授業レビュー：下肢・体幹の運動学と徒手筋力検査",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 20,
+            "date": "2026-10-24",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平（感覚）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:11-20:59(168m)",
+                "name": "10-24 講義：理学療法評価学における感覚・神経学的評価と実技手法",
+                "partial": false,
+                "actual_overlap_min": 79
+              }
+            ]
+          },
+          {
+            "held_seq": 21,
+            "date": "2026-10-24",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平（感覚）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:11-20:59(168m)",
+                "name": "10-24 講義：理学療法評価学における感覚・神経学的評価と実技手法",
+                "partial": false,
+                "actual_overlap_min": 79
+              }
+            ]
+          },
+          {
+            "held_seq": 22,
+            "date": "2026-10-31",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "松井（反射）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:54-21:16(202m)",
+                "name": "10-31 講義・実習：神経学的反射検査の手技と所見の解釈",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 23,
+            "date": "2026-10-31",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松井（反射）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:54-21:16(202m)",
+                "name": "10-31 講義・実習：神経学的反射検査の手技と所見の解釈",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 24,
+            "date": "2026-11-07",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "西村（高次脳）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-22:09(249m)",
+                "name": "11-07 講義：高次脳機能障害の評価とリハビリテーション",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 25,
+            "date": "2026-11-07",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村（高次脳）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-22:09(249m)",
+                "name": "11-07 講義：高次脳機能障害の評価とリハビリテーション",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 26,
+            "date": "2026-11-14",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平（片麻痺）",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 27,
+            "date": "2026-11-14",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平（片麻痺）",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 28,
+            "date": "2026-11-21",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平（筋緊張）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-21:08(188m)",
+                "name": "11-21 授業：Brunnstrom検査と筋緊張評価の実技・判定",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 29,
+            "date": "2026-11-21",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平（筋緊張）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-21:08(188m)",
+                "name": "11-21 授業：Brunnstrom検査と筋緊張評価の実技・判定",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 30,
+            "date": "2026-11-28",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平（協調性）",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 31,
+            "date": "2026-11-28",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平（協調性）",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 32,
+            "date": "2026-12-26",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "併記((臨床ゼミ)  PT評価学Ⅰ🈡) 中平先生他",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 33,
+            "date": "2026-12-26",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "併記((臨床ゼミ)  PT評価学Ⅰ🈡) 中平先生他",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "【実技資料】理学療法評価学Ⅰ_MMT実技チェック表_ダニエルズ第10版基準.pdf",
+            "【講義】第15-16回_関節可動域測定_下肢ROM測定と制限因子・表記法.pdf",
+            "【講義】第17回_関節可動域測定_上肢・手指改訂基準.pdf",
+            "【講義】第18回_関節可動域測定_下肢・体幹改訂基準.pdf",
+            "【講義】第19回_関節可動域測定_顎関節計測と特殊検査法.pdf",
+            "評価学　高次脳機能.pdf",
+            "01_講義レジュメ・プリント\\【講義】第21-22回_反射検査_深部腱反射・表在病的反射と神経水準.pdf",
+            "01_講義レジュメ・プリント\\【講義】第25-26回_理学療法評価学Ⅰ_片麻痺機能検査①（運動麻痺・共同運動・連合反応）_中平先生.pdf",
+            "01_講義レジュメ・プリント\\【講義】第25-26回_理学療法評価学Ⅰ_片麻痺機能検査②（ブルンストロームテスト手順・判定）_中平先生.pdf",
+            "01_講義レジュメ・プリント\\【講義】第3-4回_触診補助資料_上肢下肢図解.pdf",
+            "01_講義レジュメ・プリント\\【講義】第3回_形態測定①_四肢長・周径.pdf",
+            "01_講義レジュメ・プリント\\【講義】第4回_触診②_上肢・下肢ランドマーク.pdf",
+            "01_講義レジュメ・プリント\\【講義】第5回_関節可動域測定_総論・手順・Endfeel.pdf",
+            "01_講義レジュメ・プリント\\【講義】第7-8回_筋力検査概論・MMT基礎.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [
+            "02_過去問・先輩対策資料\\【先輩対策】2023後期_理学療法評価学_要点まとめ・過去問.pdf"
+          ],
+          "quizzes": [
+            "02_過去問・先輩対策資料\\【小テスト】2026年度_理学療法評価学Ⅰ_確認テスト（形態測定・触診・ROM測定）.pdf"
+          ],
+          "other": [
+            "01_講義レジュメ・プリント\\【シラバス】第1回_コースオリエンテーション・受講マナー.pdf",
+            "03_シラバス・進行管理\\【シラバス】第21-22回_反射検査_松井先生シラバス.pdf",
+            "03_シラバス・進行管理\\【スケジュール】2026年度_評価学_筋力検査進行予定.pdf",
+            "03_シラバス・進行管理\\【スケジュール】2026年度_評価学_筋力検査進行予定.png",
+            "03_シラバス・進行管理\\【スケジュール】2026後期_集中講義・土曜講義日程表.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第1-2回_PTプロセス・到達度判定.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第25-26回_理学療法評価学Ⅰ_片麻痺機能検査（ブルンストロームテスト）_中平先生.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第3回_触診・形態測定.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第5回_関節可動域測定_総論.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第6回_関節可動域測定_肩関節.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第7-8回_筋力検査概論・上肢MMT.pdf",
+            "03_シラバス・進行管理\\【小シラバス】第9-10回_触診・形態測定_四肢長・周径.pdf",
+            "03_シラバス・進行管理\\【講義】第11-12回_関節可動域測定_肩内外旋1st-2nd・水平屈伸・肘手関節ROM.pdf",
+            "03_シラバス・進行管理\\【講義】第13-14回_筋力検査_上肢・股関節MMT実技とダニエルズ第10版.pdf",
+            "03_シラバス・進行管理\\【講義】第9-10回_触診・形態測定_四肢長・脚長差SMD-TMD・周径測定.pdf",
+            "05_自作ツール・アプリ\\【一覧表】理学療法評価学Ⅰ_小シラバス全問網羅Q&Aデータベース.gsheet",
+            "05_自作ツール・アプリ\\【理学療法評価学Ⅰ】小シラバス全問網羅_問いと答えまとめ（第1回〜第8回）.gsheet"
+          ]
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "解剖学",
+      "term": "通年",
+      "credits": 3,
+      "teacher": "早﨑 華",
+      "evaluation": {
+        "exam": 80,
+        "report": 0,
+        "quiz": 20,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type1_Deep_Visual_Mastery",
+      "estimated_coverage_pct": 85,
+      "estimated_missing_pct": 15,
+      "notes": "Moodleから後期スライド11本（間脳脳幹・小脳辺縁系・伝導路・脳神経・目耳・髄膜）を回収完了！解剖学後期テスト.pdf（前期フォルダ内）と合わせて深掘り演習へ。",
+      "sessions_total": 45,
+      "file_count": 83,
+      "plaud_count": 38,
+      "verified": {
+        "conducted_count": 11,
+        "future_count": 4,
+        "plaud_matched_count": 9,
+        "plaud_missing_count": 2,
+        "plaud_missing_dates": [
+          "2026-10-29(木) Ⅰ限(18:00)",
+          "2026-11-12(木) Ⅰ限(18:00)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-17",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:17-19:40(83m)",
+                "name": "09-17 講義: 大脳の構造と機能局在",
+                "partial": false,
+                "actual_overlap_min": 73
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-24",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:02-19:29(87m)",
+                "name": "09-24 講義: 大脳皮質の機能局在・ブロードマン地図・連合野の障害像と基底核疾患",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-10-01",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:58-19:30(92m)",
+                "name": "10-01 講義: 脳の構造・発生・基底核・白質線維束・脳室系・画像診断の体系解説",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-08",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:58-19:39(101m)",
+                "name": "10-08 講義: 脳室、髄膜、脳脊髄液、脳血管の解剖と臨床",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-15",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:29(89m)",
+                "name": "10-15 講義: 脳血管解剖・機能局在と頭蓋内出血の画像診断、視床核の役割",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-22",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:53-19:31(38m)",
+                "name": "10-22 講義：視床・視床下部の機能と内分泌系の構造",
+                "partial": false,
+                "actual_overlap_min": 37
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-29",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-11-05",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:57-19:29(92m)",
+                "name": "11-05 講義：小脳の構造・運動調整・障害と辺縁系の導入",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-11-12",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-19",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:57-19:30(93m)",
+                "name": "11-19 講義：体性感覚の上行性伝導路と感覚障害",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-26",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:03-19:30(87m)",
+                "name": "11-26 講義：感覚伝導路と錐体路・錐体外路",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-03",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-10",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-17",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-24",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "解剖学🈡 早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_講義スライド・レジュメ\\後期\\【講義】解剖学_神経系の発生・脳室・髄膜・脳脊髄液（CSF）.pdf",
+            "01_講義スライド・レジュメ\\後期\\【講義】解剖学_視覚器（眼球・眼窩・内眼筋・外眼筋・視覚器疾患）.pdf",
+            "01_講義スライド・レジュメ\\後期\\伝導路26スライド資料.pdf",
+            "01_講義スライド・レジュメ\\後期\\伝導路26（学生）.pdf",
+            "01_講義スライド・レジュメ\\後期\\小脳、辺縁系2026（学生）.pdf",
+            "01_講義スライド・レジュメ\\後期\\目耳（2026）スライド資料2.pdf",
+            "01_講義スライド・レジュメ\\後期\\脳分類と大脳（2026）（学生）.pdf",
+            "01_講義スライド・レジュメ\\後期\\脳神経2026スライド資料1.pdf",
+            "01_講義スライド・レジュメ\\後期\\脳神経2026スライド資料2.pdf",
+            "01_講義スライド・レジュメ\\後期\\間脳脳幹2026スライド資料.pdf",
+            "01_講義スライド・レジュメ\\後期\\間脳脳幹2026（学生）.pdf",
+            "01_講義スライド・レジュメ\\後期\\髄膜CFS(2026)スライド資料1.pdf",
+            "01_講義スライド・レジュメ\\後期\\髄膜CFS(2026)スライド資料2.pdf",
+            "01_講義スライド・レジュメ\\後期\\髄膜CFS(2026)学生２.pdf"
+          ],
+          "lectures_early": [
+            "01_講義スライド・レジュメ\\前期\\Gdriveファイル管理　紹介.mp4",
+            "01_講義スライド・レジュメ\\前期\\呼吸器1.pdf",
+            "01_講義スライド・レジュメ\\前期\\呼吸器2.pdf",
+            "01_講義スライド・レジュメ\\前期\\呼吸器系2026（スライド資料）1.pdf",
+            "01_講義スライド・レジュメ\\前期\\呼吸器系2026（スライド資料）2.pdf",
+            "01_講義スライド・レジュメ\\前期\\呼吸器系2026（学生）1.pdf",
+            "01_講義スライド・レジュメ\\前期\\呼吸器系2026（学生）2.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器26動静リンパスライド資料1.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器26動静リンパスライド資料2.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器26動静リンパ（学生）.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器　動脈・静脈・リンパ.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器総論　心臓.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器総論・心臓26スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\循環器総論・心臓26（学生）.pdf",
+            "01_講義スライド・レジュメ\\前期\\泌尿器.pdf",
+            "01_講義スライド・レジュメ\\前期\\泌尿器系2026（スライド資料）.pdf",
+            "01_講義スライド・レジュメ\\前期\\泌尿器系2026（学生）.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器1.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器2.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器3.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化管)スライド資料１.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化管)スライド資料２.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化管)スライド資料３.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化管)学生2.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化管)学生3.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化管)学生１.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化腺)スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化器系26(消化腺)学生.pdf",
+            "01_講義スライド・レジュメ\\前期\\消化腺.pdf",
+            "01_講義スライド・レジュメ\\前期\\生殖器1.pdf",
+            "01_講義スライド・レジュメ\\前期\\生殖器2.pdf",
+            "01_講義スライド・レジュメ\\前期\\生殖系ホルモンと発生学26スライド資料2.pdf",
+            "01_講義スライド・レジュメ\\前期\\生殖系ホルモンと発生学26スライド資料１.pdf",
+            "01_講義スライド・レジュメ\\前期\\生殖系ホルモンと発生学26（学生）1.pdf",
+            "01_講義スライド・レジュメ\\前期\\生殖系ホルモンと発生学26（学生）2.pdf",
+            "01_講義スライド・レジュメ\\前期\\皮膚.pdf",
+            "01_講義スライド・レジュメ\\前期\\皮膚26（スライド資料）.pdf",
+            "01_講義スライド・レジュメ\\前期\\皮膚26（学生）.pdf",
+            "01_講義スライド・レジュメ\\前期\\神経総論.pdf",
+            "01_講義スライド・レジュメ\\前期\\神経総論2025スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\神経総論2026（学生）1.pdf",
+            "01_講義スライド・レジュメ\\前期\\神経総論2026（学生）２.pdf",
+            "01_講義スライド・レジュメ\\前期\\神経総論2026（学生）３.pdf",
+            "01_講義スライド・レジュメ\\前期\\筋総論2026スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\筋総論2026学生1.pdf",
+            "01_講義スライド・レジュメ\\前期\\筋総論2026学生２.pdf",
+            "01_講義スライド・レジュメ\\前期\\脊髄神経と筋.pdf",
+            "01_講義スライド・レジュメ\\前期\\脊髄神経と筋2025（学生）.pdf",
+            "01_講義スライド・レジュメ\\前期\\脊髄神経と筋2026スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\解剖総論2026スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\解剖総論2026（学生）.pdf",
+            "01_講義スライド・レジュメ\\前期\\骨.pdf",
+            "01_講義スライド・レジュメ\\前期\\骨26スライド資料.pdf",
+            "01_講義スライド・レジュメ\\前期\\骨26（学生）.pdf"
+          ],
+          "past_exams": [
+            "02_過去問・試験対策資料\\前期試験関連資料\\テスト範囲1(問題のみ).jpg",
+            "02_過去問・試験対策資料\\前期試験関連資料\\テスト範囲2（問題のみ）.jpg",
+            "02_過去問・試験対策資料\\前期試験関連資料\\脊柱.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\解剖　テスト勉強.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\解剖学_答案予想テーブル_全79問.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\解剖学　テスト勉強用　教育アシスタント作成資料.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\解剖学再試対策.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\解剖学後期テスト.pdf"
+          ],
+          "quizzes": [
+            "02_過去問・試験対策資料\\小テスト1（大脳・大脳基底核・髄膜・脳の発生・脳血管）.pdf",
+            "02_過去問・試験対策資料\\小テスト2（間脳、脳幹、小脳、辺縁系）.docx",
+            "02_過去問・試験対策資料\\小テスト2（間脳、脳幹、小脳、辺縁系）.pdf",
+            "02_過去問・試験対策資料\\小テスト2（間脳、脳幹、小脳、辺縁系）解答付き.docx",
+            "02_過去問・試験対策資料\\小テスト2（間脳、脳幹、小脳、辺縁系）解答付き.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\循環器 小テスト.pdf",
+            "02_過去問・試験対策資料\\前期試験関連資料\\循環小テスト答えなし.pdf"
+          ],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "解剖学実習",
+      "term": "通年",
+      "credits": 2,
+      "teacher": "早﨑 華",
+      "evaluation": {
+        "exam": 80,
+        "report": 0,
+        "quiz": 20,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type1_Deep_Visual_Mastery",
+      "estimated_coverage_pct": 80,
+      "estimated_missing_pct": 20,
+      "notes": "Moodleから腰神経仙骨神経叢・筋学後期（下肢）・筋一覧表を回収完了！解剖学実習後期テスト.pdfと合わせて図版演習へ。",
+      "sessions_total": 60,
+      "file_count": 52,
+      "plaud_count": 30,
+      "verified": {
+        "conducted_count": 22,
+        "future_count": 8,
+        "plaud_matched_count": 20,
+        "plaud_missing_count": 2,
+        "plaud_missing_dates": [
+          "2026-11-10(火) Ⅱ限(19:40)",
+          "2026-11-10(火) Ⅲ限(21:15)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-15",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:54(134m)",
+                "name": "09-15 講義: 前腕後面の筋・タバチュール・伸筋支帯6コンパートメント・手内在筋（虫様筋・骨間筋）の機能解剖と臨床関連",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-15",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:54(134m)",
+                "name": "09-15 講義: 前腕後面の筋・タバチュール・伸筋支帯6コンパートメント・手内在筋（虫様筋・骨間筋）の機能解剖と臨床関連",
+                "partial": false,
+                "actual_overlap_min": 39
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-22",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:52(131m)",
+                "name": "09-22 講義: 手の解剖学と神経麻痺",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-09-22",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:52(131m)",
+                "name": "09-22 講義: 手の解剖学と神経麻痺",
+                "partial": false,
+                "actual_overlap_min": 37
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-09-29",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:54(136m)",
+                "name": "09-29 講義: 国家試験対策—上肢帯筋の要点と骨盤・寛骨の詳細解剖および小テスト範囲確認",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-09-29",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:54(136m)",
+                "name": "09-29 講義: 国家試験対策—上肢帯筋の要点と骨盤・寛骨の詳細解剖および小テスト範囲確認",
+                "partial": false,
+                "actual_overlap_min": 39
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-06",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:37-21:54(137m)",
+                "name": "10-06 授業レビュー: 解剖学テスト、骨盤の男女差、大腿骨の構造",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-10-06",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:37-21:54(137m)",
+                "name": "10-06 授業レビュー: 解剖学テスト、骨盤の男女差、大腿骨の構造",
+                "partial": false,
+                "actual_overlap_min": 39
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-10-13",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:54-21:55(121m)",
+                "name": "10-13 講義：大腿骨と下肢骨の解剖学および臨床アライメント",
+                "partial": false,
+                "actual_overlap_min": 76
+              },
+              {
+                "time": "17:59-19:54(115m)",
+                "name": "10-13 講義: ヘモグロビン酸素解離曲線・酸塩基平衡・重炭酸緩衝系および解剖学実習（大腿動脈・大転子",
+                "partial": true,
+                "actual_overlap_min": 14
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-10-13",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:54-21:55(121m)",
+                "name": "10-13 講義：大腿骨と下肢骨の解剖学および臨床アライメント",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-10-20",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:43-21:53(130m)",
+                "name": "10-20 講義：下肢骨・足根骨の解剖学と方向判定",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-10-20",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:43-21:53(130m)",
+                "name": "10-20 講義：下肢骨・足根骨の解剖学と方向判定",
+                "partial": false,
+                "actual_overlap_min": 38
+              }
+            ]
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-10-27",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:54(133m)",
+                "name": "10-27 講義：骨盤と股関節の構造および運動学",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-10-27",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:54(133m)",
+                "name": "10-27 講義：骨盤と股関節の構造および運動学",
+                "partial": false,
+                "actual_overlap_min": 39
+              }
+            ]
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-11-03",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:53(131m)",
+                "name": "11-03 授業復習：股関節・膝関節の靭帯と運動機能",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 16,
+            "date": "2026-11-03",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:53(131m)",
+                "name": "11-03 授業復習：股関節・膝関節の靭帯と運動機能",
+                "partial": false,
+                "actual_overlap_min": 38
+              }
+            ]
+          },
+          {
+            "held_seq": 17,
+            "date": "2026-11-10",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 18,
+            "date": "2026-11-10",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 19,
+            "date": "2026-11-17",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:59(138m)",
+                "name": "11-17 講義：腰神経叢・仙骨神経叢と下肢の通過部・反射",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 20,
+            "date": "2026-11-17",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:59(138m)",
+                "name": "11-17 講義：腰神経叢・仙骨神経叢と下肢の通過部・反射",
+                "partial": false,
+                "actual_overlap_min": 44
+              }
+            ]
+          },
+          {
+            "held_seq": 21,
+            "date": "2026-11-24",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-21:55(136m)",
+                "name": "11-24 講義：下肢の神経障害と股関節周囲筋",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 22,
+            "date": "2026-11-24",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-21:55(136m)",
+                "name": "11-24 講義：下肢の神経障害と股関節周囲筋",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 23,
+            "date": "2026-12-01",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 24,
+            "date": "2026-12-01",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 25,
+            "date": "2026-12-08",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 26,
+            "date": "2026-12-08",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 27,
+            "date": "2026-12-15",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 28,
+            "date": "2026-12-15",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 29,
+            "date": "2026-12-22",
+            "weekday": "火",
+            "slot": "Ⅱ限(19:40)",
+            "note": "早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 30,
+            "date": "2026-12-22",
+            "weekday": "火",
+            "slot": "Ⅲ限(21:15)",
+            "note": "解剖学実習🈡 早崎先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_実習レジュメ\\後期\\【実習資料】解剖学実習_後期下肢筋一覧表（起始・停止・支配神経・髄節・作用）.pdf",
+            "01_実習レジュメ\\後期\\筋学後期2026（下肢）スライド資料.pdf",
+            "01_実習レジュメ\\後期\\筋学後期2026（下肢）学生.pdf",
+            "01_実習レジュメ\\後期\\脊柱（学生配布Ｘ線）.pdf",
+            "01_実習レジュメ\\後期\\腕神経叢2026スライド資料.pdf",
+            "01_実習レジュメ\\後期\\腕神経叢2026（学生）.pdf",
+            "01_実習レジュメ\\後期\\腰神経仙骨神経叢2026スライド資料.pdf",
+            "01_実習レジュメ\\後期\\腰神経仙骨神経叢2026（学生）.pdf",
+            "01_実習レジュメ\\後期\\関節運動26スライド資料.pdf",
+            "01_実習レジュメ\\後期\\関節運動26（学生）.pdf",
+            "01_実習レジュメ\\後期\\骨の部位の名称26スライド資料.pdf",
+            "01_実習レジュメ\\後期\\骨の部位の名称26学生.pdf",
+            "01_実習レジュメ\\後期\\骨学実習総論(学生).pdf",
+            "01_実習レジュメ\\後期\\骨学実習総論スライド資料.pdf"
+          ],
+          "lectures_early": [
+            "01_実習レジュメ\\後期\\筋学各論解説用（前期)スライド資料3.pdf",
+            "01_実習レジュメ\\後期\\筋学各論解説用（前期)スライド資料１.pdf",
+            "01_実習レジュメ\\後期\\筋学各論解説用（前期)スライド資料２.pdf",
+            "01_実習レジュメ\\後期\\筋学各論解説用（前期)学生2.pdf",
+            "01_実習レジュメ\\後期\\筋学各論解説用（前期)学生3.pdf",
+            "01_実習レジュメ\\後期\\筋学各論解説用（前期)学生１.pdf",
+            "01_実習レジュメ\\後期\\筋学表前期(1-3答え付き4-6なし).pdf"
+          ],
+          "past_exams": [
+            "04_小テスト・過去問対策\\解剖学実習再試対策.pdf",
+            "04_小テスト・過去問対策\\解剖学実習後期テスト.pdf"
+          ],
+          "quizzes": [
+            "解剖学実習小テ.pdf",
+            "04_小テスト・過去問対策\\1789571285896.jpg",
+            "04_小テスト・過去問対策\\【230111】解剖学実習（教育アシスタント　反映済）.pdf",
+            "04_小テスト・過去問対策\\テスト範囲1（問題のみ）.jpg",
+            "04_小テスト・過去問対策\\テスト範囲2（問題のみ）.jpg",
+            "04_小テスト・過去問対策\\小テスト（下肢の関節）.docx",
+            "04_小テスト・過去問対策\\小テスト（下肢の関節）.pdf",
+            "04_小テスト・過去問対策\\小テスト（下肢の関節）解答付き.docx",
+            "04_小テスト・過去問対策\\小テスト（下肢の関節）解答付き.pdf",
+            "04_小テスト・過去問対策\\小テスト（下肢の骨）.docx",
+            "04_小テスト・過去問対策\\小テスト（下肢の骨）.pdf",
+            "04_小テスト・過去問対策\\小テスト（下肢の骨）解答付き.docx",
+            "04_小テスト・過去問対策\\小テスト（下肢の骨）解答付き.pdf",
+            "04_小テスト・過去問対策\\解剖学実習  関節運動.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 (2).pdf",
+            "04_小テスト・過去問対策\\解剖学実習 テスト勉強用 教育アシスタント資料.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 筋学各論説明用.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 筋学各論説明用2.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 筋学各論説明用3.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 筋学表前期.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 腕神経叢.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 骨の部位の名称.pdf",
+            "04_小テスト・過去問対策\\解剖学実習 骨学実習総論.pdf",
+            "04_小テスト・過去問対策\\解剖学実習_答案予想テーブル_全74問.pdf",
+            "04_小テスト・過去問対策\\解剖学実習小テ.pdf"
+          ],
+          "other": [
+            "01_実習レジュメ\\後期\\骨関節学シラバス26後期.pdf",
+            "01_実習レジュメ\\後期\\骨関節学前期シラバス2026（最後の問題答え付き）.pdf",
+            "04_小テスト・過去問対策\\【解剖学 小テスト対策】筋学各論（体幹・上肢帯・上腕・前腕・手の内在筋）.gsheet",
+            "04_小テスト・過去問対策\\解剖学実習　前期シラバス2026.pdf"
+          ]
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "生理学",
+      "term": "通年",
+      "credits": 2,
+      "teacher": "木村 晃大",
+      "evaluation": {
+        "exam": 70,
+        "report": 0,
+        "quiz": 10,
+        "other": 20,
+        "other_detail": "プレテスト10%/宿題10%"
+      },
+      "strategy_type": "Type3_External_Web_Drill",
+      "estimated_coverage_pct": 75,
+      "estimated_missing_pct": 25,
+      "notes": "新規問題集不要。生理学Web（後期Stage一覧1・2）を解きまくり、解答ログから弱点抽出。",
+      "sessions_total": 30,
+      "file_count": 57,
+      "plaud_count": 16,
+      "verified": {
+        "conducted_count": 11,
+        "future_count": 4,
+        "plaud_matched_count": 8,
+        "plaud_missing_count": 3,
+        "plaud_missing_dates": [
+          "2026-09-15(火) Ⅰ限(18:00)",
+          "2026-09-29(火) Ⅰ限(18:00)",
+          "2026-11-10(火) Ⅰ限(18:00)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-15",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-22",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:58-19:02(64m)",
+                "name": "09-22 講義：心臓の構造、血液循環、電気生理",
+                "partial": false,
+                "actual_overlap_min": 62
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-29",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-06",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:20(79m)",
+                "name": "講義：呼吸の生理とスパイロメトリー",
+                "partial": false,
+                "actual_overlap_min": 79
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-13",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:54(115m)",
+                "name": "10-13 講義: ヘモグロビン酸素解離曲線・酸塩基平衡・重炭酸緩衝系および解剖学実習（大腿動脈・大転子",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-20",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:53-19:24(91m)",
+                "name": "10-20 講義：腎臓の尿生成メカニズムと水分保持システム",
+                "partial": false,
+                "actual_overlap_min": 84
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-27",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:02-19:41(99m)",
+                "name": "10-27 講義：蓄尿・排尿の神経制御と腎機能評価",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-11-03",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-18:44(44m)",
+                "name": "11-03 授業レビュー：血液の成分・赤血球・止血機構",
+                "partial": false,
+                "actual_overlap_min": 44
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-11-10",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-17",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-18:50(50m)",
+                "name": "11-17 講義：嚥下から排便までの消化生理",
+                "partial": false,
+                "actual_overlap_min": 50
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-24",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:38(98m)",
+                "name": "11-24 講義：内分泌ホルモンの分泌・作用と血糖調節",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-01",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-08",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-15",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-22",
+            "weekday": "火",
+            "slot": "Ⅰ限(18:00)",
+            "note": "生理学🈡 木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_講義レジュメ・プリント\\前期\\【講義】第3-4回_呼吸器_肺気量分画と換気障害.pdf",
+            "01_講義レジュメ・プリント\\前期\\【講義】第5-6回_内分泌1_ホルモン概要と代謝・血糖調節.pdf",
+            "01_講義レジュメ・プリント\\前期\\【講義】第7-8回_生殖2_月経周期と妊娠・分娩・授乳.pdf",
+            "01_講義レジュメ・プリント\\前期\\第5回：生理学Ⅱ講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第6回：生理学Ⅱ講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第7回：生理学Ⅱ講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第8回：生理学Ⅱ講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第9回：生理学Ⅱ講義資料.pdf"
+          ],
+          "lectures_early": [
+            "01_講義レジュメ・プリント\\前期\\02血液：免疫系.pdf",
+            "01_講義レジュメ・プリント\\前期\\13cef4a4-b8c6-4ac6-ba3a-313d41a8b507.pdf",
+            "01_講義レジュメ・プリント\\前期\\2026年度音楽アンケート集計結果.pdf",
+            "01_講義レジュメ・プリント\\前期\\生理学Web_解答ログ.xlsx",
+            "01_講義レジュメ・プリント\\前期\\第10回：生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第11回：生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第12回：生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第13回：生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第14回：生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第1回・生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第2回：生理学・講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第3回・生理学講義資料.pdf",
+            "01_講義レジュメ・プリント\\前期\\第4回・生理学講義資料.pdf"
+          ],
+          "past_exams": [],
+          "quizzes": [],
+          "other": [
+            "03_シラバス・進行管理\\【進行管理】後期生理学Web試験範囲_Stage一覧1.png",
+            "03_シラバス・進行管理\\【進行管理】後期生理学Web試験範囲_Stage一覧2.png",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\.gitignore",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\README.md",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\analyze_all_stages.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\check_remaining.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\check_runs.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\check_sheets.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\check_stage115.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\check_status.ps1",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\find_completion.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\find_gids.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\find_stage_block.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\inspect_head.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\inspect_result_page.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\parse_stage_statuses.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\register_task.ps1",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\requirements.txt",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\result_page.html",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\run_custom.bat",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\run_daily_200.bat",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\schedule_state.json",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\sheet_page.html",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\sochur_solver.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\sync_to_sheets.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\test_parser.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\update_q.py",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\タスク解除_停止.bat",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\生理学Web_解答ログ.gsheet",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\生理学Web_解答ログ.xlsx",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\.github\\workflows\\daily_solve.yml",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\logs\\2026-10-02.log",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\logs\\2026-10-03.log",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\logs\\2026-10-05.log",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\logs\\2026-10-06.log",
+            "05_自作ツール・アプリ\\sochur_auto_solver\\logs\\2026-10-22.log"
+          ]
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "日常生活活動学",
+      "term": "後期",
+      "credits": 2,
+      "teacher": "中平 剛志",
+      "evaluation": {
+        "exam": 100,
+        "report": 0,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type2_QA_DB_and_Practical",
+      "estimated_coverage_pct": 50,
+      "estimated_missing_pct": 50,
+      "notes": "9月集中講義(第1〜9回)実施済、第10〜15回は12月(12/5,12,19)予定。09-04・09-12のPLAUD録音が評価学Ⅰと混在していたため紐付け修正。既存リハまるは使わずゼロから問題構築。",
+      "sessions_total": 15,
+      "file_count": 12,
+      "plaud_count": 4,
+      "verified": {
+        "conducted_count": 10,
+        "future_count": 6,
+        "plaud_matched_count": 8,
+        "plaud_missing_count": 2,
+        "plaud_missing_dates": [
+          "2026-09-11(金) Ⅰ限(18:00)",
+          "2026-09-11(金) Ⅱ限(19:40)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-02",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-22:18(258m)",
+                "name": "09-02 講義：日常生活活動学（ADL",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-02",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-22:18(258m)",
+                "name": "09-02 講義：日常生活活動学（ADL",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-04",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-22:03(243m)",
+                "name": "09-04 講義: 姿勢安定性評価・関節可動域測定と臨床動作分析（立ち上がり/しゃがみ",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-09-04",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-22:03(243m)",
+                "name": "09-04 講義: 姿勢安定性評価・関節可動域測定と臨床動作分析（立ち上がり/しゃがみ",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-09-10",
+            "weekday": "木",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-22:02(241m)",
+                "name": "09-10 理学療法におけるADL評価と指導法：靴下着脱動作の分析",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-09-10",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-22:02(241m)",
+                "name": "09-10 理学療法におけるADL評価と指導法：靴下着脱動作の分析",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-09-11",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "併記(PT評価学／ADL) 中平先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-09-11",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-09-12",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-20:52(173m)",
+                "name": "09-12 講義: 評価学、脳卒中片麻痺患者のADL（更衣動作）と機能評価",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-09-12",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-20:52(173m)",
+                "name": "09-12 講義: 評価学、脳卒中片麻痺患者のADL（更衣動作）と機能評価",
+                "partial": false,
+                "actual_overlap_min": 72
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-12-05",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-05",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-12",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-12",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-19",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "中平先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 16,
+            "date": "2026-12-19",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "中平先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_講義レジュメ・プリント\\【講義】第1回_理学療法におけるADLの位置付け.pdf",
+            "01_講義レジュメ・プリント\\【講義】第2回_基本姿勢と基本動作_良肢位・安定性.pdf",
+            "01_講義レジュメ・プリント\\【講義】第5-6回_靴下着脱動作と下肢関節可動域.pdf",
+            "01_講義レジュメ・プリント\\【講義】第7回_片麻痺患者の更衣動作評価・指導.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": [
+            "03_シラバス・進行管理\\【スケジュール】2026年度_日常生活活動学_講義日程表.pdf",
+            "05_自作ツール・アプリ\\【クイズアプリ】日常生活活動学_完全マスター_with_リハまる (1).html",
+            "05_自作ツール・アプリ\\【クイズアプリ】日常生活活動学_完全マスター_with_リハまる (2).html",
+            "05_自作ツール・アプリ\\【クイズアプリ】日常生活活動学_完全マスター_with_リハまる (3).html",
+            "05_自作ツール・アプリ\\【クイズアプリ】日常生活活動学_完全マスター_with_リハまる (4).html",
+            "05_自作ツール・アプリ\\【クイズアプリ】日常生活活動学_完全マスター_with_リハまる (5).html",
+            "05_自作ツール・アプリ\\【クイズアプリ】日常生活活動学_完全マスター_with_リハまる.html",
+            "05_自作ツール・アプリ\\【一覧表】日常生活活動学_講義準拠Q&Aデータベース.gsheet"
+          ]
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "人間関係学",
+      "term": "後期",
+      "credits": 2,
+      "teacher": "鈴木 暁子",
+      "evaluation": {
+        "exam": 0,
+        "report": 100,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": "シラバス筆記100%からレポート課題に変更"
+      },
+      "strategy_type": "Type5_Non_Exam_Tracking",
+      "estimated_coverage_pct": null,
+      "estimated_missing_pct": null,
+      "notes": "【方針変更】筆記試験なし・レポート課題に変更。レポート作成用の資料（第2回以降）のみ回収。",
+      "sessions_total": 15,
+      "file_count": 1,
+      "plaud_count": 10,
+      "verified": {
+        "conducted_count": 10,
+        "future_count": 4,
+        "plaud_matched_count": 10,
+        "plaud_missing_count": 0,
+        "plaud_missing_dates": [],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-14",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:34(94m)",
+                "name": "09-14 講義: 来談者中心療法の核心条件と認知症高齢者対応—価値観ワーク・支持的態度・共感的理解",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-28",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:25(86m)",
+                "name": "09-28 認知症高齢者への対応に関する研修",
+                "partial": false,
+                "actual_overlap_min": 85
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-10-05",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:28(88m)",
+                "name": "10-05 講義: カウンセリングマインドと共感的応答",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-12",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:29(88m)",
+                "name": "10-12 講義：共感的傾聴と不登校・虐待への支援的アプローチ",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-19",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:39(98m)",
+                "name": "10-19 講義：傾聴・共感的理解とカウンセリング技法",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-26",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:24(85m)",
+                "name": "10-26 講義：交流分析とエゴグラムによるコミュニケーション理解",
+                "partial": false,
+                "actual_overlap_min": 84
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-11-02",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:02-19:25(83m)",
+                "name": "11-02 講義：交流分析・看護コミュニケーションとエリクソンの発達理論",
+                "partial": false,
+                "actual_overlap_min": 83
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-11-09",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:30(89m)",
+                "name": "11-09 講義：発達心理学の理論と発達段階",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-11-16",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:22(83m)",
+                "name": "11-16 講義：発達段階とアサーションのコミュニケーション",
+                "partial": false,
+                "actual_overlap_min": 82
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-23",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:02-19:29(87m)",
+                "name": "11-23 講義：アサーションの依頼・断り方とグループ演習",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-30",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-07",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-14",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "鈴木先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-21",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "人間関係学🈡 鈴木先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_講義レジュメ・プリント\\【講義】第1回_カウンセリング・マインド_鈴木暁子先生.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "地域福祉学",
+      "term": "後期",
+      "credits": 2,
+      "teacher": "山河 正裕",
+      "evaluation": {
+        "exam": 100,
+        "report": 0,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": "不正欠席(-2)遅刻(-1)忘れ物(-5)"
+      },
+      "strategy_type": "Type4_NotebookLM_Quiz_Gen",
+      "estimated_coverage_pct": 20,
+      "estimated_missing_pct": 80,
+      "notes": "【持ち込みOK｜優先度低】資料持ち込み可。ただし授業紹介の国家試験問題・羅針盤ゲスト講話(全3回)は別途対策必須。手元プリントスキャン予定。",
+      "sessions_total": 15,
+      "file_count": 3,
+      "plaud_count": 12,
+      "verified": {
+        "conducted_count": 11,
+        "future_count": 4,
+        "plaud_matched_count": 8,
+        "plaud_missing_count": 3,
+        "plaud_missing_dates": [
+          "2026-09-23(水) Ⅰ限(18:00)",
+          "2026-10-21(水) Ⅰ限(18:00)",
+          "2026-11-11(水) Ⅰ限(18:00)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-16",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:54-19:25(91m)",
+                "name": "09-16 講義: 障害者福祉と地域福祉の課題—憲法、生涯支援、自助グループ、作業所運営",
+                "partial": false,
+                "actual_overlap_min": 85
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-23",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-30",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:31(92m)",
+                "name": "09-30 講義：障害福祉制度の変遷と高次脳機能障害者支援の実態",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-07",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:22(82m)",
+                "name": "10-07 講義: 障害者の地域生活とグループホーム運営—法的障壁・社会連携・自立再定義",
+                "partial": false,
+                "actual_overlap_min": 82
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-14",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:26(85m)",
+                "name": "10-14 パーキンソン病当事者の闘病・社会復帰体験談とセラピストを目指す学生への講話",
+                "partial": false,
+                "actual_overlap_min": 85
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-21",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-28",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:32(93m)",
+                "name": "10-28 講義：障害者福祉・社会保障と障害年金",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-11-04",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:33(93m)",
+                "name": "11-04 講義：地域社会が抱える課題—自殺・貧困・虐待・精神保健福祉",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-11-11",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-18",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:38(97m)",
+                "name": "11-18 インタビュー：中藤秀樹の脳出血後のリハビリと暮らし",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-25",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:54-19:38(104m)",
+                "name": "11-25 講義：障害者自立支援法と障害者総合支援法の制度・負担問題",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-02",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-09",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-16",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "山河先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-23",
+            "weekday": "水",
+            "slot": "Ⅰ限(18:00)",
+            "note": "地域福祉学🈡 山河先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_講義レジュメ・プリント\\【制度資料】地域福祉学_身体障害者障害程度等級表_等級判定基準.pdf",
+            "01_講義レジュメ・プリント\\【講義】第1講_地域福祉学オリエンテーション_社会資源と障害者作業所.pdf",
+            "01_講義レジュメ・プリント\\【講義】第6-7回_社会福祉の歴史と仕組み_ノーマライゼーションと社会保障制度.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "運動学",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "西村 朋浩・大川 真司",
+      "evaluation": {
+        "exam": 80,
+        "report": 0,
+        "quiz": 20,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type4_NotebookLM_Quiz_Gen",
+      "estimated_coverage_pct": 80,
+      "estimated_missing_pct": 20,
+      "notes": "講義第1〜12回、小テスト1〜7回・穴埋め対策・プレテスト完備。前期「自然科学概論」と同教員。",
+      "sessions_total": 15,
+      "file_count": 27,
+      "plaud_count": 8,
+      "verified": {
+        "conducted_count": 11,
+        "future_count": 4,
+        "plaud_matched_count": 9,
+        "plaud_missing_count": 2,
+        "plaud_missing_dates": [
+          "2026-10-09(金) Ⅱ限(19:40)",
+          "2026-10-30(金) Ⅱ限(19:40)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-18",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "振替変更（元:統計学→休講 → 運動学に変更）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-21:16(196m)",
+                "name": "09-18 講義：運動学・脊柱と各部位の解剖・運動メカニズム",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-18",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-21:16(196m)",
+                "name": "09-18 講義：運動学・脊柱と各部位の解剖・運動メカニズム",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-21",
+            "weekday": "月",
+            "slot": "Ⅰ限(18:00)",
+            "note": "振替変更（元:人間関係学→休講 → 運動学に変更）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:01-19:29(88m)",
+                "name": "09-21 講義: 下肢のアライメントと股関節機能評価",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-09-25",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "20:17-21:11(54m)",
+                "name": "講義：股関節の回旋と膝関節の運動学",
+                "partial": false,
+                "actual_overlap_min": 53
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-09",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-16",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:53-21:06(73m)",
+                "name": "10-16 講義：足部バイオメカニクス・運動制御・姿勢制御戦略",
+                "partial": false,
+                "actual_overlap_min": 73
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-23",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "振替変更（元:統計学→休講 → 運動学に変更）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:59-19:36(97m)",
+                "name": "10-23 講義：関節包内運動と上肢帯・肩関節の構造と運動学",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-10-23",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:52-21:16(84m)",
+                "name": "10-23 講義：姿勢制御・バランス評価と歩行分析",
+                "partial": false,
+                "actual_overlap_min": 78
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-10-30",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "西村先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-20",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-21:03(183m)",
+                "name": "11-20 講義：肘関節・手関節の構造と運動",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-20",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "振替変更（元:病理学→休講 → 運動学に変更）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-21:03(183m)",
+                "name": "11-20 講義：肘関節・手関節の構造と運動",
+                "partial": false,
+                "actual_overlap_min": 83
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-11-27",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-04",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-11",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "大川先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-18",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "運動学🈡 大川先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "1792711115083.jpg",
+            "1792711115095.jpg",
+            "01_講義レジュメ・プリント\\【講義】第1-2回_体幹の運動学_頸椎・胸椎・腰椎と関節包内運動.pdf",
+            "01_講義レジュメ・プリント\\【講義】第11-12回_運動学_関節包内運動と肩甲帯・肩複合体の生体力学.pdf",
+            "01_講義レジュメ・プリント\\【講義】第3-4回_股関節の運動学_アライメント・靭帯・関節包内運動.pdf",
+            "01_講義レジュメ・プリント\\【講義】第5-6回_膝関節の運動学_半月板・靭帯・スクリューホーム運動.pdf",
+            "01_講義レジュメ・プリント\\【講義】第7-8回_足関節・足部の運動学_距腿・距骨下関節と足部アーチ.pdf",
+            "01_講義レジュメ・プリント\\【講義】第9-10回_運動の制御・バランス制御_フィードバックと姿勢戦略.pdf",
+            "01_講義レジュメ・プリント\\運動学　①②　大川先生.pdf",
+            "01_講義レジュメ・プリント\\運動学　③　大川先生.pdf",
+            "01_講義レジュメ・プリント\\運動学　④　大川先生.pdf",
+            "01_講義レジュメ・プリント\\運動学　⑤　大川先生.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [
+            "01_講義レジュメ・プリント\\小テスト\\【小テスト】第4回_運動学_股関節の筋（起始・停止・支配神経・作用）.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\第1回　頭部・頸部・体幹の筋.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\第2回  胸郭の筋、呼吸運動.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\第3回　腰部の筋.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\胸郭の筋.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学 小テスト｜第1回 頭部・頸部・体幹の筋｜穴埋め対策プリント.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学 小テスト｜第2回 胸郭の筋・呼吸運動｜穴埋め対策プリント.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学 小テスト｜第3回 腰部の筋｜穴埋め対策プリント.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学_第5回_股関節の筋②_穴埋め対策プリント.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学_第6回_膝関節の筋_穴埋め対策プリント.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学　小テスト 第6回.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学　小テスト第4回　対策プリント.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\運動学小テスト 第5回目.pdf",
+            "01_講義レジュメ・プリント\\小テスト\\頭部・頸部・体幹の筋.pdf",
+            "02_過去問・先輩対策資料\\運動学　プレテスト(西村先生).pdf"
+          ],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "人間発達学",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "松永 甫",
+      "evaluation": {
+        "exam": 100,
+        "report": 0,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": "不正欠席(-2)遅刻(-1)忘れ物(-5)"
+      },
+      "strategy_type": "Type4_NotebookLM_Quiz_Gen",
+      "estimated_coverage_pct": 60,
+      "estimated_missing_pct": 40,
+      "notes": "【持ち込みOK｜優先度低】教科書・授業プリント持ち込み可。第1〜9回レジュメ＋PLAUDあり。",
+      "sessions_total": 15,
+      "file_count": 9,
+      "plaud_count": 9,
+      "verified": {
+        "conducted_count": 11,
+        "future_count": 4,
+        "plaud_matched_count": 8,
+        "plaud_missing_count": 3,
+        "plaud_missing_dates": [
+          "2026-09-23(水) Ⅱ限(19:40)",
+          "2026-10-21(水) Ⅱ限(19:40)",
+          "2026-11-11(水) Ⅱ限(19:40)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-16",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:15(95m)",
+                "name": "09-16 講義: 人間発達学 理学療法士養成課程",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-23",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-30",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:01(79m)",
+                "name": "09-30 講義: 妊娠初期から出産後までの母子のメンタルヘルスと発達",
+                "partial": false,
+                "actual_overlap_min": 79
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-07",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:07(87m)",
+                "name": "10-07 講義: 理学療法士向け子どもの運動発達評価",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-14",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:53(132m)",
+                "name": "10-14 講義：乳幼児の運動発達プロセスと理学療法評価・臨床応用",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-21",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-28",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:15(95m)",
+                "name": "10-28 講義：原始反射・立ち直り反応の機序と運動発達・臨床応用",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-11-04",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:06(84m)",
+                "name": "11-04 発達学講義：姿勢反応と認知",
+                "partial": false,
+                "actual_overlap_min": 84
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-11-11",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-18",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:11(93m)",
+                "name": "11-18 講義：社会性・情動・愛着の発達",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-25",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:14(96m)",
+                "name": "11-25 講義：愛着・情動から言語発達と読み書きへ",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-02",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-09",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-16",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "松永先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-23",
+            "weekday": "水",
+            "slot": "Ⅱ限(19:40)",
+            "note": "人間発達学🈡 松永先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "【講義】第4回_運動の発達_姿勢粗大運動と微細運動・運動発達3原則.pdf",
+            "【講義】第5回_反射と発達_原始反射・姿勢反射・立ち直り平衡反応.pdf",
+            "スキャン_20261125-2105.pdf",
+            "人間発達学　第6〜9回.pdf",
+            "人間発達学　第6回.pdf",
+            "01_講義レジュメ・プリント\\【講義】第1回_発達の定義と理学療法士の関わり.pdf",
+            "01_講義レジュメ・プリント\\【講義】第2回_発達理論と発達的変化_諸理論とバイタル・発育曲線.pdf",
+            "01_講義レジュメ・プリント\\【講義】第3回_出生前の胎生期発達_肺成熟・GMs・母体メンタルヘルス.pdf",
+            "01_講義レジュメ・プリント\\第4回pdf.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "生理学実習",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "木村 晃大",
+      "evaluation": {
+        "exam": 50,
+        "report": 20,
+        "quiz": 10,
+        "other": 20,
+        "other_detail": "プレテスト10%/宿題10%"
+      },
+      "strategy_type": "Type3_External_Web_Drill",
+      "estimated_coverage_pct": 75,
+      "estimated_missing_pct": 25,
+      "notes": "Moodleから第5回VT〜第10回脊髄損傷を回収完了！生理学Webを使用するため新規問題集は不要。2年出村さん先輩資料＋レポート20%の確実回収に集中。",
+      "sessions_total": 15,
+      "file_count": 13,
+      "plaud_count": 16,
+      "verified": {
+        "conducted_count": 22,
+        "future_count": 8,
+        "plaud_matched_count": 22,
+        "plaud_missing_count": 0,
+        "plaud_missing_dates": [],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-14",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:34-21:58(144m)",
+                "name": "09-14 講義: 医学部学習戦略と膝蓋腱反射のメカニズム理解",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-14",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:34-21:58(144m)",
+                "name": "09-14 講義: 医学部学習戦略と膝蓋腱反射のメカニズム理解",
+                "partial": false,
+                "actual_overlap_min": 43
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-21",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-23:46(247m)",
+                "name": "09-21 講義: 神経生理学と筋運動制御",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-09-21",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-23:46(247m)",
+                "name": "09-21 講義: 神経生理学と筋運動制御",
+                "partial": false,
+                "actual_overlap_min": 55
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-09-28",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:45(127m)",
+                "name": "授業：随意運動・反射とスパイロメトリー実習",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-09-28",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:45(127m)",
+                "name": "授業：随意運動・反射とスパイロメトリー実習",
+                "partial": false,
+                "actual_overlap_min": 30
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-05",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:48(127m)",
+                "name": "10-05 講義: COPDの病態生理・スパイログラム指標・酸塩基平衡と重炭酸緩衝系",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-10-05",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:48(127m)",
+                "name": "10-05 講義: COPDの病態生理・スパイログラム指標・酸塩基平衡と重炭酸緩衝系",
+                "partial": false,
+                "actual_overlap_min": 33
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-10-12",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "20:37-21:57(80m)",
+                "name": "10-12 講義：呼吸生理学・COPDの病態と酸塩基平衡",
+                "partial": false,
+                "actual_overlap_min": 33
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-10-12",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "20:37-21:57(80m)",
+                "name": "10-12 講義：呼吸生理学・COPDの病態と酸塩基平衡",
+                "partial": false,
+                "actual_overlap_min": 42
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-10-19",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:55(134m)",
+                "name": "10-19 講義：換気性作業閾値（VT）と運動時のCO₂排出",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-10-19",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:55(134m)",
+                "name": "10-19 講義：換気性作業閾値（VT）と運動時のCO₂排出",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-10-26",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:53(131m)",
+                "name": "10-26 授業：換気性作業閾値・乳酸性作業閾値と運動代謝",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-10-26",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:53(131m)",
+                "name": "10-26 授業：換気性作業閾値・乳酸性作業閾値と運動代謝",
+                "partial": false,
+                "actual_overlap_min": 38
+              }
+            ]
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-11-02",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-21:54(135m)",
+                "name": "11-02 講義：心電図の基礎と完全房室ブロック",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 16,
+            "date": "2026-11-02",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-21:54(135m)",
+                "name": "11-02 講義：心電図の基礎と完全房室ブロック",
+                "partial": false,
+                "actual_overlap_min": 39
+              }
+            ]
+          },
+          {
+            "held_seq": 17,
+            "date": "2026-11-09",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:54(134m)",
+                "name": "11-09 講義：姿勢・運動による循環反応と房室ブロック",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 18,
+            "date": "2026-11-09",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:54(134m)",
+                "name": "11-09 講義：姿勢・運動による循環反応と房室ブロック",
+                "partial": false,
+                "actual_overlap_min": 39
+              }
+            ]
+          },
+          {
+            "held_seq": 19,
+            "date": "2026-11-16",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "20:00-21:55(115m)",
+                "name": "11-16 授業：血圧データの統計的解釈と起立時の循環反応",
+                "partial": false,
+                "actual_overlap_min": 70
+              }
+            ]
+          },
+          {
+            "held_seq": 20,
+            "date": "2026-11-16",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "20:00-21:55(115m)",
+                "name": "11-16 授業：血圧データの統計的解釈と起立時の循環反応",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 21,
+            "date": "2026-11-23",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:50(130m)",
+                "name": "11-23 授業：起立時の血圧変化と脊髄半側切断",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 22,
+            "date": "2026-11-23",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:50(130m)",
+                "name": "11-23 授業：起立時の血圧変化と脊髄半側切断",
+                "partial": false,
+                "actual_overlap_min": 35
+              }
+            ]
+          },
+          {
+            "held_seq": 23,
+            "date": "2026-11-30",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 24,
+            "date": "2026-11-30",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 25,
+            "date": "2026-12-07",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 26,
+            "date": "2026-12-07",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 27,
+            "date": "2026-12-14",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 28,
+            "date": "2026-12-14",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 29,
+            "date": "2026-12-21",
+            "weekday": "月",
+            "slot": "Ⅱ限(19:40)",
+            "note": "木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 30,
+            "date": "2026-12-21",
+            "weekday": "月",
+            "slot": "Ⅲ限(21:15)",
+            "note": "生理学実習🈡 木村先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_実習レジュメ\\【課題】生理学実習_第5回_換気性作業閾値（VT）とCO2産生メカニズム.pdf",
+            "01_実習レジュメ\\【課題】生理学実習_第7-8回_心電図（標準肢誘導・胸部誘導の装着と異常波形）.pdf",
+            "01_実習レジュメ\\【課題】生理学実習_第7回_血圧と心拍数の変動（安静臥床・起立・運動時）.pdf",
+            "01_実習レジュメ\\第10回：脊髄損傷.pdf",
+            "01_実習レジュメ・プリント\\【実習・課題】2026年度第1回_実習予定・伸張反射レポート課題.pdf",
+            "01_実習レジュメ・プリント\\【実習・課題】第1回_オリエンテーション・伸張反射レポート課題.pdf",
+            "01_実習レジュメ・プリント\\第1回：伸張反射.pdf",
+            "01_実習レジュメ・プリント\\第2回・随意運動.pdf",
+            "01_実習レジュメ・プリント\\第3,4回・スパイロメーター.pdf",
+            "02_レポート課題・作成資料\\レポート　随意運動と反射の違い.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [
+            "04_小テスト・過去問対策\\【先輩対策】2026年度_生理学実習_テスト対策問題集（2年出村さん提供）.pdf"
+          ],
+          "quizzes": [],
+          "other": [
+            "03_シラバス・進行管理\\【シラバス】2026年度_生理学実習_到達目標・授業計画.pdf",
+            "03_シラバス・進行管理\\【スケジュール】2026年度_生理学実習_Moodle進行予定.png"
+          ]
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "統計学",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "周藤 俊治",
+      "evaluation": {
+        "exam": 100,
+        "report": 0,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type4_NotebookLM_Quiz_Gen",
+      "estimated_coverage_pct": 95,
+      "estimated_missing_pct": 5,
+      "notes": "第1〜8回・先輩対策・練習問題・解説動画7本まで完備。最短で得点源化可能。",
+      "sessions_total": 8,
+      "file_count": 19,
+      "plaud_count": 5,
+      "verified": {
+        "conducted_count": 7,
+        "future_count": 1,
+        "plaud_matched_count": 4,
+        "plaud_missing_count": 3,
+        "plaud_missing_dates": [
+          "2026-10-09(金) Ⅰ限(18:00)",
+          "2026-10-30(金) Ⅰ限(18:00)",
+          "2026-11-13(金) Ⅰ限(18:00)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-25",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:03-19:32(89m)",
+                "name": "09-25 講義：理学療法の研究法と統計の基礎",
+                "partial": false,
+                "actual_overlap_min": 87
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-10-02",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:02-19:32(90m)",
+                "name": "10-02 講義: 記述統計の代表値・散布度と可視化の基礎",
+                "partial": false,
+                "actual_overlap_min": 88
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-10-09",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-16",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:35(95m)",
+                "name": "10-16 講義：疫学研究デザインとリスク評価",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-30",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-11-06",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "18:00-19:41(101m)",
+                "name": "11-06 講義：推測統計の基礎と不偏分散・標準誤差",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-11-13",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "周藤先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-12-25",
+            "weekday": "金",
+            "slot": "Ⅰ限(18:00)",
+            "note": "統計学🈡 周藤先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "クラスメイト限定 自作PT学習ツール＆資料ハブ   とあるPT学生の学習帖",
+            "01_講義レジュメ・プリント\\【講義】第1回_データと4つの尺度.pdf",
+            "01_講義レジュメ・プリント\\統計学(2).pdf",
+            "01_講義レジュメ・プリント\\統計学(3).pdf",
+            "01_講義レジュメ・プリント\\統計学(4).pdf",
+            "01_講義レジュメ・プリント\\統計学(5).pdf",
+            "01_講義レジュメ・プリント\\統計学(6).pdf",
+            "01_講義レジュメ・プリント\\統計学(7).pdf",
+            "01_講義レジュメ・プリント\\統計学(8).pdf",
+            "videos\\1-0_roadmap_master.mp4",
+            "videos\\1-0b_terms_dictionary_master.mp4",
+            "videos\\1-1_scales_four_rulers_master.mp4",
+            "videos\\1-2_freq_master.mp4",
+            "videos\\2-0_summary_measures_master.mp4",
+            "videos\\2-0b_terms_dictionary_master.mp4",
+            "videos\\5-4_se_master.mp4"
+          ],
+          "lectures_early": [],
+          "past_exams": [
+            "02_過去問・先輩対策資料\\【先輩対策】第1-3回_到達目標と語義まとめ.pdf",
+            "02_過去問・先輩対策資料\\統計学第4回以降テスト対策.pdf",
+            "02_過去問・先輩対策資料\\練習問題.pdf"
+          ],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "臨床心理学",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "藤井 章乃",
+      "evaluation": {
+        "exam": 70,
+        "report": 30,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type4_NotebookLM_Quiz_Gen",
+      "estimated_coverage_pct": 20,
+      "estimated_missing_pct": 80,
+      "notes": "【要スキャン】手元にプリントあり（スキャン→Driveアップがタスク）。出題想定はこれから構築。",
+      "sessions_total": 15,
+      "file_count": 5,
+      "plaud_count": 14,
+      "verified": {
+        "conducted_count": 10,
+        "future_count": 4,
+        "plaud_matched_count": 8,
+        "plaud_missing_count": 2,
+        "plaud_missing_dates": [
+          "2026-10-29(木) Ⅱ限(19:40)",
+          "2026-11-12(木) Ⅱ限(19:40)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-17",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:39-21:10(91m)",
+                "name": "09-17 講義: 臨床心理学の歴史と精神分析理論—フロイト・ユング、適応概念、現代心理療法",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-24",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-22:18(158m)",
+                "name": "09-24 精神分析理論の講義と面接ロールプレイングの実践",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-10-01",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:42-21:08(86m)",
+                "name": "10-01 講義: フロイトの精神分析理論と防衛機制",
+                "partial": false,
+                "actual_overlap_min": 86
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-15",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:16(95m)",
+                "name": "10-15 講義：フロイトの防衛機制とユングのタイプ論・個性化プロセス",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-22",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:14(93m)",
+                "name": "10-22 講義：ユング心理学と元型を通じた自己理解・表現実習",
+                "partial": false,
+                "actual_overlap_min": 89
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-29",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-11-05",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:07(86m)",
+                "name": "11-05 講義：パーソナリティ理論と心理アセスメントの基礎",
+                "partial": false,
+                "actual_overlap_min": 86
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-11-12",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-11-19",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:37-21:56(139m)",
+                "name": "11-19 授業：心理アセスメントと関節可動域測定演習",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-11-26",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:53-21:15(82m)",
+                "name": "11-26 講義：投影法のロールシャッハ法・PFスタディ・TAT",
+                "partial": false,
+                "actual_overlap_min": 77
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-12-03",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-10",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-17",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "藤井先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-24",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "臨床心理学🈡 藤井先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_講義レジュメ・プリント\\【講義】第1回_臨床心理学の歴史と概観_心と適応.pdf",
+            "01_講義レジュメ・プリント\\【講義】第2回_フロイト精神分析_防衛機制解答集.pdf",
+            "01_講義レジュメ・プリント\\【講義】第2回_人格理論_フロイト精神分析理論_20260924.pdf",
+            "01_講義レジュメ・プリント\\【講義】第2回_人格理論_フロイト精神分析理論_高解像度_20260924.pdf",
+            "01_講義レジュメ・プリント\\【講義】第3回_人格理論_ユングの分析的心理学Ⅰ_20261001.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "病理学概論",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "橋本 和明",
+      "evaluation": {
+        "exam": 100,
+        "report": 0,
+        "quiz": 0,
+        "other": 0,
+        "other_detail": ""
+      },
+      "strategy_type": "Type4_NotebookLM_Quiz_Gen",
+      "estimated_coverage_pct": 0,
+      "estimated_missing_pct": 100,
+      "notes": "出題範囲は「病理学総論」。教科書目次＋PLAUD録音の話から想定問題を作成予定。",
+      "sessions_total": 8,
+      "file_count": 0,
+      "plaud_count": 2,
+      "verified": {
+        "conducted_count": 2,
+        "future_count": 4,
+        "plaud_matched_count": 1,
+        "plaud_missing_count": 1,
+        "plaud_missing_dates": [
+          "2026-11-13(金) Ⅱ限(19:40)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-11-06",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "橋本先生🈠",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:43-21:01(78m)",
+                "name": "11-06 講義：病因論と退行性病変の基礎",
+                "partial": false,
+                "actual_overlap_min": 78
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-11-13",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "橋本先生",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-12-04",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "橋本先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-12-11",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "橋本先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-12-18",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "橋本先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-12-25",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "病理学概論🈡 橋本先生",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "理学療法演習Ⅱ",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "1年生担任 他",
+      "evaluation": {
+        "exam": 0,
+        "report": 0,
+        "quiz": 0,
+        "other": 100,
+        "other_detail": "実技確認40%/課題40%/態度20%"
+      },
+      "strategy_type": "Type5_Non_Exam_Tracking",
+      "estimated_coverage_pct": null,
+      "estimated_missing_pct": null,
+      "notes": "筆記試験なし。実技確認・提出課題管理のみ。",
+      "sessions_total": 15,
+      "file_count": 0,
+      "plaud_count": 0,
+      "verified": {
+        "conducted_count": 25,
+        "future_count": 5,
+        "plaud_matched_count": 18,
+        "plaud_missing_count": 7,
+        "plaud_missing_dates": [
+          "2026-10-29(木) Ⅲ限(21:15)",
+          "2026-10-30(金) Ⅲ限(21:15)",
+          "2026-11-11(水) Ⅲ限(21:15)",
+          "2026-11-12(木) Ⅲ限(21:15)",
+          "2026-11-13(金) Ⅲ限(21:15)",
+          "2026-11-18(水) Ⅲ限(21:15)",
+          "2026-11-25(水) Ⅲ限(21:15)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-10-02",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "運動学→PT演習 笠原　オリ",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:58(138m)",
+                "name": "10-02 講義: PT演習オリエンテーションと評価原理・ICF/IBH構築、冬季臨床実習段階的指導モデル（右変形性股関節症ケース",
+                "partial": false,
+                "actual_overlap_min": 90
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-10-02",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原1.",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-21:58(138m)",
+                "name": "10-02 講義: PT演習オリエンテーションと評価原理・ICF/IBH構築、冬季臨床実習段階的指導モデル（右変形性股関節症ケース",
+                "partial": false,
+                "actual_overlap_min": 43
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-10-07",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:14-21:51(37m)",
+                "name": "10-07 レクチャー: 面接演習の振り返りと学習プロセスの設計",
+                "partial": false,
+                "actual_overlap_min": 36
+              }
+            ]
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-10-08",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:13-21:58(45m)",
+                "name": "10-08 講義: 医療面接、PTプロセス、実習準備",
+                "partial": false,
+                "actual_overlap_min": 43
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-10-09",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原2.",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:14-22:03(49m)",
+                "name": "10-09 講義: 理学療法・面接訓練と模擬患者実習",
+                "partial": false,
+                "actual_overlap_min": 48
+              }
+            ]
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-10-14",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:41-21:53(132m)",
+                "name": "10-14 講義：乳幼児の運動発達プロセスと理学療法評価・臨床応用",
+                "partial": false,
+                "actual_overlap_min": 38
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-10-15",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:17-21:54(37m)",
+                "name": "10-15 授業振り返り：股関節疾患と高血圧合併患者の理学療法評価と退院計画",
+                "partial": false,
+                "actual_overlap_min": 37
+              }
+            ]
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-10-16",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原3.",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:14-22:02(48m)",
+                "name": "10-16 講義：右変形性股関節症の症例分析とICFに基づく臨床推論",
+                "partial": false,
+                "actual_overlap_min": 47
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-10-21",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:17-22:00(43m)",
+                "name": "10-21 授業連絡：個人ワーク実施と次回感覚検査の準備・Moodleメンテ",
+                "partial": false,
+                "actual_overlap_min": 43
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-10-22",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:15-21:58(43m)",
+                "name": "10-22 講義：ICF作成と評価根拠の明確化",
+                "partial": false,
+                "actual_overlap_min": 43
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-10-23",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原4.",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:16-21:56(40m)",
+                "name": "10-23 講義：変形性股関節症の病態理解と理学療法・手術アプローチ",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-10-28",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:15-21:53(38m)",
+                "name": "10-28 授業レビュー：疾患・症状の理解と動画教材の活用",
+                "partial": false,
+                "actual_overlap_min": 38
+              }
+            ]
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-10-29",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-10-30",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原5.",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-11-04",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:15-22:03(48m)",
+                "name": "11-04 案内：金曜講義と土曜実習の運営",
+                "partial": false,
+                "actual_overlap_min": 48
+              }
+            ]
+          },
+          {
+            "held_seq": 16,
+            "date": "2026-11-05",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:14-21:56(42m)",
+                "name": "11-05 症例・実践の断片と肩の動きに関する説明の記録",
+                "partial": false,
+                "actual_overlap_min": 41
+              }
+            ]
+          },
+          {
+            "held_seq": 17,
+            "date": "2026-11-06",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原6.",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:14-22:02(48m)",
+                "name": "11-06 講義：理学療法評価の組み立てと実施",
+                "partial": false,
+                "actual_overlap_min": 47
+              }
+            ]
+          },
+          {
+            "held_seq": 18,
+            "date": "2026-11-11",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 19,
+            "date": "2026-11-12",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 20,
+            "date": "2026-11-13",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原7.",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 21,
+            "date": "2026-11-18",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 22,
+            "date": "2026-11-19",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:37-21:56(139m)",
+                "name": "11-19 授業：心理アセスメントと関節可動域測定演習",
+                "partial": false,
+                "actual_overlap_min": 41
+              }
+            ]
+          },
+          {
+            "held_seq": 23,
+            "date": "2026-11-20",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原8.",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:16-22:13(57m)",
+                "name": "11-20 講義：理学療法評価の統合・解釈と股関節症例",
+                "partial": false,
+                "actual_overlap_min": 54
+              }
+            ]
+          },
+          {
+            "held_seq": 24,
+            "date": "2026-11-25",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 25,
+            "date": "2026-11-26",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:15-21:52(37m)",
+                "name": "11-26 発表：臨床評価と動作の見方",
+                "partial": false,
+                "actual_overlap_min": 37
+              }
+            ]
+          },
+          {
+            "held_seq": 26,
+            "date": "2026-11-27",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "笠原9.",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 27,
+            "date": "2026-12-02",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 28,
+            "date": "2026-12-03",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "太田",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 29,
+            "date": "2026-12-16",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "協働学習",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 30,
+            "date": "2026-12-18",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "協働学習",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "[PT演習Ⅱ] 01_講義レジュメ・プリント\\.pdf.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "評価臨床実習Ⅰ",
+      "term": "後期",
+      "credits": 1,
+      "teacher": "専任教員",
+      "evaluation": {
+        "exam": 0,
+        "report": 0,
+        "quiz": 0,
+        "other": 100,
+        "other_detail": "実習関連75%/OSCE 25%"
+      },
+      "strategy_type": "Type5_Non_Exam_Tracking",
+      "estimated_coverage_pct": null,
+      "estimated_missing_pct": null,
+      "notes": "筆記試験なし。OSCE 25%は評価学Ⅰの実技と連動対策。",
+      "sessions_total": 45,
+      "file_count": 44,
+      "plaud_count": 0,
+      "verified": {
+        "conducted_count": 0,
+        "future_count": 0,
+        "plaud_matched_count": 0,
+        "plaud_missing_count": 0,
+        "plaud_missing_dates": [],
+        "schedule_rows": [],
+        "drive_audit": {
+          "lectures_late": [],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": []
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    },
+    {
+      "name": "臨床ゼミナールⅠ",
+      "term": "通年",
+      "credits": 2,
+      "teacher": "1年生担任 他",
+      "evaluation": {
+        "exam": 0,
+        "report": 0,
+        "quiz": 0,
+        "other": 100,
+        "other_detail": "平常点100%（提出課題等）"
+      },
+      "strategy_type": "Type5_Non_Exam_Tracking",
+      "estimated_coverage_pct": null,
+      "estimated_missing_pct": null,
+      "notes": "筆記試験なし。提出課題の期限管理のみ。",
+      "sessions_total": 30,
+      "file_count": 4,
+      "plaud_count": 1,
+      "verified": {
+        "conducted_count": 10,
+        "future_count": 11,
+        "plaud_matched_count": 7,
+        "plaud_missing_count": 3,
+        "plaud_missing_dates": [
+          "2026-09-17(木) Ⅲ限(21:15)",
+          "2026-09-23(水) Ⅲ限(21:15)",
+          "2026-09-25(金) Ⅲ限(21:15)"
+        ],
+        "schedule_rows": [
+          {
+            "held_seq": 1,
+            "date": "2026-09-03",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "アンケート",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "17:58-21:47(229m)",
+                "name": "09-03 講義: 関節可動域（ROM）測定の基礎と臨床応用",
+                "partial": false,
+                "actual_overlap_min": 32
+              }
+            ]
+          },
+          {
+            "held_seq": 2,
+            "date": "2026-09-16",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "OSCE振り返り",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:15-21:35(20m)",
+                "name": "09-16 講義: 医療面接の自己分析・グループ討議と実践計画、学会レポート提出・実習面談調整",
+                "partial": true,
+                "actual_overlap_min": 20
+              }
+            ]
+          },
+          {
+            "held_seq": 3,
+            "date": "2026-09-17",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "OSCE振り返り",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 4,
+            "date": "2026-09-18",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "OSCE振り返り",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:16-21:56(40m)",
+                "name": "09-18 講義: 面談・面接の進め方、ロールプレイ演習計画",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 5,
+            "date": "2026-09-23",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "OSCE振り返り",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 6,
+            "date": "2026-09-24",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "OSCE振り返り",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:40-22:18(158m)",
+                "name": "09-24 精神分析理論の講義と面接ロールプレイングの実践",
+                "partial": false,
+                "actual_overlap_min": 55
+              }
+            ]
+          },
+          {
+            "held_seq": 7,
+            "date": "2026-09-25",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "OSCE振り返り",
+            "is_future": false,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 8,
+            "date": "2026-09-30",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "2年生報告会参加",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:10-21:55(45m)",
+                "name": "09-30 クラスレビュー: 理学療法症例発表—MMT/TUG評価・歩行目標設定・質疑応答",
+                "partial": false,
+                "actual_overlap_min": 40
+              }
+            ]
+          },
+          {
+            "held_seq": 9,
+            "date": "2026-10-01",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "2年生報告会参加",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "21:14-21:53(39m)",
+                "name": "10-01 講義: 理学療法 症例発表—右膝変形性膝関節症・左股関節先天性障害、筋力低下とバランス訓練",
+                "partial": false,
+                "actual_overlap_min": 38
+              }
+            ]
+          },
+          {
+            "held_seq": 10,
+            "date": "2026-10-08",
+            "weekday": "木",
+            "slot": "Ⅱ限(19:40)",
+            "note": "振替変更（元:臨床心理学→休講 → 臨床ゼミ(実技)）",
+            "is_future": false,
+            "has_plaud": true,
+            "plaud_matches": [
+              {
+                "time": "19:38-21:06(88m)",
+                "name": "10-08 講義: 理学療法実技と肩関節ROM評価の記録・解釈",
+                "partial": false,
+                "actual_overlap_min": 86
+              }
+            ]
+          },
+          {
+            "held_seq": 11,
+            "date": "2026-11-27",
+            "weekday": "金",
+            "slot": "Ⅱ限(19:40)",
+            "note": "振替変更（元:病理学→休講 → 臨床ゼミに変更）",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 12,
+            "date": "2026-12-04",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 13,
+            "date": "2026-12-09",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 14,
+            "date": "2026-12-10",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 15,
+            "date": "2026-12-11",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 16,
+            "date": "2026-12-17",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 17,
+            "date": "2026-12-23",
+            "weekday": "水",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 18,
+            "date": "2026-12-24",
+            "weekday": "木",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 19,
+            "date": "2026-12-25",
+            "weekday": "金",
+            "slot": "Ⅲ限(21:15)",
+            "note": "実習OR",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 20,
+            "date": "2026-12-26",
+            "weekday": "土",
+            "slot": "Ⅰ限(18:00)",
+            "note": "併記((臨床ゼミ)  PT評価学Ⅰ🈡) 中平先生他",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          },
+          {
+            "held_seq": 21,
+            "date": "2026-12-26",
+            "weekday": "土",
+            "slot": "Ⅱ限(19:40)",
+            "note": "併記((臨床ゼミ)  PT評価学Ⅰ🈡) 中平先生他",
+            "is_future": true,
+            "has_plaud": false,
+            "plaud_matches": []
+          }
+        ],
+        "drive_audit": {
+          "lectures_late": [
+            "01_演習資料・課題シート\\医療面接　模擬患者設定.pdf",
+            "01_講義レジュメ・プリント\\260512ハラスメント防止 (1).pdf",
+            "01_講義レジュメ・プリント\\土曜日ゼミ　学習検証シート.pdf"
+          ],
+          "lectures_early": [],
+          "past_exams": [],
+          "quizzes": [],
+          "other": [
+            "03_シラバス・進行管理\\【スケジュール】後期_臨床ゼミナールⅠ_OSCE振り返り概要・日程表.pdf"
+          ]
+        }
+      },
+      "transcript_audit": {
+        "slots": {},
+        "exam_hints": []
+      }
+    }
+  ]
+}

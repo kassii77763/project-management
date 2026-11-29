@@ -73,8 +73,8 @@
       <p class="text-xs text-[#6B7280] mt-1">全プロジェクトの最新進捗（PROGRESS.md）・外部KPI・開発＆運用ガバナンス統合コックピット</p>
     </div>
 
-    <!-- 3-Mode Switcher -->
-    <nav class="flex items-center gap-1 bg-white p-1 rounded-lg border border-[#EAEAEA]">
+    <!-- 3-Mode Switcher + Direct Dashboard Link -->
+    <nav class="flex flex-wrap items-center gap-1 bg-white p-1 rounded-lg border border-[#EAEAEA]">
       <button onclick="switchMode('map')" id="btn-map" class="px-3 py-1.5 text-xs font-medium rounded-md tab-btn-active transition">
         1. 構成・導線マップ
       </button>
@@ -84,6 +84,9 @@
       <button onclick="switchMode('audit')" id="btn-audit" class="px-3 py-1.5 text-xs font-medium rounded-md tab-btn-inactive transition">
         3. 開発・運用ハーネス体制
       </button>
+      <a href="./exam-materials/" class="px-3 py-1.5 text-xs font-semibold rounded-md text-[#0F766E] bg-[#E6F4F1]/75 hover:bg-[#E6F4F1] border border-[#0F766E]/20 transition inline-flex items-center gap-1">
+        📚 資料充足ダッシュボード ↗
+      </a>
     </nav>
   </header>
 
@@ -184,6 +187,20 @@
 
         <!-- Mermaid図描画エリア -->
         <div id="mermaid-container" class="flex-1 flex items-center justify-center bg-[#F7F6F3]/60 rounded-lg p-4 overflow-x-auto min-h-[280px] border border-[#EAEAEA]/60"></div>
+
+        <!-- 資料充足状況サマリー（該当プロジェクト選択時のみ表示） -->
+        <div id="material-readiness-card" class="hidden mt-4 pt-4 border-t border-[#EAEAEA] space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h4 class="text-xs font-semibold text-[#1F2937]">全16科目 資料・録音の充足状況</h4>
+              <p id="readiness-summary-sub" class="text-[11px] text-[#6B7280] mt-0.5">-</p>
+            </div>
+            <a href="./exam-materials/" class="inline-flex items-center gap-1 text-[11px] font-semibold text-white bg-[#0F766E] hover:bg-[#0D635C] px-3 py-1.5 rounded-md transition">
+              📚 全16科目ダッシュボードを開く ↗
+            </a>
+          </div>
+          <div id="readiness-bars-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        </div>
       </div>
 
     </section>
@@ -428,6 +445,40 @@
           container.innerHTML = svg;
         } catch (err) {
           container.innerHTML = `<pre class="text-xs text-[#6B7280]">${esc(mermaidCode)}</pre>`;
+        }
+      }
+
+      // 資料充足状況カードの描画（classmate-hub等）
+      const mrCard = document.getElementById('material-readiness-card');
+      const mrSub = document.getElementById('readiness-summary-sub');
+      const mrGrid = document.getElementById('readiness-bars-grid');
+      const mr = p.material_readiness;
+      if (mrCard && mrSub && mrGrid) {
+        if (mr && Array.isArray(mr.subjects) && mr.subjects.length > 0) {
+          mrCard.classList.remove('hidden');
+          mrSub.textContent = `筆記${mr.exam_subject_count}科目平均: ${mr.avg_coverage_pct}% ｜ PLAUD録音: ${mr.plaud_rate_pct}% (${mr.plaud_matched}/${mr.conducted_total}回) ｜ 後期レジュメ: ${mr.lectures_late_total}本・過去問: ${mr.past_exams_total}本`;
+          mrGrid.innerHTML = mr.subjects.map(sub => {
+            const pct = typeof sub.coverage_pct === 'number' ? sub.coverage_pct : null;
+            const barW = pct !== null ? Math.max(4, Math.min(100, pct)) : 100;
+            const barColor = pct === null
+              ? 'bg-[#CBD5E1]'
+              : (pct >= 75 ? 'bg-[#059669]' : (pct >= 45 ? 'bg-[#D97706]' : 'bg-[#DC2626]'));
+            const badgeText = pct !== null ? `${pct}%` : '非筆記';
+            return `
+              <div class="bg-[#F7F6F3] border border-[#EAEAEA] rounded-lg px-2.5 py-2">
+                <div class="flex items-center justify-between gap-2 text-[11px] mb-1">
+                  <span class="font-semibold text-[#1F2937] truncate">${esc(sub.name)} (${esc(sub.credits)}単)</span>
+                  <span class="font-mono text-[#4B5563] shrink-0">${esc(badgeText)} ・ 資${esc(sub.lectures_late)} ・ 録${esc(sub.plaud_matched)}/${esc(sub.conducted)}</span>
+                </div>
+                <div class="w-full h-1.5 bg-[#E5E7EB] rounded-full overflow-hidden">
+                  <div class="h-full ${barColor} rounded-full" style="width:${barW}%"></div>
+                </div>
+              </div>
+            `;
+          }).join('');
+        } else {
+          mrCard.classList.add('hidden');
+          mrGrid.innerHTML = '';
         }
       }
     }

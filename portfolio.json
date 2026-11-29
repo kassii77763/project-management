@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-11-29 20:54 JST",
+    "last_sync": "2026-11-29 21:10 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -200,12 +200,12 @@
       "north_star_kpis": [
         {
           "label": "ユニーク訪問 (CF)",
-          "value": "270人",
-          "delta": "深度 3.26 PV/人"
+          "value": "280人",
+          "delta": "深度 3.18 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "880 PV",
+          "value": "890 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -273,7 +273,7 @@
           },
           {
             "title": "Direct / ブックマーク",
-            "views": "210 PV"
+            "views": "220 PV"
           },
           {
             "title": "YouTube (Shorts導線)",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-29 20:54",
+        "updated_at": "2026-11-29 21:10",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -439,8 +439,12 @@
         "sha": "16e439a",
         "last_commit_date": "2026-11-28"
       },
-      "last_updated_at": "2026-11-29T00:29:34+09:00",
+      "last_updated_at": "2026-11-29T20:55:31+09:00",
       "quick_links": [
+        {
+          "label": "📊 資料充足ダッシュボード (16科目)",
+          "url": "https://kassii77763.github.io/project-management/exam-materials/"
+        },
         {
           "label": "クラスメイト用ハブ",
           "url": "https://pt-student-portal.pages.dev/classmate"
@@ -485,7 +489,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-29 00:29",
+        "updated_at": "2026-11-29 20:55",
         "phase": "全5科目の約1分チュートリアル動画（B案モーダル）・スマホ注記・Microsoft Clarity 計測を統合し Cloudflare Pages (/classmate) へ本番公開完了",
         "highlights": [
           "全5科目（解剖・解剖実習・運動学・生理・生理実習／計2,525問）で決定論的監査（D-01〜D-08）＆ポータルE2Eを完全通過",
@@ -503,16 +507,190 @@
       },
       "north_star_kpis": [
         {
-          "label": "収録問題数 (5科目)",
+          "label": "収録問題数 / 動画",
           "value": "2,525問",
-          "delta": "5科目独立 / ハブ10件"
+          "delta": "5科目・動画5/5本・Clarity5/5"
         },
         {
-          "label": "動画ガイド & Clarity",
-          "value": "動画5/5本",
-          "delta": "Clarity 5/5稼働"
+          "label": "資料充足率 (筆記平均)",
+          "value": "60%",
+          "delta": "録音 82% (166/202) ・レジュメ114本"
         }
       ],
+      "material_readiness": {
+        "scanned_at": "2026-11-28T14:05:37",
+        "avg_coverage_pct": 60,
+        "exam_subject_count": 12,
+        "plaud_rate_pct": 82,
+        "plaud_matched": 166,
+        "conducted_total": 202,
+        "lectures_late_total": 114,
+        "past_exams_total": 15,
+        "missing_days_count": 9,
+        "dashboard_url": "./exam-materials/",
+        "subjects": [
+          {
+            "name": "理学療法評価学Ⅰ",
+            "credits": 4,
+            "exam_pct": 90,
+            "coverage_pct": 80,
+            "lectures_late": 14,
+            "past_exams": 1,
+            "plaud_matched": 26,
+            "conducted": 29
+          },
+          {
+            "name": "解剖学",
+            "credits": 3,
+            "exam_pct": 80,
+            "coverage_pct": 85,
+            "lectures_late": 14,
+            "past_exams": 8,
+            "plaud_matched": 9,
+            "conducted": 11
+          },
+          {
+            "name": "解剖学実習",
+            "credits": 2,
+            "exam_pct": 80,
+            "coverage_pct": 80,
+            "lectures_late": 14,
+            "past_exams": 2,
+            "plaud_matched": 20,
+            "conducted": 22
+          },
+          {
+            "name": "生理学",
+            "credits": 2,
+            "exam_pct": 70,
+            "coverage_pct": 75,
+            "lectures_late": 8,
+            "past_exams": 0,
+            "plaud_matched": 8,
+            "conducted": 11
+          },
+          {
+            "name": "日常生活活動学",
+            "credits": 2,
+            "exam_pct": 100,
+            "coverage_pct": 50,
+            "lectures_late": 4,
+            "past_exams": 0,
+            "plaud_matched": 8,
+            "conducted": 10
+          },
+          {
+            "name": "地域福祉学",
+            "credits": 2,
+            "exam_pct": 100,
+            "coverage_pct": 20,
+            "lectures_late": 3,
+            "past_exams": 0,
+            "plaud_matched": 8,
+            "conducted": 11
+          },
+          {
+            "name": "統計学",
+            "credits": 1,
+            "exam_pct": 100,
+            "coverage_pct": 95,
+            "lectures_late": 16,
+            "past_exams": 3,
+            "plaud_matched": 4,
+            "conducted": 7
+          },
+          {
+            "name": "運動学",
+            "credits": 1,
+            "exam_pct": 80,
+            "coverage_pct": 80,
+            "lectures_late": 12,
+            "past_exams": 0,
+            "plaud_matched": 9,
+            "conducted": 11
+          },
+          {
+            "name": "生理学実習",
+            "credits": 1,
+            "exam_pct": 50,
+            "coverage_pct": 75,
+            "lectures_late": 10,
+            "past_exams": 1,
+            "plaud_matched": 22,
+            "conducted": 22
+          },
+          {
+            "name": "人間発達学",
+            "credits": 1,
+            "exam_pct": 100,
+            "coverage_pct": 60,
+            "lectures_late": 9,
+            "past_exams": 0,
+            "plaud_matched": 8,
+            "conducted": 11
+          },
+          {
+            "name": "臨床心理学",
+            "credits": 1,
+            "exam_pct": 70,
+            "coverage_pct": 20,
+            "lectures_late": 5,
+            "past_exams": 0,
+            "plaud_matched": 8,
+            "conducted": 10
+          },
+          {
+            "name": "病理学概論",
+            "credits": 1,
+            "exam_pct": 100,
+            "coverage_pct": 0,
+            "lectures_late": 0,
+            "past_exams": 0,
+            "plaud_matched": 1,
+            "conducted": 2
+          },
+          {
+            "name": "人間関係学",
+            "credits": 2,
+            "exam_pct": 0,
+            "coverage_pct": null,
+            "lectures_late": 1,
+            "past_exams": 0,
+            "plaud_matched": 10,
+            "conducted": 10
+          },
+          {
+            "name": "臨床ゼミナールⅠ",
+            "credits": 2,
+            "exam_pct": 0,
+            "coverage_pct": null,
+            "lectures_late": 3,
+            "past_exams": 0,
+            "plaud_matched": 7,
+            "conducted": 10
+          },
+          {
+            "name": "理学療法演習Ⅱ",
+            "credits": 1,
+            "exam_pct": 0,
+            "coverage_pct": null,
+            "lectures_late": 1,
+            "past_exams": 0,
+            "plaud_matched": 18,
+            "conducted": 25
+          },
+          {
+            "name": "評価臨床実習Ⅰ",
+            "credits": 1,
+            "exam_pct": 0,
+            "coverage_pct": null,
+            "lectures_late": 0,
+            "past_exams": 0,
+            "plaud_matched": 0,
+            "conducted": 0
+          }
+        ]
+      },
       "mermaid_template": "flowchart TD\n  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(5科目・{{kpi_0}})\"]\n  BUILD --> REC[\"Playwright 1分操作動画 (B案モーダル)\\n+ スマホ非対応注記\"]\n  BUILD --> G[\"決定論的監査 D-01〜D-08 & E2E\"]\n  G -.->|\"FAIL 差し戻し\"| BUILD\n  G -->|\"ALL PASS\"| SYNC[\"sync_exams_to_portal.py\\n(+ Clarity z2x7y3u61v 自動注入)\"]\n  SYNC -->|\"{{kpi_1}}\"| HUB[\"/classmate ハブ & /exams/*\\n(Cloudflare Pages noindex公開)\"]",
       "governance": {
         "dev_pattern": "5科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
@@ -550,12 +728,12 @@
         "source": "Local Audit + Microsoft Clarity (z2x7y3u61v)",
         "metrics": [
           {
-            "name": "公開ハブ収録数",
-            "value": "10コンテンツ"
+            "name": "後期レジュメ / 過去問",
+            "value": "114本 / 15本"
           },
           {
             "name": "Clarity計測科目",
-            "value": "5 / 5科目 (204確認済)"
+            "value": "5 / 5科目 (動画5本)"
           }
         ],
         "recent_items": [

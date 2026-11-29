@@ -499,6 +499,153 @@ def scan_pt_portal_metrics():
     return metrics
 
 
+def build_exam_materials_snapshot():
+    """late-term-exam-prep の16科目充足率データを読み込み、exam-materials/data.json を生成＆サマリーを返す"""
+    data_dir = os.path.join(PREP_DIR, "data")
+    inv_path = os.path.join(data_dir, "subjects_inventory.json")
+    if not os.path.exists(inv_path):
+        return None
+
+    def _load_json(name):
+        p = os.path.join(data_dir, name)
+        if os.path.exists(p):
+            try:
+                return json.load(open(p, "r", encoding="utf-8"))
+            except Exception:
+                pass
+        return {}
+
+    inv = _load_json("subjects_inventory.json")
+    scan = _load_json("latest_drive_scan.json")
+    sess = _load_json("session_matrix.json")
+    verified = _load_json("verified_audit.json")
+
+    scan_subjects = scan.get("subjects", {})
+    sess_subjects = sess.get("subjects", {})
+    ver_subjects = verified.get("subjects", {})
+
+    merged_subjects = []
+    summary_rows = []
+    exam_covs = []
+    sum_cond = 0
+    sum_plaud = 0
+    sum_lec = 0
+    sum_past = 0
+
+    for subj in inv.get("subjects", []):
+        name = subj.get("name", "")
+        ev = subj.get("evaluation") or {}
+        v_raw = ver_subjects.get(name, {})
+        da = v_raw.get("drive_audit") or {}
+        lec_cnt = len(da.get("lectures_late", []))
+        past_cnt = len(da.get("past_exams", []))
+        cond_cnt = v_raw.get("conducted_count", 0)
+        plaud_cnt = v_raw.get("plaud_matched_count", 0)
+        cov_pct = subj.get("estimated_coverage_pct")
+        exam_pct = ev.get("exam", 0)
+
+        if exam_pct > 0 and isinstance(cov_pct, (int, float)):
+            exam_covs.append(cov_pct)
+        sum_cond += cond_cnt
+        sum_plaud += plaud_cnt
+        sum_lec += lec_cnt
+        sum_past += past_cnt
+
+        # 公開用スナップショット向けに長文文字起こし抜粋は省略し、メタデータ・ファイル一覧・日程を保持
+        trimmed_rows = []
+        for r in v_raw.get("schedule_rows", []):
+            trimmed_rows.append({
+                "held_seq": r.get("held_seq"),
+                "date": r.get("date"),
+                "weekday": r.get("weekday"),
+                "slot": r.get("slot"),
+                "note": r.get("note"),
+                "is_future": r.get("is_future", False),
+                "has_plaud": r.get("has_plaud", False),
+                "plaud_matches": [
+                    {
+                        "time": m.get("time"),
+                        "name": m.get("name"),
+                        "partial": m.get("partial", False),
+                        "actual_overlap_min": m.get("actual_overlap_min"),
+                    }
+                    for m in r.get("plaud_matches", [])
+                ],
+            })
+
+        item = {
+            "name": name,
+            "term": subj.get("term"),
+            "credits": subj.get("credits"),
+            "teacher": subj.get("teacher"),
+            "evaluation": ev,
+            "strategy_type": subj.get("strategy_type"),
+            "estimated_coverage_pct": cov_pct,
+            "estimated_missing_pct": subj.get("estimated_missing_pct"),
+            "notes": subj.get("notes"),
+            "sessions_total": subj.get("sessions"),
+            "file_count": scan_subjects.get(name, {}).get("total_files", 0),
+            "plaud_count": sess_subjects.get(name, {}).get("all_plaud_count", 0),
+            "verified": {
+                "conducted_count": cond_cnt,
+                "future_count": v_raw.get("future_count", 0),
+                "plaud_matched_count": plaud_cnt,
+                "plaud_missing_count": v_raw.get("plaud_missing_count", 0),
+                "plaud_missing_dates": v_raw.get("plaud_missing_dates", []),
+                "schedule_rows": trimmed_rows,
+                "drive_audit": da,
+            },
+            "transcript_audit": {"slots": {}, "exam_hints": []},
+        }
+        merged_subjects.append(item)
+
+        summary_rows.append({
+            "name": name,
+            "credits": subj.get("credits", 0),
+            "exam_pct": exam_pct,
+            "coverage_pct": cov_pct,
+            "lectures_late": lec_cnt,
+            "past_exams": past_cnt,
+            "plaud_matched": plaud_cnt,
+            "conducted": cond_cnt,
+        })
+
+    snapshot_payload = {
+        "project": inv.get("project"),
+        "scanned_at": scan.get("scanned_at", inv.get("updated_at")),
+        "today": verified.get("today", "2026-11-25"),
+        "missing_recording_days": verified.get("missing_recording_days", []),
+        "subjects": merged_subjects,
+    }
+    snap_dir = os.path.join(SCRIPT_DIR, "exam-materials")
+    os.makedirs(snap_dir, exist_ok=True)
+    write_atomic_json(os.path.join(snap_dir, "data.json"), snapshot_payload)
+
+    avg_cov = round(sum(exam_covs) / len(exam_covs)) if exam_covs else 0
+    plaud_rate = round(sum_plaud * 100 / max(1, sum_cond)) if sum_cond else 0
+    summary_rows.sort(
+        key=lambda r: (
+            0 if r["exam_pct"] > 0 else 1,
+            -(r["credits"] or 0),
+            -(r["coverage_pct"] if isinstance(r["coverage_pct"], (int, float)) else -1),
+        )
+    )
+
+    return {
+        "scanned_at": snapshot_payload["scanned_at"],
+        "avg_coverage_pct": avg_cov,
+        "exam_subject_count": len(exam_covs),
+        "plaud_rate_pct": plaud_rate,
+        "plaud_matched": sum_plaud,
+        "conducted_total": sum_cond,
+        "lectures_late_total": sum_lec,
+        "past_exams_total": sum_past,
+        "missing_days_count": len(snapshot_payload["missing_recording_days"]),
+        "dashboard_url": "./exam-materials/",
+        "subjects": summary_rows,
+    }
+
+
 def scan_classmate_exam_metrics():
     """クラスメイト専用ハブ（/classmate）と /exams/* 5科目の実装・動画・Clarity状況を集計"""
     slugs = [
@@ -666,6 +813,7 @@ def build_portfolio():
     pt_m = scan_pt_portal_metrics()
     stats_m = scan_stats_factory_metrics()
     classmate_m = scan_classmate_exam_metrics()
+    readiness_m = build_exam_materials_snapshot()
 
     blur_passed, blur_total, blur_status = 0, 0, "未計測"
     blur_report_path = os.path.join(BLUR_DIR, "harness", "reports", "deterministic_report.json")
@@ -909,9 +1057,10 @@ def build_portfolio():
             "harness": prep_harness,
             "progress": parse_progress_md(PREP_DIR),
             "north_star_kpis": [
-                {"label": "収録問題数 (5科目)", "value": f"{classmate_m['total_questions']:,}問", "delta": f"{classmate_m['subjects_count']}科目独立 / ハブ{classmate_m['gallery_items']}件"},
-                {"label": "動画ガイド & Clarity", "value": f"動画{classmate_m['video_count']}/5本", "delta": f"Clarity {classmate_m['clarity_count']}/5稼働"}
+                {"label": "収録問題数 / 動画", "value": f"{classmate_m['total_questions']:,}問", "delta": f"{classmate_m['subjects_count']}科目・動画{classmate_m['video_count']}/5本・Clarity{classmate_m['clarity_count']}/5"},
+                {"label": "資料充足率 (筆記平均)", "value": f"{readiness_m['avg_coverage_pct']}%" if readiness_m else "-", "delta": f"録音 {readiness_m['plaud_rate_pct']}% ({readiness_m['plaud_matched']}/{readiness_m['conducted_total']}) ・レジュメ{readiness_m['lectures_late_total']}本" if readiness_m else "-"}
             ],
+            "material_readiness": readiness_m,
             "mermaid_template": (
                 "flowchart TD\n"
                 "  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(5科目・{{kpi_0}})\"]\n"
@@ -934,8 +1083,8 @@ def build_portfolio():
             "analytics_detail": {
                 "source": "Local Audit + Microsoft Clarity (z2x7y3u61v)",
                 "metrics": [
-                    {"name": "公開ハブ収録数", "value": f"{classmate_m['gallery_items']}コンテンツ"},
-                    {"name": "Clarity計測科目", "value": f"{classmate_m['clarity_count']} / {classmate_m['subjects_count']}科目 (204確認済)"}
+                    {"name": "後期レジュメ / 過去問", "value": f"{readiness_m['lectures_late_total']}本 / {readiness_m['past_exams_total']}本" if readiness_m else "-"},
+                    {"name": "Clarity計測科目", "value": f"{classmate_m['clarity_count']} / {classmate_m['subjects_count']}科目 (動画{classmate_m['video_count']}本)"}
                 ],
                 "recent_items": classmate_m["subject_items"]
             }
@@ -1228,7 +1377,7 @@ def main():
     time_short = datetime.now(JST).strftime("%H:%M JST")
     git_push_if_configured(
         SCRIPT_DIR,
-        ["portfolio.json", "index.html", "sync_portfolio.py", "README.md", ".gitignore"],
+        ["portfolio.json", "index.html", "sync_portfolio.py", "README.md", ".gitignore", "exam-materials/index.html", "exam-materials/data.json"],
         f"chore(auto-sync): update portfolio.json [{time_short}]"
     )
 
