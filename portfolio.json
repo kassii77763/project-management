@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-01 00:54 JST",
+    "last_sync": "2026-12-01 01:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "802a631",
-        "last_commit_date": "2026-11-30"
+        "sha": "8263877",
+        "last_commit_date": "2026-12-01"
       },
-      "last_updated_at": "2026-11-30T23:04:43+09:00",
+      "last_updated_at": "2026-12-01T01:43:28+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -294,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "802a631",
-        "last_commit_date": "2026-11-30"
+        "sha": "8263877",
+        "last_commit_date": "2026-12-01"
       },
-      "last_updated_at": "2026-11-30T23:04:43+09:00",
+      "last_updated_at": "2026-12-01T01:43:28+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-01 00:54",
+        "updated_at": "2026-12-01 01:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -436,10 +436,10 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "802a631",
-        "last_commit_date": "2026-11-30"
+        "sha": "8263877",
+        "last_commit_date": "2026-12-01"
       },
-      "last_updated_at": "2026-12-01T00:52:11+09:00",
+      "last_updated_at": "2026-12-01T01:43:18+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
@@ -489,13 +489,13 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-30 15:24",
-        "phase": "全6科目（解剖・解剖実習・運動学・生理・生理実習・理学療法評価学Ⅰ／計2,916問）を Cloudflare Pages（/classmate・/exams/*）へ本番公開中",
+        "updated_at": "2026-12-01 01:22",
+        "phase": "全8科目（解剖・解剖実習・運動学・生理・生理実習・理学療法評価学Ⅰ・臨床心理学・日常生活活動学／計3,047問）を Cloudflare Pages（/classmate・/exams/*）へ本番公開中",
         "highlights": [
-          "2026-11-30 更新：",
-          "生理学・解剖学系データの再構築：anatomy_app（646問）、anatomy_prac_app（386問）、seirigaku_prac_app（601問）へ最新データ反映。",
-          "理学療法評価学Ⅰ（hyoukagaku_1_app）新規作成＆本番公開：確認テスト＋先輩過去問＋授業重要ポイント記述対策の全70問（5択50問・記述20問）を構築し、記述専用UI（bt...",
-          "監査ハーネス・実ブラウザ検証：harness/run_deterministic_audit.py による決定論的チェック（JS構文・選択肢・正解レンジ・禁止ワード・UTF-8）および..."
+          "2026-12-01 更新（夜間・Muse引き継ぎ）:",
+          "スライドリンク是正を全科目で完了: リンク先は講義レジュメ・スライドのみ（D-19 全科目PASS）。解剖3問・実習7問を講義PDFへ付け替え、講義資料に根拠のない13問はリンク削除。...",
+          "ハーネスに D-20 を追加（図参照なのに画像なし→WARN）: 解剖で3問検出（A_lt_16/31/36・残課題）。D-19 の「バウムテスト」誤検出も修正。",
+          "理学療法評価学Ⅰ: 確認テストのみステージ（23問）を追加、資料リストをジャンル別（講義レジュメ17／補足・基準表5／確認テスト2／過去問1・全25本）に再編、講義ベースの新規25問を..."
         ],
         "next_actions": [
           "Microsoft Clarity 実利用データの観測・UI改善（z2x7y3u61v のヒートマップ・離脱ポイント・tutorial_hide 率・slide_open 利用率を分析してUX改善）",
