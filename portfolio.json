@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-11-30 14:54 JST",
+    "last_sync": "2026-11-30 15:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "645f23c",
+        "sha": "12e15c2",
         "last_commit_date": "2026-11-30"
       },
-      "last_updated_at": "2026-11-30T14:36:01+09:00",
+      "last_updated_at": "2026-11-30T15:27:25+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -294,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "645f23c",
+        "sha": "12e15c2",
         "last_commit_date": "2026-11-30"
       },
-      "last_updated_at": "2026-11-30T14:36:01+09:00",
+      "last_updated_at": "2026-11-30T15:27:25+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-30 14:54",
+        "updated_at": "2026-11-30 15:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -436,10 +436,10 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "645f23c",
+        "sha": "12e15c2",
         "last_commit_date": "2026-11-30"
       },
-      "last_updated_at": "2026-11-30T14:52:51+09:00",
+      "last_updated_at": "2026-11-30T15:54:06+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
@@ -489,20 +489,18 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-29 20:55",
-        "phase": "全5科目の約1分チュートリアル動画（B案モーダル）・スマホ注記・Microsoft Clarity 計測を統合し Cloudflare Pages (/classmate) へ本番公開完了",
+        "updated_at": "2026-11-30 15:24",
+        "phase": "全6科目（解剖・解剖実習・運動学・生理・生理実習・理学療法評価学Ⅰ／計2,916問）を Cloudflare Pages（/classmate・/exams/*）へ本番公開中",
         "highlights": [
-          "全5科目（解剖・解剖実習・運動学・生理・生理実習／計2,525問）で決定論的監査（D-01〜D-08）＆ポータルE2Eを完全通過",
-          "クラスメイト専用ハブ（/classmate）へ一本化し、各アプリの「ポータルへ戻る」を本番 /classmate へ統一紐付け完了",
-          "全5科目に約1分リアルブラウザ操作動画（B案：初回自動再生＋localStorage次回スキップ＋🎬 使い方再表示）およびスマホ非対応注記を実装",
-          "Microsoft Clarity（z2x7y3u61v）を全科目・全公開導線に標準搭載し、quiz_start / mark_weak / slide_open / print_pd..."
+          "2026-11-30 更新：",
+          "生理学・解剖学系データの再構築：anatomy_app（646問）、anatomy_prac_app（386問）、seirigaku_prac_app（601問）へ最新データ反映。",
+          "理学療法評価学Ⅰ（hyoukagaku_1_app）新規作成＆本番公開：確認テスト＋先輩過去問＋授業重要ポイント記述対策の全70問（5択50問・記述20問）を構築し、記述専用UI（bt...",
+          "監査ハーネス・実ブラウザ検証：harness/run_deterministic_audit.py による決定論的チェック（JS構文・選択肢・正解レンジ・禁止ワード・UTF-8）および..."
         ],
         "next_actions": [
           "Microsoft Clarity 実利用データの観測・UI改善（z2x7y3u61v のヒートマップ・離脱ポイント・tutorial_hide 率・slide_open 利用率を分析してUX改善）",
           "解剖学・解剖学実習のさらなる問題拡充（先生用スライドから 脳神経12対・伝導路・視覚/聴覚・後期下肢筋一覧表・腰仙骨神経叢 の網羅問題を追加＋p.△ 紐づけ＋ハーネス検証）",
-          "一般公開用 Google Drive URL マッピング（ローカル ./slides/...#page=N と Google Drive 共有URL を両対応・自動切替できるようにする）",
-          "Type 2 / Type 3 科目の本番アプリ化：",
-          "理学療法評価学Ⅰ（4単位）・日常生活活動学（ADL）（2単位）"
+          "残りの Type 2 / Type 3 科目の本番アプリ化："
         ]
       },
       "north_star_kpis": [
