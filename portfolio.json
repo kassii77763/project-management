@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-11-30 21:54 JST",
+    "last_sync": "2026-11-30 22:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "92cdaa0",
+        "sha": "962db94",
         "last_commit_date": "2026-11-30"
       },
-      "last_updated_at": "2026-11-30T19:54:18+09:00",
+      "last_updated_at": "2026-11-30T22:30:39+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -201,11 +201,11 @@
         {
           "label": "ユニーク訪問 (CF)",
           "value": "300人",
-          "delta": "深度 3.1 PV/人"
+          "delta": "深度 3.13 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "930 PV",
+          "value": "940 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -269,7 +269,7 @@
         "recent_items": [
           {
             "title": "サイト内回遊",
-            "views": "630 PV"
+            "views": "640 PV"
           },
           {
             "title": "Direct / ブックマーク",
@@ -294,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "92cdaa0",
+        "sha": "962db94",
         "last_commit_date": "2026-11-30"
       },
-      "last_updated_at": "2026-11-30T19:54:18+09:00",
+      "last_updated_at": "2026-11-30T22:30:39+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-11-30 21:54",
+        "updated_at": "2026-11-30 22:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -343,7 +343,7 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "3,875回",
+          "value": "3,910回",
           "delta": "26本公開 / 登録1人"
         },
         {
@@ -397,7 +397,7 @@
           },
           {
             "name": "総再生数",
-            "value": "3,875回"
+            "value": "3,910回"
           },
           {
             "name": "総高評価 / コメント",
@@ -436,10 +436,10 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "92cdaa0",
+        "sha": "962db94",
         "last_commit_date": "2026-11-30"
       },
-      "last_updated_at": "2026-11-30T19:52:53+09:00",
+      "last_updated_at": "2026-11-30T22:30:30+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
