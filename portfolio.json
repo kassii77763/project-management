@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-01 17:04 JST",
+    "last_sync": "2026-12-01 17:12 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-01 17:04",
+        "updated_at": "2026-12-01 17:12",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -343,7 +343,7 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "3,955回",
+          "value": "3,953回",
           "delta": "26本公開 / 登録1人"
         },
         {
@@ -397,7 +397,7 @@
           },
           {
             "name": "総再生数",
-            "value": "3,955回"
+            "value": "3,953回"
           },
           {
             "name": "総高評価 / コメント",
@@ -431,7 +431,7 @@
     {
       "id": "classmate-hub",
       "name": "クラスメイト用 試験対策ハブ",
-      "role": "同級生限定ツール・1年後期期末5科目演習（着地点C: /classmate）",
+      "role": "同級生限定ツール・1年後期期末8科目演習（着地点C: /classmate）",
       "status": "本番公開中",
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
@@ -439,7 +439,7 @@
         "sha": "d925ce6",
         "last_commit_date": "2026-12-01"
       },
-      "last_updated_at": "2026-12-01T16:55:49+09:00",
+      "last_updated_at": "2026-12-01T17:12:38+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
@@ -489,8 +489,8 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-01 12:22",
-        "phase": "全8科目（解剖・解剖実習・運動学・生理・生理実習・理学療法評価学Ⅰ・臨床心理学・日常生活活動学／計3,047問）を Cloudflare Pages（/classmate・/exams/*）へ本番公開中",
+        "updated_at": "2026-12-01 17:12",
+        "phase": "全8科目（解剖・解剖実習・運動学・生理・生理実習・理学療法評価学Ⅰ・臨床心理学・日常生活活動学／計3,225問）を Cloudflare Pages（/classmate・/exams/*）へ本番公開中",
         "highlights": [
           "2026-12-01 更新（夜間・Muse引き継ぎ）:",
           "スライドリンク是正を全科目で完了: リンク先は講義レジュメ・スライドのみ（D-19 全科目PASS）。解剖3問・実習7問を講義PDFへ付け替え、講義資料に根拠のない13問はリンク削除。...",
@@ -507,7 +507,7 @@
         {
           "label": "収録問題数 / 動画",
           "value": "3,225問",
-          "delta": "8科目・動画7/5本・Clarity8/5"
+          "delta": "8科目・動画7/8本・Clarity8/8"
         },
         {
           "label": "資料充足率 (筆記平均)",
@@ -689,9 +689,9 @@
           }
         ]
       },
-      "mermaid_template": "flowchart TD\n  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(5科目・{{kpi_0}})\"]\n  BUILD --> REC[\"Playwright 1分操作動画 (B案モーダル)\\n+ スマホ非対応注記\"]\n  BUILD --> G[\"決定論的監査 D-01〜D-08 & E2E\"]\n  G -.->|\"FAIL 差し戻し\"| BUILD\n  G -->|\"ALL PASS\"| SYNC[\"sync_exams_to_portal.py\\n(+ Clarity z2x7y3u61v 自動注入)\"]\n  SYNC -->|\"{{kpi_1}}\"| HUB[\"/classmate ハブ & /exams/*\\n(Cloudflare Pages noindex公開)\"]",
+      "mermaid_template": "flowchart TD\n  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(8科目・{{kpi_0}})\"]\n  BUILD --> REC[\"Playwright 1分操作動画 (B案モーダル)\\n+ スマホ非対応注記\"]\n  BUILD --> G[\"決定論的監査 D-01〜D-08 & E2E\"]\n  G -.->|\"FAIL 差し戻し\"| BUILD\n  G -->|\"ALL PASS\"| SYNC[\"sync_exams_to_portal.py\\n(+ Clarity z2x7y3u61v 自動注入)\"]\n  SYNC -->|\"{{kpi_1}}\"| HUB[\"/classmate ハブ & /exams/*\\n(Cloudflare Pages noindex公開)\"]",
       "governance": {
-        "dev_pattern": "5科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
+        "dev_pattern": "8科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
         "dev_gates": [
           {
             "name": "全科目決定論的監査 D-01〜D-08 (harness/run_deterministic_audit.py)",
@@ -699,15 +699,15 @@
           },
           {
             "name": "コールドスタート独立監査 (N-01〜N-05)",
-            "rule": "実在スクリプト: harness/regression_key_memo.py"
+            "rule": "実在スクリプト: harness/audit_slide_label.py"
           },
           {
             "name": "ポータル同期・サイズ制限・Clarity自動注入 (sync_exams_to_portal.py)",
-            "rule": "実在スクリプト: harness/run_deterministic_audit.py"
+            "rule": "実在スクリプト: harness/regression_key_memo.py"
           },
           {
             "name": "クラスメイト導線＆動画モーダルE2E (Playwright)",
-            "rule": "実在スクリプト: harness/audit_key_memo.py"
+            "rule": "実在スクリプト: harness/run_deterministic_audit.py"
           }
         ],
         "ops_pattern": "ポータル同期 (Clarity自動注入) ＋ Cloudflare Pages (/classmate noindex配信)",
