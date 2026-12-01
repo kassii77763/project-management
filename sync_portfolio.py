@@ -874,7 +874,7 @@ def build_portfolio():
     )
     prep_stack, prep_harness = parse_agents_md_tags(
         PREP_DIR,
-        ["Vanilla JS / HTML (5科目分離型)", "Cloudflare Pages (/classmate・/exams/*)", "Microsoft Clarity (z2x7y3u61v)", "Playwright + FFmpeg (1分操作動画)", "Google Drive / PDF #page 直開き"],
+        ["Vanilla JS / HTML (8科目分離型)", "Cloudflare Pages (/classmate・/exams/*)", "Microsoft Clarity (z2x7y3u61v)", "Playwright + FFmpeg (1分操作動画)", "Google Drive / PDF #page 直開き"],
         ["全科目決定論的監査 D-01〜D-08 (harness/run_deterministic_audit.py)", "ポータル同期＆Clarity自動注入"]
     )
 
@@ -1049,7 +1049,7 @@ def build_portfolio():
         {
             "id": "classmate-hub",
             "name": "クラスメイト用 試験対策ハブ",
-            "role": "同級生限定ツール・1年後期期末5科目演習（着地点C: /classmate）",
+            "role": "同級生限定ツール・1年後期期末8科目演習（着地点C: /classmate）",
             "status": "本番公開中",
             "path": "scratch/late-term-exam-prep → /classmate",
             "url": "https://pt-student-portal.pages.dev/classmate",
@@ -1060,13 +1060,13 @@ def build_portfolio():
             "harness": prep_harness,
             "progress": parse_progress_md(PREP_DIR),
             "north_star_kpis": [
-                {"label": "収録問題数 / 動画", "value": f"{classmate_m['total_questions']:,}問", "delta": f"{classmate_m['subjects_count']}科目・動画{classmate_m['video_count']}/5本・Clarity{classmate_m['clarity_count']}/5"},
+                {"label": "収録問題数 / 動画", "value": f"{classmate_m['total_questions']:,}問", "delta": f"{classmate_m['subjects_count']}科目・動画{classmate_m['video_count']}/{classmate_m['subjects_count']}本・Clarity{classmate_m['clarity_count']}/{classmate_m['subjects_count']}"},
                 {"label": "資料充足率 (筆記平均)", "value": f"{readiness_m['avg_coverage_pct']}%" if readiness_m else "-", "delta": f"録音 {readiness_m['plaud_rate_pct']}% ({readiness_m['plaud_matched']}/{readiness_m['conducted_total']}) ・レジュメ{readiness_m['lectures_late_total']}本" if readiness_m else "-"}
             ],
             "material_readiness": readiness_m,
             "mermaid_template": (
                 "flowchart TD\n"
-                "  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(5科目・{{kpi_0}})\"]\n"
+                "  SRC[\"先生用スライドPDF / 小テスト\"] --> BUILD[\"科目別アプリ生成\\n(8科目・{{kpi_0}})\"]\n"
                 "  BUILD --> REC[\"Playwright 1分操作動画 (B案モーダル)\\n+ スマホ非対応注記\"]\n"
                 "  BUILD --> G[\"決定論的監査 D-01〜D-08 & E2E\"]\n"
                 "  G -.->|\"FAIL 差し戻し\"| BUILD\n"
@@ -1076,7 +1076,7 @@ def build_portfolio():
             "governance": build_dynamic_governance(
                 PREP_DIR,
                 prep_harness,
-                "5科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
+                "8科目独立アプリ ＋ 決定論的監査 D-01〜D-08 ＋ B案チュートリアル動画＆E2E検証",
                 "ポータル同期 (Clarity自動注入) ＋ Cloudflare Pages (/classmate noindex配信)",
                 [
                     {"trigger": "科目アプリ更新時 (手動同期)", "action": "sync_exams_to_portal.py で動画・問題・Clarityタグを注入し本番デプロイ"},
