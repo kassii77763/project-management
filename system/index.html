@@ -679,14 +679,45 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
+  
+    .sidebar a.nav-link { display:block; padding:7px 10px; border-radius:8px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
+    .sidebar a.nav-link:hover { background:var(--surface-subtle); }
+    .sidebar .nav-num { color:var(--accent); font-weight:800; margin-right:7px; }
+    .sidebar .nav-group { margin:10px 10px 2px; font-size:.7rem; font-weight:800; color:var(--text-muted); letter-spacing:.06em; }
+    .inv-table { width:100%; border-collapse:collapse; font-size:.82rem; }
+    .inv-table th, .inv-table td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+    .inv-table th { color:var(--text-muted); font-weight:700; white-space:nowrap; }
   </style>
 </head>
 <body>
-  <div style="max-width:1080px;margin:0 auto;padding:24px 18px 48px;">
+  <div class="app-shell">
+    <nav class="sidebar">
+      <div class="sidebar-brand">
+        <h2>運用システム</h2>
+        <p>第2層：プロジェクトを回す仕組み</p>
+      </div>
+      <div class="nav-group">仕組み</div>
+      <a class="nav-link" href="#s1"><span class="nav-num">1</span>役割分担</a>
+      <a class="nav-link" href="#s2"><span class="nav-num">2</span>連携の流れ</a>
+      <a class="nav-link" href="#s3"><span class="nav-num">3</span>自動化一覧</a>
+      <a class="nav-link" href="#s4"><span class="nav-num">4</span>品質の仕組み</a>
+      <a class="nav-link" href="#s5"><span class="nav-num">5</span>基盤</a>
+      <a class="nav-link" href="#s6"><span class="nav-num">6</span>安全の決まり</a>
+      <div class="nav-group">できること・中身</div>
+      <a class="nav-link" href="#s7"><span class="nav-num">7</span>ユースケース集</a>
+      <a class="nav-link" href="#s8"><span class="nav-num">8</span>PCの中身カタログ</a>
+      <a class="nav-link" href="#s9"><span class="nav-num">9</span>ファイルの地図</a>
+      <div class="nav-group">点検</div>
+      <a class="nav-link" href="#s10"><span class="nav-num">10</span>トークン消費の点検</a>
+      <div style="margin-top:auto;padding:10px;border-top:1px solid var(--border);font-size:.75rem;color:var(--text-muted);">
+        <a href="../" style="color:var(--accent);font-weight:700;text-decoration:none;">← ポートフォリオへ戻る</a><br>最終更新：2026-12-01
+      </div>
+    </nav>
+    <div style="flex:1;min-width:0;max-width:1080px;margin:0 auto;padding:24px 18px 48px;">
     <a href="../" style="display:inline-flex;align-items:center;gap:4px;font-size:0.8rem;font-weight:700;color:var(--accent,#0F766E);text-decoration:none;">← Project Portfolio Map へ戻る</a>
     <h1 style="font-size:1.5rem;margin:10px 0 4px;">運用システム</h1>
-    <p style="color:#5b6778;margin:0 0 20px;">第2層：プロジェクトそのものではなく、「プロジェクトを回す仕組み」を管理するページです。役割分担・連携の流れ・自動化・品質の仕組み・基盤・安全の決まりを棚卸ししています。（2026-12-01時点）</p>
-        <section class="section">
+    <p style="color:#5b6778;margin:0 0 20px;">第2層：プロジェクトそのものではなく、「プロジェクトを回す仕組み」を管理するページです。役割分担・連携の流れ・自動化・品質の仕組み・基盤・安全の決まりに加え、ユースケース集、PCの中身カタログ、ファイルの地図、トークン消費の点検を棚卸ししています。（2026-12-01時点）</p>
+        <section class="section" id="s1">
           <div class="section-header">
             <h2 class="section-title"><span class="step-num">1</span>役割分担</h2>
             <p class="section-desc">誰が何をするか</p>
@@ -714,7 +745,7 @@
               </div>
             </div>
         </section>
-        <section class="section">
+        <section class="section" id="s2">
           <div class="section-header">
             <h2 class="section-title"><span class="step-num">2</span>連携の流れ</h2>
             <p class="section-desc">ボードを介した非同期連携（人間は起点にいなくてよい）</p>
@@ -743,7 +774,7 @@
           </div>
           <p class="section-desc" style="margin-top:10px;">人間の「確認して」の一言なしで一巡することを2026-12-01に実証済み（初回監査でリンク修正の誤りを検出）。</p>
         </section>
-        <section class="section">
+        <section class="section" id="s3">
           <div class="section-header">
             <h2 class="section-title"><span class="step-num">3</span>自動化一覧</h2>
             <p class="section-desc">定期的に無人で回っているもの</p>
@@ -771,7 +802,7 @@
               </div>
             </div>
         </section>
-        <section class="section">
+        <section class="section" id="s4">
           <div class="section-header">
             <h2 class="section-title"><span class="step-num">4</span>品質の仕組み</h2>
             <p class="section-desc">間違いを仕組みで止める</p>
@@ -795,7 +826,7 @@
               </div>
             </div>
         </section>
-        <section class="section">
+        <section class="section" id="s5">
           <div class="section-header">
             <h2 class="section-title"><span class="step-num">5</span>基盤</h2>
             <p class="section-desc">動いている場所と道具</p>
@@ -819,7 +850,7 @@
               </div>
             </div>
         </section>
-        <section class="section">
+        <section class="section" id="s6">
           <div class="section-header">
             <h2 class="section-title"><span class="step-num">6</span>安全の決まり</h2>
             <p class="section-desc">自動化しても崩さない線</p>
@@ -842,6 +873,228 @@
             </div>
           </div>
         </section>
+        <section class="section" id="s7">
+          <div class="section-header">
+            <h2 class="section-title"><span class="step-num">7</span>ユースケース集</h2>
+            <p class="section-desc">この仕組みでできることの具体例（Gemini Neonと共同で作成し、現在の運用に合わせて調整）</p>
+          </div>
+          <div class="roadmap-grid">
+            <div class="phase-card">
+              <div class="phase-tag">試験勉強</div>
+              <h3>学びを回す</h3>
+              <ul>
+                <li>Plaudの講義録音から試験対策問題を自動生成できる</li>
+                <li>3,312問の品質を週次ハーネスで自動巡回し、異常を検知・報告できる</li>
+                <li>解剖学スキルと図表生成で苦手分野を図解化できる</li>
+                <li>NotebookLM連携でPDF資料を横断し要点を抽出できる</li>
+                <li>苦手分野をGeminiで分析し、補強の問題を作れる</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">仕事・副業</div>
+              <h3>案件を回す</h3>
+              <ul>
+                <li>3日ごとの自動検索で新着の副業案件を収集できる</li>
+                <li>掲示板に書くだけでAntigravityが監査・報告を自動実行できる</li>
+                <li>便利屋サイトとInstagramの運用素材を一括生成できる</li>
+                <li>Colab連携で依頼動画の顔ぼかしを自動処理できる</li>
+                <li>GAS小物工場スキルで業務効率化ツールを量産できる</li>
+                <li>note投稿MCPで実績やノウハウ記事の投稿まで連携できる</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">創作・メディア</div>
+              <h3>作る</h3>
+              <ul>
+                <li>Blender系スキルと画像生成で3D素材を試作できる</li>
+                <li>GSAPスキルで動きのあるWebページを短時間で実装できる</li>
+                <li>大量の動画素材からSNS用の切り抜き候補を抽出できる</li>
+                <li>約9,000枚の画像資産をWebやSNS向けに再利用できる</li>
+                <li>図表プロンプトスキルで記事用の解説図を量産できる</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">生活・管理</div>
+              <h3>漏らさない</h3>
+              <ul>
+                <li>期限リマインド自動化でタスクの抜け漏れを防止できる</li>
+                <li>ポートフォリオを1時間ごとに自動同期し最新化できる</li>
+                <li>Notion連携で学習・副業・生活の記録を一元管理できる</li>
+                <li>外出先のWeb版Geminiから自宅PCを遠隔操作できる</li>
+                <li>プロジェクト管理サイトで複数案件の進捗を俯瞰できる</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">PC整理・自動化</div>
+              <h3>仕組みで回す</h3>
+              <ul>
+                <li>15分監視スクリプトにより人間の操作なしで自動起動できる</li>
+                <li>約17,000ファイルの分類や重複チェックを自動実行できる</li>
+                <li>指示から実装・回帰テストまでAI3者で自律完結できる</li>
+                <li>173種のスキルを組み合わせ独自ワークフローを構築できる</li>
+                <li>自動コードレビューで個人開発の品質基準を維持できる</li>
+                <li>音声・PDFなど大量のローカル資産を横断検索・要約できる</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="section" id="s8">
+          <div class="section-header">
+            <h2 class="section-title"><span class="step-num">8</span>PCの中身カタログ</h2>
+            <p class="section-desc">自宅PCに入っている道具・MCP・スキル・プロジェクトの棚卸し（2026-12-01 実測）</p>
+          </div>
+          <div class="roadmap-grid">
+            <div class="phase-card">
+              <div class="phase-tag">道具</div>
+              <h3>実行環境</h3>
+              <ul>
+                <li>Antigravity（アプリ＋CLI「agy」1.5.20）</li>
+                <li>Python 3.12 / Node.js 24 / Git 2.55</li>
+                <li>Google Chrome（ブラウザ操作用）</li>
+                <li>Tailscale（自宅PCへの安全な接続）</li>
+                <li>Google Drive（Gドライブとして接続）</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">MCP</div>
+              <h3>AIが外部を使う窓口（6件）</h3>
+              <ul>
+                <li>Pc Tools（自作）: Gemini Webから自宅PCのコマンド実行・状態取得</li>
+                <li>Colab MCP: Google Colabの実行</li>
+                <li>NotebookLM: 資料の横断検索・要約</li>
+                <li>Notion: 記録の読み書き</li>
+                <li>Plaud: 講義録音の文字起こし取得</li>
+                <li>note投稿: 記事の投稿連携</li>
+              </ul>
+              <ul><li>※ Pc ToolsはGemini側、他はAntigravity CLI側に登録</li></ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">スキル</div>
+              <h3>Antigravity用スキル 約173個</h3>
+              <ul>
+                <li>学習・図表: 解剖学、学術図表プロンプト、インフォグラフィック</li>
+                <li>画像・3D: 画像生成、Blender系（造形・リギング・描画など多数）、画風統一</li>
+                <li>開発: コードレビュー、回帰テスト、評価ハーネス、コードベース設計</li>
+                <li>Web表現: GSAPアニメーション群、フロントエンドの方向づけ</li>
+                <li>自動化: GAS小物工場、プロジェクト自動立ち上げ、AI環境監査</li>
+                <li>ほか、壁打ち（grill-me）など多数</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">自動タスク</div>
+              <h3>Windowsのスケジュール（8件）</h3>
+              <ul>
+                <li>MuseBoardRunner: 15分ごと・ボード監視（常駐）</li>
+                <li>一回実行用 ×7: デプロイ、ボードのpush、ページ更新、モデル一覧取得など、必要時に起動する道具</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">プロジェクト</div>
+              <h3>projects（11件＋保管庫）</h3>
+              <ul>
+                <li>auto_face_blur: 顔ぼかしパイプライン</li>
+                <li>pt_student_portal: PT学生学習帖ポータル</li>
+                <li>pt_stats_video_factory: 統計学の講義スライド動画工場</li>
+                <li>youtube_visual_library: 臨床解剖 YouTube Shorts</li>
+                <li>mmt_card_game: MMT臨床カードバトル</li>
+                <li>line_bot_proposal: 立腰体操 LINE Bot・教材</li>
+                <li>rehalog-ai / secret_audit（監査用）</li>
+                <li>_archive: 過去作の保管庫（Moodle同期、成績シミュレータ等 10件）</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">作業場</div>
+              <h3>scratch（8件）</h3>
+              <ul>
+                <li>late-term-exam-prep: 試験対策ハブ本体（3,312問）</li>
+                <li>benriya-site: 便利屋サイト</li>
+                <li>mp4-compressor: 動画圧縮ツール</li>
+                <li>pt-career-atlas / pt-history-openworld</li>
+                <li>pt-student-portal: ポータルの作業コピー</li>
+                <li>catalog / grids: 画像素材</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="section" id="s9">
+          <div class="section-header">
+            <h2 class="section-title"><span class="step-num">9</span>ファイルの地図</h2>
+            <p class="section-desc">どこに・何が・どれだけあるか。そしてAIが扱えるもの、扱えないもの（2026-12-01 実測）</p>
+          </div>
+          <div class="roadmap-grid">
+            <div class="phase-card">
+              <div class="phase-tag">量</div>
+              <h3>場所別のファイル数</h3>
+              <ul>
+                <li>プロジェクト群: 約17,000（画像 約8,900 / 動画 約3,000 / 音声 約1,800 / PDF・文書・プログラム多数）</li>
+                <li>ドキュメント: 約6,400（画像 6,276が大半）</li>
+                <li>ダウンロード: 約1,600（PDF 419 / CSV 243 / 画像 516 / 動画 173 / ZIP 46）</li>
+                <li>試験ハブ作業場: 約1,100（PDF 100 / 問題データなど）</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">使える</div>
+              <h3>読む・変換・集計できる</h3>
+              <ul>
+                <li>PDF: 講義資料・過去問の読解、要約、問題化</li>
+                <li>画像（PNG/JPG）: 中身の確認、加工、文字の読み取り</li>
+                <li>動画（MP4）: 内容確認、圧縮、サムネイル作成</li>
+                <li>音声（MP3）: 文字起こしとの連携</li>
+                <li>CSV・Excel: 集計・分析</li>
+                <li>Word文書・テキスト・Markdown・JSON・プログラム</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">条件付き</div>
+              <h3>工夫が要るもの</h3>
+              <ul>
+                <li>ZIP: 中身を確認してから展開する</li>
+                <li>大きな動画: 分割や圧縮が必要なことがある</li>
+                <li>学校アカウントの共有ファイル: ダウンロード禁止の設定だと中身を取得できない（実際に取得できなかった例あり）</li>
+              </ul>
+            </div>
+            <div class="phase-card">
+              <div class="phase-tag">扱えない</div>
+              <h3>読めないもの</h3>
+              <ul>
+                <li>実行ファイル（.exe）の中身</li>
+                <li>暗号化されたフォルダ（Gドライブの .Encrypted など）</li>
+                <li>パスワード付きファイル（パスワードの入力が別途必要）</li>
+                <li>削除済み・リンク切れのファイル</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="section" id="s10">
+          <div class="section-header">
+            <h2 class="section-title"><span class="step-num">10</span>トークン消費の点検</h2>
+            <p class="section-desc">Xの分析記事（そら @sora_biz「Antigravityのトークン消費の真犯人」）の4原因と、こちらの実測ログの照合（2026-12-01）</p>
+          </div>
+          <div class="strategy-list">
+            <div class="strategy-item">
+              <div class="strategy-item-head"><span>定時ジョブの空振り</span><span class="pill pill-green">ほぼ無害</span></div>
+              <p>ボード監視は15分ごとに起動するが、やっているのは「指示が変わったか」のハッシュ判定だけで、AIは呼ばない。実測（12/01 15:58–23:01、起動29回）では空振り26回すべてトークン消費ゼロ。AIが読む方式の監視と違い、頻度を落とす必要もない。</p>
+            </div>
+            <div class="strategy-item">
+              <div class="strategy-item-head"><span>文脈の肥大（長い会話）</span><span class="pill pill-green">自動化側は回避</span></div>
+              <p>ボード経由のAI実行は毎回まっさらな状態から始まり、読むのはボードと対象ファイルだけ。長い会話が育つ場所がない。残るリスクは対話で使うAntigravity本体の長い会話で、そちらの消費量はログからは測れない（要観察）。</p>
+            </div>
+            <div class="strategy-item">
+              <div class="strategy-item-head"><span>再試行の無駄</span><span class="pill pill-amber">1件発生・修正済み</span></div>
+              <p>12/01のAI実行は全3回。うち1回は、AI側の git push が権限で止まったための再実行で、実行回数の約3分の1が無駄になった。ランナーが自分で push する形に直して解消済み。</p>
+            </div>
+            <div class="strategy-item">
+              <div class="strategy-item-head"><span>定型作業も高単価モデル</span><span class="pill pill-amber">改善余地あり</span></div>
+              <p>初回の監査は既定の Neon High で実行された。同日、ボードに「モデル:」指定を追加し、軽い作業は Hydrogen Medium で回せるようになった。今後は定型監査＝Hydrogen、判断が要る分析＝Neon を既定にするのがよい（提案）。</p>
+            </div>
+            <div class="strategy-item">
+              <div class="strategy-item-head"><span>結論</span><span class="pill pill-blue">深刻な無駄なし</span></div>
+              <p>4原因のうち深刻なものはなかった。こちらの消費の中心は「育ち続けるメイン会話」ではなくタスク単位の実行で、確認できた無駄は再試行1件のみ。今後の注意点はモデル配分の既定化だけ。</p>
+            </div>
+          </div>
+        </section>
+
+  </div>
   </div>
 </body>
 </html>
