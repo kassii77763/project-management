@@ -647,13 +647,16 @@ def build_exam_materials_snapshot():
 
 
 def scan_classmate_exam_metrics():
-    """クラスメイト専用ハブ（/classmate）と /exams/* 5科目の実装・動画・Clarity状況を集計"""
+    """クラスメイト専用ハブ（/classmate）と /exams/* 8科目の実装・動画・Clarity状況を集計"""
     slugs = [
         ("anatomy", "解剖学（後期）"),
         ("anatomy-prac", "解剖学実習（後期）"),
         ("kinesiology", "運動学（後期）"),
         ("seirigaku", "生理学（後期）"),
         ("seirigaku-prac", "生理学実習（後期）"),
+        ("hyoukagaku-1", "理学療法評価学Ⅰ（後期）"),
+        ("clinical-psychology", "臨床心理学"),
+        ("adl", "日常生活活動学（ADL）"),
     ]
     total_questions = 0
     video_count = 0
