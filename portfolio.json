@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-01 17:12 JST",
+    "last_sync": "2026-12-01 17:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -138,7 +138,7 @@
         "sha": "d925ce6",
         "last_commit_date": "2026-12-01"
       },
-      "last_updated_at": "2026-12-01T16:55:49+09:00",
+      "last_updated_at": "2026-12-01T17:30:02+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -200,12 +200,12 @@
       "north_star_kpis": [
         {
           "label": "ユニーク訪問 (CF)",
-          "value": "320人",
-          "delta": "深度 3.06 PV/人"
+          "value": "330人",
+          "delta": "深度 3.0 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "980 PV",
+          "value": "990 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -273,7 +273,7 @@
           },
           {
             "title": "Direct / ブックマーク",
-            "views": "250 PV"
+            "views": "260 PV"
           },
           {
             "title": "YouTube (Shorts導線)",
@@ -297,7 +297,7 @@
         "sha": "d925ce6",
         "last_commit_date": "2026-12-01"
       },
-      "last_updated_at": "2026-12-01T16:55:49+09:00",
+      "last_updated_at": "2026-12-01T17:30:02+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-01 17:12",
+        "updated_at": "2026-12-01 17:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -343,7 +343,7 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "3,953回",
+          "value": "3,954回",
           "delta": "26本公開 / 登録1人"
         },
         {
@@ -397,7 +397,7 @@
           },
           {
             "name": "総再生数",
-            "value": "3,953回"
+            "value": "3,954回"
           },
           {
             "name": "総高評価 / コメント",
