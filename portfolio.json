@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-03 16:54 JST",
+    "last_sync": "2026-12-03 17:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -138,7 +138,7 @@
         "sha": "a1eeb88",
         "last_commit_date": "2026-12-02"
       },
-      "last_updated_at": "2026-12-02T17:30:02+09:00",
+      "last_updated_at": "2026-12-03T17:30:02+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -200,12 +200,12 @@
       "north_star_kpis": [
         {
           "label": "ユニーク訪問 (CF)",
-          "value": "390人",
-          "delta": "深度 2.69 PV/人"
+          "value": "400人",
+          "delta": "深度 2.65 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "1,050 PV",
+          "value": "1,060 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -273,7 +273,7 @@
           },
           {
             "title": "Direct / ブックマーク",
-            "views": "320 PV"
+            "views": "330 PV"
           },
           {
             "title": "YouTube (Shorts導線)",
@@ -297,7 +297,7 @@
         "sha": "a1eeb88",
         "last_commit_date": "2026-12-02"
       },
-      "last_updated_at": "2026-12-02T17:30:02+09:00",
+      "last_updated_at": "2026-12-03T17:30:02+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-03 16:54",
+        "updated_at": "2026-12-03 17:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
