@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-06 16:46 JST",
+    "last_sync": "2026-12-06 21:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-06 16:46",
+        "updated_at": "2026-12-06 21:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -343,8 +343,8 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "4,780回",
-          "delta": "36本公開 / 登録1人"
+          "value": "4,784回",
+          "delta": "37本公開 / 登録1人"
         },
         {
           "label": "ネタ台帳 / 動画形式",
@@ -397,7 +397,7 @@
           },
           {
             "name": "総再生数",
-            "value": "4,780回"
+            "value": "4,784回"
           },
           {
             "name": "総高評価 / コメント",
@@ -405,7 +405,7 @@
           },
           {
             "name": "公開動画数",
-            "value": "36本"
+            "value": "37本"
           }
         ],
         "recent_items": [
