@@ -785,8 +785,12 @@
                 <p>各プロジェクトのPROGRESS等を集計し、このサイトのデータを自動更新・公開する。</p>
               </div>
               <div class="strategy-item">
+                <div class="strategy-item-head"><span>Antigravity直接起動</span><span class="pill pill-blue">本線</span></div>
+                <p>Museが司令塔となり、外出先からでもPC上のAntigravityを直接起動して作業させる（2026-12-07決定、アラームアプリ構築で実証済み）。調査・文書系はGemini Taskへ回す。</p>
+              </div>
+              <div class="strategy-item">
                 <div class="strategy-item-head"><span>ボード監視・自動実行</span><span class="pill pill-blue">15分ごと</span></div>
-                <p>連携ボードの新しい指示を検知し、Antigravityを実行して結果を書き戻す。</p>
+                <p>連携ボードの新しい指示を検知し、Antigravityを実行して結果を書き戻す。ただしボードは夜間・急がないバッチと定期監視の受け皿に限定する（2026-12-07決定）。15分ポーリング・先頭1件のみ・ヘッドレスの権限自動拒否があり構造的に遅いため、ユーザーが待つ作業は流さない。根拠：Notion実態調査がボード経由でmcp→write_fileの権限自動拒否により停止した。</p>
               </div>
               <div class="strategy-item">
                 <div class="strategy-item-head"><span>試験ハブ週次巡回</span><span class="pill pill-blue">毎週月曜</span></div>
