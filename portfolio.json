@@ -1,9 +1,9 @@
 {
   "meta": {
-    "last_sync": "2026-12-12 10:54 JST",
+    "last_sync": "2026-12-12 11:54 JST",
     "active_count": 9,
     "archived_count": 15,
-    "harness_gate_status": "WARN: CF_ERROR"
+    "harness_gate_status": "Exit Code 0 (ALL PASS)"
   },
   "projects": [
     {
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "a12aa91",
+        "sha": "4a2b87e",
         "last_commit_date": "2026-12-12"
       },
-      "last_updated_at": "2026-12-12T09:13:45+09:00",
+      "last_updated_at": "2026-12-12T11:13:12+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -200,12 +200,12 @@
       "north_star_kpis": [
         {
           "label": "ユニーク訪問 (CF)",
-          "value": "0人",
-          "delta": "深度 0 PV/人"
+          "value": "560人",
+          "delta": "深度 2.29 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "0 PV",
+          "value": "1,280 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -255,7 +255,7 @@
         ]
       },
       "analytics_detail": {
-        "source": "Cloudflare GraphQL (ERROR)",
+        "source": "Cloudflare GraphQL (ALL_PASS_LIVE)",
         "metrics": [
           {
             "name": "登録養成校",
@@ -266,7 +266,24 @@
             "value": "80筋"
           }
         ],
-        "recent_items": []
+        "recent_items": [
+          {
+            "title": "サイト内回遊",
+            "views": "720 PV"
+          },
+          {
+            "title": "Direct / ブックマーク",
+            "views": "490 PV"
+          },
+          {
+            "title": "YouTube (Shorts導線)",
+            "views": "50 PV"
+          },
+          {
+            "title": "localhost",
+            "views": "10 PV"
+          }
+        ]
       }
     },
     {
@@ -277,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "a12aa91",
+        "sha": "4a2b87e",
         "last_commit_date": "2026-12-12"
       },
-      "last_updated_at": "2026-12-12T09:13:45+09:00",
+      "last_updated_at": "2026-12-12T11:13:12+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -310,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-12 10:54",
+        "updated_at": "2026-12-12 11:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -419,7 +436,7 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "a12aa91",
+        "sha": "4a2b87e",
         "last_commit_date": "2026-12-12"
       },
       "last_updated_at": "2026-12-12T09:13:43+09:00",
