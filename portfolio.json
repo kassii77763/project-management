@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-12 16:54 JST",
+    "last_sync": "2026-12-12 17:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "8279854",
+        "sha": "388197b",
         "last_commit_date": "2026-12-12"
       },
-      "last_updated_at": "2026-12-12T14:49:21+09:00",
+      "last_updated_at": "2026-12-12T17:41:34+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -294,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "8279854",
+        "sha": "388197b",
         "last_commit_date": "2026-12-12"
       },
-      "last_updated_at": "2026-12-12T14:49:21+09:00",
+      "last_updated_at": "2026-12-12T17:41:34+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-12 16:54",
+        "updated_at": "2026-12-12 17:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -343,7 +343,7 @@
       "north_star_kpis": [
         {
           "label": "YouTube 総再生数",
-          "value": "4,841回",
+          "value": "4,842回",
           "delta": "37本公開 / 登録1人"
         },
         {
@@ -397,7 +397,7 @@
           },
           {
             "name": "総再生数",
-            "value": "4,841回"
+            "value": "4,842回"
           },
           {
             "name": "総高評価 / コメント",
@@ -436,10 +436,10 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "8279854",
+        "sha": "388197b",
         "last_commit_date": "2026-12-12"
       },
-      "last_updated_at": "2026-12-12T14:49:22+09:00",
+      "last_updated_at": "2026-12-12T17:41:26+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
