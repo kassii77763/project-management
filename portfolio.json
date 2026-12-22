@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-22 21:54 JST",
+    "last_sync": "2026-12-22 22:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -200,12 +200,12 @@
       "north_star_kpis": [
         {
           "label": "ユニーク訪問 (CF)",
-          "value": "790人",
-          "delta": "深度 2.04 PV/人"
+          "value": "810人",
+          "delta": "深度 2.01 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "1,610 PV",
+          "value": "1,630 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -273,7 +273,7 @@
           },
           {
             "title": "Direct / ブックマーク",
-            "views": "720 PV"
+            "views": "740 PV"
           },
           {
             "title": "YouTube (Shorts導線)",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-22 21:54",
+        "updated_at": "2026-12-22 22:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
