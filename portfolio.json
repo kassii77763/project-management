@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-26 22:57 JST",
+    "last_sync": "2026-12-26 23:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "89f35d2",
+        "sha": "6c0ff2b",
         "last_commit_date": "2026-12-26"
       },
-      "last_updated_at": "2026-12-26T18:49:56+09:00",
+      "last_updated_at": "2026-12-26T23:45:31+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -294,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "89f35d2",
+        "sha": "6c0ff2b",
         "last_commit_date": "2026-12-26"
       },
-      "last_updated_at": "2026-12-26T18:49:56+09:00",
+      "last_updated_at": "2026-12-26T23:45:31+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-26 22:57",
+        "updated_at": "2026-12-26 23:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -436,10 +436,10 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "89f35d2",
+        "sha": "6c0ff2b",
         "last_commit_date": "2026-12-26"
       },
-      "last_updated_at": "2026-12-26T18:49:56+09:00",
+      "last_updated_at": "2026-12-26T23:45:31+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
@@ -489,7 +489,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2026-12-08 09:13",
+        "updated_at": "2026-12-26 23:03",
         "phase": "全8科目（解剖・解剖実習・運動学・生理・生理実習・理学療法評価学Ⅰ・臨床心理学・日常生活活動学／計3,312問）を Cloudflare Pages（/classmate・/exams/*）へ本番公開中",
         "highlights": [
           "2026-12-01 更新（夜間・Muse引き継ぎ）:",
