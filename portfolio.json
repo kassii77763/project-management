@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2027-01-01 18:54 JST",
+    "last_sync": "2027-01-01 19:54 JST",
     "active_count": 9,
     "archived_count": 15,
     "harness_gate_status": "Exit Code 0 (ALL PASS)"
@@ -135,10 +135,10 @@
       "path": "projects/pt_student_portal",
       "url": "https://pt-student-portal.pages.dev",
       "git": {
-        "sha": "ab88627",
+        "sha": "007f298",
         "last_commit_date": "2027-01-01"
       },
-      "last_updated_at": "2027-01-01T18:42:25+09:00",
+      "last_updated_at": "2027-01-01T19:40:37+09:00",
       "quick_links": [
         {
           "label": "公開サイト",
@@ -201,11 +201,11 @@
         {
           "label": "ユニーク訪問 (CF)",
           "value": "1,010人",
-          "delta": "深度 1.93 PV/人"
+          "delta": "深度 1.94 PV/人"
         },
         {
           "label": "ページビュー (CF)",
-          "value": "1,950 PV",
+          "value": "1,960 PV",
           "delta": "スマホ 88%"
         }
       ],
@@ -269,7 +269,7 @@
         "recent_items": [
           {
             "title": "サイト内回遊",
-            "views": "940 PV"
+            "views": "950 PV"
           },
           {
             "title": "Direct / ブックマーク",
@@ -294,10 +294,10 @@
       "path": "projects/pt_student_portal (/admission)",
       "url": "https://pt-student-portal.pages.dev/admission",
       "git": {
-        "sha": "ab88627",
+        "sha": "007f298",
         "last_commit_date": "2027-01-01"
       },
-      "last_updated_at": "2027-01-01T18:42:25+09:00",
+      "last_updated_at": "2027-01-01T19:40:37+09:00",
       "quick_links": [
         {
           "label": "YouTube Ch.B",
@@ -327,7 +327,7 @@
       ],
       "progress": {
         "exists": true,
-        "updated_at": "2027-01-01 18:54",
+        "updated_at": "2027-01-01 19:54",
         "phase": "Ch.B OAuth連携・100本チャット台本・本番LP＆AdSense対策完了",
         "highlights": [
           "Ch.B OAuth2トークン (secrets/token_reskill.json) 取得・初回動画投稿完了",
@@ -436,10 +436,10 @@
       "path": "scratch/late-term-exam-prep → /classmate",
       "url": "https://pt-student-portal.pages.dev/classmate",
       "git": {
-        "sha": "ab88627",
+        "sha": "007f298",
         "last_commit_date": "2027-01-01"
       },
-      "last_updated_at": "2027-01-01T18:53:20+09:00",
+      "last_updated_at": "2027-01-01T19:40:36+09:00",
       "quick_links": [
         {
           "label": "📊 資料充足ダッシュボード (16科目)",
